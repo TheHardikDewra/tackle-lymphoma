@@ -37,7 +37,7 @@ for (const f of project) {
   writeFileSync(out, f.data);
   files.set(f.path, f.data.length);
 }
-const packed = zip(project, { folder: "open-lymphoma", date: buildDate });
+const packed = zip(project, { folder: "tackle-lymphoma", date: buildDate });
 writeFileSync(path.join(DIST, ZIP_PATH), packed);
 
 // Fonts
@@ -65,7 +65,7 @@ const pages = [
   ["/contribute/tasks", tasksPage(d, ctx), { title: "Good first issues", description: `${d.gfi.length} real tasks, each small enough for one pull request.` }],
   ["/contribute/review", reviewPage(d, ctx), { title: "Review rules", description: "How pull requests are reviewed and what gets closed." }],
   ["/conduct", conductPage(d, ctx), { title: "Code of conduct", description: "How everyone here treats each other." }],
-  ["/disclaimer", disclaimerPage(d, ctx), { title: "Medical disclaimer", description: "Open Lymphoma is for learning and research. It is not medical advice." }],
+  ["/disclaimer", disclaimerPage(d, ctx), { title: "Medical disclaimer", description: "Tackle Lymphoma is for learning and research. It is not medical advice." }],
   ["/data", dataPage(d, ctx), { title: "Data and licences", description: "Every data file behind the site, how fresh it is and how to reuse it." }],
   ["/sources", sourcesPage(d, ctx), { title: "Sources", description: "Every paper and database the atlas cites." }],
   ["/files", filesPage(d, ctx), { title: "Every file", description: `All ${files.size} data and code files behind the site, one by one or as one zip.` }],

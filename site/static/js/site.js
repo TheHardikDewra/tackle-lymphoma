@@ -1,4 +1,4 @@
-// Open Lymphoma site behaviour: theme toggle, section reveals, map filters, question sorting, search.
+// Tackle Lymphoma site behaviour: theme toggle, section reveals, map filters, question sorting, search.
 // No framework, no tracking, nothing sent anywhere. The site works without this file; it only adds motion and filters.
 (function () {
   "use strict";

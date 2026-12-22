@@ -1,4 +1,4 @@
-# Open Lymphoma dataset registry. One entry per public dataset id used anywhere in this repo.
+# Tackle Lymphoma dataset registry. One entry per public dataset id used anywhere in this repo.
 # Add an id here first, then use it in a subtype or question file. Licence of this file: CC BY 4.0.
 about: Every public dataset id this repo points to, with its size on the day it was checked. scripts/validate.mjs
   --links re-checks each id against its own API (cBioPortal, GDC, GEO). Sizes change; the date says when they were true.

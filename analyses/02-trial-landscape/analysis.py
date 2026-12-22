@@ -193,7 +193,7 @@ def fig_phases(rows, bundle):
             s.text(x0 + 8 + 9 * len(str(r["open_studies"])) + 6, y + 16, "phrase", cls="muted", size=11)
     yb = top + rowh * len(rows) + 34
     s.text(24, yb, "Counted by exact MeSH term where one exists; 'phrase' marks subtypes with no MeSH term (registry phrase search). A trial can count for several subtypes.", cls="muted", size=11)
-    s.text(24, yb + 18, "Data source: ClinicalTrials.gov API v%s, data of %s, pulled %s. Open Lymphoma, analysis 02. CC BY 4.0." % (
+    s.text(24, yb + 18, "Data source: ClinicalTrials.gov API v%s, data of %s, pulled %s. Tackle Lymphoma, analysis 02. CC BY 4.0." % (
         bundle["api"].get("apiVersion"), (bundle["api"].get("dataTimestamp") or "")[:10], bundle["pulled"]), cls="muted", size=11)
     return s.render()
 
@@ -226,7 +226,7 @@ def fig_methods(rows):
             s.text(X(max(m, p)) + 10, y + 4, "x%.0f" % ratio if ratio != float("inf") else "", cls="muted", size=11)
     yb = top + rowh * len(both) + 34
     s.text(24, yb, "Counts from research/raw/trials-2026-12-21.json (research/scripts/refresh_trials.py). 'x' = how many times larger one count is.", cls="muted", size=11)
-    s.text(24, yb + 18, "Data source: ClinicalTrials.gov API v2, pulled 21 Dec 2026. Open Lymphoma, analysis 02. CC BY 4.0.", cls="muted", size=11)
+    s.text(24, yb + 18, "Data source: ClinicalTrials.gov API v2, pulled 21 Dec 2026. Tackle Lymphoma, analysis 02. CC BY 4.0.", cls="muted", size=11)
     return s.render()
 
 

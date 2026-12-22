@@ -1,4 +1,4 @@
-# Open Lymphoma atlas: Sezary syndrome
+# Tackle Lymphoma atlas: Sezary syndrome
 # Schema: schema/subtype.schema.json. Check with: npm run validate
 # One claim, one citation: every fact names its source keys from research/sources.json.
 # Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.

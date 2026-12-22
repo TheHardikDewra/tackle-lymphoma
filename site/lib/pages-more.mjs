@@ -312,13 +312,13 @@ export function dataPage(d, ctx) {
   <h2 id="lic-h" data-r>Licences</h2>
   <dl class="ledger" data-r>
     <div class="lr"><dt>Code</dt><dd><div class="lr-text">MIT licence. Use it for anything, keep the notice. <a href="/files/LICENSE">Read LICENSE</a>.</div></dd></div>
-    <div class="lr"><dt>Content and data</dt><dd><div class="lr-text">Creative Commons Attribution 4.0 (CC BY 4.0). Reuse it, credit "Open Lymphoma contributors". <a href="/files/LICENSE-CONTENT.txt">Read LICENSE-CONTENT.txt</a>.</div></dd></div>
+    <div class="lr"><dt>Content and data</dt><dd><div class="lr-text">Creative Commons Attribution 4.0 (CC BY 4.0). Reuse it, credit "Tackle Lymphoma contributors". <a href="/files/LICENSE-CONTENT.txt">Read LICENSE-CONTENT.txt</a>.</div></dd></div>
     <div class="lr"><dt>Third-party data</dt><dd><div class="lr-text">Each source keeps its own terms. openFDA is public domain, CIViC is CC0, EMA content may be reused with acknowledgement, and papers belong to their publishers. We link, cite and paraphrase. We never copy figures or full text.</div></dd></div>
   </dl>
 </section>
 <section class="wrap sec-wide" id="cite" data-rs aria-labelledby="cite-h">
   <h2 id="cite-h" data-r>How to cite</h2>
-  <p class="cite-box" data-r>Open Lymphoma contributors (2026). Open Lymphoma: an open, cited atlas of lymphoma. Version ${ctx.version}.${SITE_URL || REPO_URL ? ` ${SITE_URL || REPO_URL}` : ""}</p>
+  <p class="cite-box" data-r>Tackle Lymphoma contributors (2026). Tackle Lymphoma: an open, cited atlas of lymphoma. Version ${ctx.version}.${SITE_URL || REPO_URL ? ` ${SITE_URL || REPO_URL}` : ""}</p>
   <p class="sec-note" data-r>Machine-readable: <a href="/files/CITATION.cff">CITATION.cff</a>. Cite the original paper for any single fact as well; every fact names it.</p>
 </section>
 <section class="wrap sec-wide" id="numbers" data-rs aria-labelledby="num-h">

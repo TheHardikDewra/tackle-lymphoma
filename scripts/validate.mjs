@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Open Lymphoma validator. Run before every pull request:
+// Tackle Lymphoma validator. Run before every pull request:
 //   npm run validate          schema + cross-reference checks (offline, about a second)
 //   npm run validate:links    also checks every URL and every dataset id against its live API
 //
@@ -264,7 +264,7 @@ async function fetchStatus(url, { method = "HEAD", timeout = 20000 } = {}) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), timeout);
   try {
-    const res = await fetch(url, { method, redirect: "follow", signal: ctrl.signal, headers: { "user-agent": "open-lymphoma-validator/1.0 (open-source research project)", accept: "text/html,application/json;q=0.9,*/*;q=0.8" } });
+    const res = await fetch(url, { method, redirect: "follow", signal: ctrl.signal, headers: { "user-agent": "tackle-lymphoma-validator/1.0 (open-source research project)", accept: "text/html,application/json;q=0.9,*/*;q=0.8" } });
     return { status: res.status, res };
   } catch (e) {
     return { status: 0, error: e.name === "AbortError" ? "timeout" : e.message };
@@ -328,7 +328,7 @@ if (LINKS) checkedLinks = await liveChecks();
 // ---------- report ----------
 const line = (s) => console.log(s);
 if (!QUIET || errors.length) {
-  line(`Open Lymphoma validator`);
+  line(`Tackle Lymphoma validator`);
   line(`  subtypes: ${counts.full} full, ${counts.stub} stub (${seen.size} files, ${[...ENTITY.values()].filter((e) => e.scope === "in").length} in-scope entities)`);
   line(`  questions: ${QUESTIONS.size}   good first issues: ${GFI_OPEN} open, ${GFI_IDS.size - GFI_OPEN} done   source keys: ${SOURCE_KEYS.size}`);
   line(`  datasets: ${registry.cbioportal.length} cBioPortal, ${registry.gdc.length} GDC, ${registry.geo.length} GEO`);

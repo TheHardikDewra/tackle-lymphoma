@@ -77,7 +77,7 @@ export function cites(d, keys, { long = false } = {}) {
 export function sourceBlock({ source, note, extra }) {
   return html`<p class="srcblock"><span><b>Data source:</b> ${source}</span>${note ? html` <span><b>Note:</b> ${note}</span>` : ""}${
     extra ? html` <span>${extra}</span>` : ""
-  }<span class="srcline">Open Lymphoma | CC BY 4.0</span></p>`;
+  }<span class="srcline">Tackle Lymphoma | CC BY 4.0</span></p>`;
 }
 
 // Shown wherever a page would ask for a pull request or an issue while the repository has no public home:
@@ -96,7 +96,7 @@ function trimDesc(s) {
 }
 
 export function shell(d, { title, description, path = "/", body, noindex = false, buildDate }) {
-  const full = title ? `${title} | Open Lymphoma` : "Open Lymphoma: an open, cited atlas of lymphoma";
+  const full = title ? `${title} | Tackle Lymphoma` : "Tackle Lymphoma: an open, cited atlas of lymphoma";
   const desc = trimDesc(description);
   const current = (href) => (href === "/" ? path === "/" : path === href || path.startsWith(href + "/"));
   return html`<!doctype html>
@@ -111,7 +111,7 @@ export function shell(d, { title, description, path = "/", body, noindex = false
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#07111F" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Open Lymphoma">
+<meta property="og:site_name" content="Tackle Lymphoma">
 <meta property="og:title" content="${full}">
 <meta property="og:description" content="${desc}">
 <meta name="twitter:card" content="summary">
@@ -127,7 +127,7 @@ ${SITE_URL && path !== "/404" ? html`<meta property="og:url" content="${SITE_URL
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap top-in">
-    <a class="wordmark" href="/">Open Lymphoma</a>
+    <a class="wordmark" href="/">Tackle Lymphoma</a>
     <nav class="nav" aria-label="Main">${NAV.map(([label, href]) => html`<a href="${href}"${current(href) ? raw(' aria-current="page"') : ""}>${label}</a>`)}</nav>
     <div class="tools">
       <a class="tool" href="/atlas#find" data-search-open aria-label="Search the atlas">${icon("magnifying-glass")}</a>
@@ -145,7 +145,7 @@ ${body}
 </main>
 <footer class="foot">
   <div class="wrap foot-in">
-    <p class="foot-note"><strong>Not medical advice.</strong> Open Lymphoma collects published research facts with their sources. It does not diagnose and it does not recommend any treatment. <a href="/disclaimer">Read the medical disclaimer</a>.</p>
+    <p class="foot-note"><strong>Not medical advice.</strong> Tackle Lymphoma collects published research facts with their sources. It does not diagnose and it does not recommend any treatment. <a href="/disclaimer">Read the medical disclaimer</a>.</p>
     <nav class="foot-links" aria-label="Footer">
       <a href="/data">Data and licences</a>
       <a href="/sources">All ${Object.keys(d.sources.papers).length + Object.keys(d.sources.other_sources).length} sources</a>
@@ -153,7 +153,7 @@ ${body}
       <a href="/contribute">Contribute</a>
       <a href="/conduct">Code of conduct</a>
     </nav>
-    <p class="foot-legal">Code under the MIT licence. Content and data under CC BY 4.0, by Open Lymphoma contributors. Built on ${day(buildDate)}.</p>
+    <p class="foot-legal">Code under the MIT licence. Content and data under CC BY 4.0, by Tackle Lymphoma contributors. Built on ${day(buildDate)}.</p>
   </div>
 </footer>
 <dialog class="finder" id="finder" aria-label="Search the atlas">

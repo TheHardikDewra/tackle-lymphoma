@@ -1,4 +1,4 @@
-# Open Lymphoma open question OQ-003. Schema: schema/question.schema.json.
+# Tackle Lymphoma open question OQ-003. Schema: schema/question.schema.json.
 # Hedged on purpose: this is a question, not a claim. Not medical advice.
 id: OQ-003
 slug: ctdna-replacing-scans

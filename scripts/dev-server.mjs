@@ -66,4 +66,4 @@ createServer(async (req, res) => {
     res.writeHead(500, { "Content-Type": "text/plain; charset=utf-8" });
     res.end("Server error");
   }
-}).listen(PORT, "127.0.0.1", () => console.log(`Open Lymphoma on http://localhost:${PORT}`));
+}).listen(PORT, "127.0.0.1", () => console.log(`Tackle Lymphoma on http://localhost:${PORT}`));

@@ -1,4 +1,4 @@
-# Runs the Open Lymphoma validator on every pull request and on pushes to main.
+# Runs the Tackle Lymphoma validator on every pull request and on pushes to main.
 # It only runs in a public repository, so a private copy or fork spends no Actions minutes.
 # The link checker (npm run validate:links) is not here: some patient-charity sites block automated
 # requests and would fail it for no real reason. Run it by hand before a release.

@@ -1,4 +1,4 @@
-# Open Lymphoma atlas: In situ mantle cell neoplasm
+# Tackle Lymphoma atlas: In situ mantle cell neoplasm
 # Schema: schema/subtype.schema.json. Check with: npm run validate
 # One claim, one citation: every fact names its source keys from research/sources.json.
 # This is a stub. Turning it into a full page is a good first issue: see issues/GOOD-FIRST-ISSUES.md.

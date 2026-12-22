@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: >-
-  If you use Open Lymphoma data or code, please cite it as below.
+  If you use Tackle Lymphoma data or code, please cite it as below.
   Please cite the original papers too: every fact in the atlas names its source.
-title: "Open Lymphoma: an open, cited atlas of lymphoma subtypes, open research questions and reproducible analyses"
+title: "Tackle Lymphoma: an open, cited atlas of lymphoma subtypes, open research questions and reproducible analyses"
 type: dataset
-url: "https://open-lymphoma.vercel.app"
+url: "https://tackle-lymphoma.vercel.app"
 authors:
-  - name: Open Lymphoma contributors
+  - name: Tackle Lymphoma contributors
 license:
   - MIT
   - CC-BY-4.0

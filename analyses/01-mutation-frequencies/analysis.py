@@ -234,7 +234,7 @@ def fig_a(genes, rows, sizes):
     yb = top + rowh * len(genes) + 40
     cohort_line = "; ".join("%s n=%d" % (c["label"], sizes[c["key"]]) for c in COHORTS)
     s.text(24, yb, "Cohorts: " + cohort_line + ".", cls="muted fig-source", size=11)
-    s.text(24, yb + 18, "Data source: cBioPortal, mutated-genes API, pulled %s. Open Lymphoma, analysis 01. CC BY 4.0." % pulled(), cls="muted", size=11)
+    s.text(24, yb + 18, "Data source: cBioPortal, mutated-genes API, pulled %s. Tackle Lymphoma, analysis 01. CC BY 4.0." % pulled(), cls="muted", size=11)
     return s.render()
 
 
@@ -266,7 +266,7 @@ def fig_b(genes, rows, sizes):
             s.text(x + cw / 2, y + ch / 2 + 4, label, cls="on-dark" if v >= 0.20 else "on-light", size=11, anchor="middle")
     yb = top + ch * len(genes) + 34
     s.text(24, yb, "Genes: those WHO-HAEM5 names for these subtypes, plus each subtype's top 3 from the Reddy 2017 driver list. 0: no case in this cohort.", cls="muted", size=11)
-    s.text(24, yb + 18, "Data source: cBioPortal study mbn_mdacc_2013, pulled %s. Open Lymphoma, analysis 01. CC BY 4.0." % pulled(), cls="muted", size=11)
+    s.text(24, yb + 18, "Data source: cBioPortal study mbn_mdacc_2013, pulled %s. Tackle Lymphoma, analysis 01. CC BY 4.0." % pulled(), cls="muted", size=11)
     return s.render()
 
 

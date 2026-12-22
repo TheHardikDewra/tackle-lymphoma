@@ -1,7 +1,7 @@
 """Small helpers shared by the analyses: HTTP with retries, statistics, and plain SVG charts.
 
 Standard library only, so every analysis runs with a stock Python 3.9+ and nothing to install.
-Code: MIT. Figures and results: CC BY 4.0 ("Open Lymphoma contributors").
+Code: MIT. Figures and results: CC BY 4.0 ("Tackle Lymphoma contributors").
 """
 import html
 import json
@@ -9,7 +9,7 @@ import math
 import time
 import urllib.request
 
-UA = {"User-Agent": "open-lymphoma-analysis/1.0 (open-source research project)"}
+UA = {"User-Agent": "tackle-lymphoma-analysis/1.0 (open-source research project)"}
 
 # ---------------------------------------------------------------- HTTP
 

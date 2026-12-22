@@ -1,4 +1,4 @@
-# Open Lymphoma open question OQ-011. Schema: schema/question.schema.json.
+# Tackle Lymphoma open question OQ-011. Schema: schema/question.schema.json.
 # Hedged on purpose: this is a question, not a claim. Not medical advice.
 id: OQ-011
 slug: bispecific-infection-risk

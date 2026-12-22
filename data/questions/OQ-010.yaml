@@ -1,4 +1,4 @@
-# Open Lymphoma open question OQ-010. Schema: schema/question.schema.json.
+# Tackle Lymphoma open question OQ-010. Schema: schema/question.schema.json.
 # Hedged on purpose: this is a question, not a claim. Not medical advice.
 id: OQ-010
 slug: cd19-loss-after-cart

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "urn:open-lymphoma:schema:subtype",
-  "title": "Open Lymphoma subtype file (data/subtypes/<slug>.yaml)",
+  "$id": "urn:tackle-lymphoma:schema:subtype",
+  "title": "Tackle Lymphoma subtype file (data/subtypes/<slug>.yaml)",
   "description": "One file per lymphoid entry in the 2022 WHO and ICC classifications, with the ICC name where it differs. Every fact carries at least one source key from research/sources.json. scripts/validate.mjs checks the cross-references this schema cannot (sources exist, ids are real, links resolve).",
   "type": "object",
   "additionalProperties": false,

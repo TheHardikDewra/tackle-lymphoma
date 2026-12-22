@@ -30,7 +30,7 @@ from datetime import date
 
 API = "https://clinicaltrials.gov/api/v2/studies"
 VERSION_API = "https://clinicaltrials.gov/api/v2/version"
-UA = "open-lymphoma-research/0.1 (open-source research project)"
+UA = "tackle-lymphoma-research/0.1 (open-source research project)"
 OPEN_STATUSES = ["RECRUITING", "NOT_YET_RECRUITING", "ENROLLING_BY_INVITATION", "AVAILABLE"]
 
 # slug -> {mesh: exact MeSH term or None, phrase: quoted condition phrase or None}

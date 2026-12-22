@@ -1,4 +1,4 @@
-# Design notes for Open Lymphoma
+# Design notes for Tackle Lymphoma
 
 What the site has to look like, and why. Sections 1 to 4 were written on 21 December 2026, before any page
 was built. Section 5 records what was built on 22 December 2026 and how it is checked.
@@ -194,7 +194,7 @@ own data, set in Geist.
 
 ---
 
-## 3. What this means for the Open Lymphoma site
+## 3. What this means for the Tackle Lymphoma site
 
 The synthesis. Three looks were drawn from it, and one was built (section 5).
 

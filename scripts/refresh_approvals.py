@@ -40,7 +40,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = dt.date.today().isoformat()
-UA = {"User-Agent": "open-lymphoma-data-refresh/1.0 (research; open-source project)"}
+UA = {"User-Agent": "tackle-lymphoma-data-refresh/1.0 (research; open-source project)"}
 
 # Subtype phrases. Keys are atlas slugs (data/subtypes/<slug>.yaml) or an umbrella key.
 # Order matters only for readability. Each pattern is matched case-insensitively per sentence. Short forms that

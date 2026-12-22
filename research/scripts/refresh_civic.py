@@ -17,7 +17,7 @@ import urllib.request
 from datetime import date
 
 API = "https://civicdb.org/api/graphql"
-UA = "open-lymphoma-research/0.1 (open-source research project)"
+UA = "tackle-lymphoma-research/0.1 (open-source research project)"
 
 
 def gql(query, variables=None):

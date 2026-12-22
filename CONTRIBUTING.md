@@ -1,4 +1,4 @@
-# Contributing to Open Lymphoma
+# Contributing to Tackle Lymphoma
 
 Thank you for being here. This project makes lymphoma knowledge and public lymphoma data easier to
 find, check and use. Every fact carries its source, so anyone can verify it in a minute.
@@ -37,7 +37,7 @@ the standard library only.
 Get the code first: clone this repository, or download the zip from the site's Files page and unpack it.
 
 ```bash
-cd open-lymphoma
+cd tackle-lymphoma
 npm ci
 npm run validate        # schema and cross-reference checks, about a second
 npm run build           # builds the site into dist/

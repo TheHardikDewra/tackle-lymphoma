@@ -24,7 +24,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 
 API = "https://api.fda.gov/drug/drugsfda.json"
-UA = "open-lymphoma-research/0.1 (open-source research project)"
+UA = "tackle-lymphoma-research/0.1 (open-source research project)"
 
 # Medicines whose US label or EU indication names a lymphoma this atlas covers, grouped by what they do. Keep it in step
 # with the labels: scripts/refresh_approvals.py searches every US label for lymphoma wording and prints any

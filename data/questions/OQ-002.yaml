@@ -1,4 +1,4 @@
-# Open Lymphoma open question OQ-002. Schema: schema/question.schema.json.
+# Tackle Lymphoma open question OQ-002. Schema: schema/question.schema.json.
 # Hedged on purpose: this is a question, not a claim. Not medical advice.
 id: OQ-002
 slug: gene-frequency-across-dlbcl-cohorts

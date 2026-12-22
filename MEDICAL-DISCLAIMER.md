@@ -1,6 +1,6 @@
 # Medical disclaimer
 
-**Open Lymphoma is for learning and research. It is not medical advice.**
+**Tackle Lymphoma is for learning and research. It is not medical advice.**
 
 Please read this before using anything in this repository or on the site built from it.
 

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "urn:open-lymphoma:schema:translation",
-  "title": "Open Lymphoma translation (data/translations/<lang>/<slug>.yaml)",
+  "$id": "urn:tackle-lymphoma:schema:translation",
+  "title": "Tackle Lymphoma translation (data/translations/<lang>/<slug>.yaml)",
   "description": "A translation of the plain-language text of one subtype page. Citations are not repeated here: the translated text inherits the source keys of the English fields it translates, so the meaning must stay the same.",
   "type": "object",
   "additionalProperties": false,

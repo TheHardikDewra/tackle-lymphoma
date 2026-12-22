@@ -28,7 +28,7 @@ PAPERS_IN = os.path.join(RESEARCH, "sources.papers.txt")
 OTHERS_IN = os.path.join(RESEARCH, "sources.others.json")
 OUT = os.path.join(RESEARCH, "sources.json")
 ESUMMARY = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
-UA = "open-lymphoma-research/0.1 (open-source research project)"
+UA = "tackle-lymphoma-research/0.1 (open-source research project)"
 
 
 def read_papers():
@@ -55,7 +55,7 @@ def esummary(pmids):
     for i in range(0, len(pmids), 200):
         chunk = pmids[i : i + 200]
         url = ESUMMARY + "?" + urllib.parse.urlencode(
-            {"db": "pubmed", "id": ",".join(chunk), "retmode": "json", "tool": "open-lymphoma"}
+            {"db": "pubmed", "id": ",".join(chunk), "retmode": "json", "tool": "tackle-lymphoma"}
         )
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=90) as r:

@@ -1,4 +1,4 @@
-# Open Lymphoma: the research behind the atlas
+# Tackle Lymphoma: the research behind the atlas
 
 How the atlas was researched, what already exists, the gap this project fills, how the two 2022
 classifications differ, and what is still missing. First written 21 December 2026, updated

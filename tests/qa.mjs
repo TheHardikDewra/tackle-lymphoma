@@ -164,7 +164,7 @@ async function externalLinks(external) {
   const one = async (url) => {
     for (const method of ["HEAD", "GET"]) {
       try {
-        const r = await fetch(url, { method, redirect: "follow", signal: AbortSignal.timeout(20000), headers: { "User-Agent": "Mozilla/5.0 (Macintosh) OpenLymphomaLinkCheck/1.0" } });
+        const r = await fetch(url, { method, redirect: "follow", signal: AbortSignal.timeout(20000), headers: { "User-Agent": "Mozilla/5.0 (Macintosh) TackleLymphomaLinkCheck/1.0" } });
         if (r.status < 400) { ok++; return; }
         if (method === "GET") {
           const host = new URL(url).hostname;
@@ -434,7 +434,7 @@ async function liveSweep() {
     await sleep(2000);
   }
   const routes = htmlFiles().map((f) => "/" + path.relative(DIST, f).replace(/(index)?\.html$/, "").replace(/\/$/, "")).map((r) => r === "/" ? "/" : r.replace(/\/$/, ""));
-  const files = ["/files/data/subtypes/mantle-cell-lymphoma.yaml", "/files/analyses/01-mutation-frequencies/analysis.py", "/files/CITATION.cff", "/files/README.md", "/open-lymphoma.zip", "/search.json", "/robots.txt", "/favicon.svg"];
+  const files = ["/files/data/subtypes/mantle-cell-lymphoma.yaml", "/files/analyses/01-mutation-frequencies/analysis.py", "/files/CITATION.cff", "/files/README.md", "/tackle-lymphoma.zip", "/search.json", "/robots.txt", "/favicon.svg"];
   let i = 0, ok = 0;
   const list = [...routes.filter((r) => r !== "/404"), "/this-page-does-not-exist", ...files];
   const one = async (route) => {

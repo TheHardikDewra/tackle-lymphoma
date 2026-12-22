@@ -1,6 +1,6 @@
 # Code of Conduct
 
-Open Lymphoma is about a disease that changes lives. Some people here are patients. Some care for
+Tackle Lymphoma is about a disease that changes lives. Some people here are patients. Some care for
 someone who is. Some have lost someone. Act with that in mind.
 
 This code follows the spirit of the
