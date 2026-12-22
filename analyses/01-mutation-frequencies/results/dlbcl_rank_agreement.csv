@@ -1,0 +1,11 @@
+cohort_a,cohort_b,genes,spearman_rho
+Duke 2017,MSK 2024,20,0.64
+Duke 2017,MD Anderson,20,0.6
+Duke 2017,DFCI 2018,20,0.38
+Duke 2017,TCGA,20,0.55
+MSK 2024,MD Anderson,20,0.75
+MSK 2024,DFCI 2018,20,0.76
+MSK 2024,TCGA,20,0.8
+MD Anderson,DFCI 2018,20,0.4
+MD Anderson,TCGA,20,0.87
+DFCI 2018,TCGA,20,0.49

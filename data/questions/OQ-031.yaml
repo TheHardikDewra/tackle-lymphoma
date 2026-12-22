@@ -1,0 +1,29 @@
+# Open Lymphoma open question OQ-031. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-031
+slug: paediatric-type-entities-adults
+status: open
+lineage: B
+subtypes:
+  - paediatric-type-follicular-lymphoma
+  - paediatric-marginal-zone-lymphoma
+question: Why are the 'paediatric-type' lymphomas so slow-growing, and is that also true when they occur in adults?
+field_terms: Biological basis of the indolent behaviour of paediatric-type follicular lymphoma and paediatric
+  marginal zone lymphoma across age groups.
+why_it_matters: WHO-HAEM5 calls both diseases indolent, which means slow-growing. Knowing why could show what makes
+  other lymphomas aggressive.
+evidence_so_far:
+  summary: WHO-HAEM5 upgraded paediatric marginal zone lymphoma from a subtype to a separate entity while
+    stating that the published evidence is not yet enough to group it with paediatric-type follicular
+    lymphoma, which points directly at the open question.
+  sources:
+    - who-haem5
+    - cmp-bcell-who-icc
+testable_with:
+  how: Collect every published case series of both entities into one open table with age, treatment and outcome,
+    which does not exist in open form today.
+  note: A table like this is a real contribution and needs no wet lab.
+difficulty: student
+needs:
+  - careful reading
+  - a spreadsheet

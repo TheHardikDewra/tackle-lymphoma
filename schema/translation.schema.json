@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:open-lymphoma:schema:translation",
+  "title": "Open Lymphoma translation (data/translations/<lang>/<slug>.yaml)",
+  "description": "A translation of the plain-language text of one subtype page. Citations are not repeated here: the translated text inherits the source keys of the English fields it translates, so the meaning must stay the same.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "lang", "translated_from", "fields", "translators"],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "lang": { "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$", "description": "Language code, same as the folder name, for example hi or es." },
+    "translated_from": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "description": "The review.last_checked date of the English page you translated." },
+    "fields": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "summary": { "type": "string", "minLength": 12 },
+        "cell_of_origin": { "type": "string", "minLength": 12 }
+      }
+    },
+    "translators": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "reviewers": { "type": "array", "items": { "type": "string" } }
+  }
+}

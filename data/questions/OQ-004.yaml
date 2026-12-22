@@ -1,0 +1,35 @@
+# Open Lymphoma open question OQ-004. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-004
+slug: who-icc-disagreement-size
+status: open
+lineage: all
+subtypes:
+  - nlphl
+  - b-pll-deleted
+  - primary-cutaneous-marginal-zone-lymphoma
+  - hgbl-myc-bcl6
+question: How often would two expert panels give the same patient a different diagnosis, because the two 2022
+  classifications disagree?
+field_terms: Frequency and clinical consequence of entities named or placed differently by WHO-HAEM5 and the ICC 2022.
+why_it_matters: Trial eligibility, registry coding and insurance all run on the diagnosis name. Two competing
+  classifications published in the same year means the same tumour can carry two names, which quietly breaks
+  data pooling across countries.
+evidence_so_far:
+  summary: WHO-HAEM5 and the ICC were published months apart in 2022 and differ in named entities (for example
+    nodular lymphocyte predominant Hodgkin lymphoma versus nodular lymphocyte predominant B-cell lymphoma, and
+    whether B-cell prolymphocytic leukaemia exists at all). Two side-by-side comparisons list the differences.
+  sources:
+    - who-haem5
+    - icc-2022
+    - cmp-bcell-who-icc
+    - cmp-tcell-who-icc
+testable_with:
+  repo_data: research/entities.json marks every entity where the two names differ
+  clinicaltrials: count open trials that recruit by one name and not the other
+  how: For each disagreeing entity, estimate how many people a year it affects from published incidence, then
+    count the trials that would or would not accept them.
+difficulty: student
+needs:
+  - careful reading
+  - a spreadsheet

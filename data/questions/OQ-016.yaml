@@ -1,0 +1,30 @@
+# Open Lymphoma open question OQ-016. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-016
+slug: tbx21-gata3-clinical-use
+status: open
+lineage: T-NK
+subtypes:
+  - ptcl-nos
+question: Are the TBX21 and GATA3 groups of peripheral T-cell lymphoma real enough to use in clinic?
+field_terms: Reproducibility and clinical utility of the TBX21 and GATA3 transcriptional groups in PTCL-NOS.
+why_it_matters: WHO-HAEM5 declined to make these formal subtypes because the evidence was judged insufficient.
+  Settling it would either give T-cell lymphoma its first molecular split or close the question.
+evidence_so_far:
+  summary: Gene expression signatures described TBX21 and GATA3 groups in PTCL, with GATA3 reported as more
+    uniform. WHO-HAEM5 lists them as possible biological variants, not subtypes. 2024 profiling work described
+    molecular and microenvironmental groups.
+  sources:
+    - iqbal-2014-ptcl-gep
+    - who-haem5
+    - ptcl-genomic-2024
+testable_with:
+  geo_series:
+    - GSE19069
+    - GSE58445
+  how: Re-derive the groups from the public expression series with an independent clustering method and test
+    whether group assignment and its outcome association hold up.
+difficulty: researcher
+needs:
+  - R or python
+  - clustering and survival analysis

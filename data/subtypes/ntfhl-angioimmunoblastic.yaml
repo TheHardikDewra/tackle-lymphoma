@@ -1,0 +1,112 @@
+# Open Lymphoma atlas: Nodal TFH cell lymphoma, angioimmunoblastic-type
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: ntfhl-angioimmunoblastic
+depth: full
+names:
+  who_haem5: Nodal TFH cell lymphoma, angioimmunoblastic-type
+  icc_2022: Follicular helper T-cell lymphoma, angioimmunoblastic type
+  short: nTFHL-AI
+  also_called:
+    - angioimmunoblastic T-cell lymphoma
+    - AITL
+classification:
+  lineage: T-NK
+  family: Nodal T-follicular helper cell lymphoma
+  new_in_haem5: false
+  who_vs_icc:
+    text: WHO-HAEM5 renamed angioimmunoblastic T-cell lymphoma to nodal TFH cell lymphoma,
+      angioimmunoblastic-type. The ICC calls it follicular helper T-cell lymphoma, angioimmunoblastic type.
+    sources:
+      - who-haem5
+      - cmp-tcell-who-icc
+summary:
+  text: A lymphoma of T-follicular helper (TFH) cells. It is one of three nodal TFH lymphomas now grouped
+    because they share the TFH phenotype, expression signature and mutation profile.
+  sources:
+    - who-haem5
+genetics:
+  - alteration: TET2 and DNMT3A mutations
+    kind: mutation
+    genes:
+      - TET2
+      - DNMT3A
+    text: Occur early, in blood-forming stem cells.
+    sources:
+      - who-haem5
+  - alteration: RHOA and IDH2 mutations
+    kind: mutation
+    genes:
+      - RHOA
+      - IDH2
+    text: Present in the tumour TFH cells.
+    sources:
+      - who-haem5
+diagnosis:
+  facts:
+    - text: The TFH phenotype means at least two TFH markers besides CD4. On core biopsies WHO-HAEM5 recommends the
+        general term nTFHL to avoid errors from small samples.
+      sources:
+        - who-haem5
+    - text: "Typical look: lymph node structure wiped out, medium-sized slightly atypical cells often with clear
+        cytoplasm, and many branching small blood vessels."
+      sources:
+        - who-haem5
+  markers:
+    - name: PD1, ICOS, CXCL13, CD10, BCL6
+      role: TFH markers. At least two, besides CD4, define the TFH phenotype
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: ESMO-EHA
+      title: "Peripheral T- and natural killer-cell lymphomas: ESMO-EHA Clinical Practice Guideline"
+      year: 2025
+      sources:
+        - esmo-eha-ptcl-2025
+    - body: BSH
+      title: Guidelines for the management of mature T- and natural killer-cell lymphomas (excluding cutaneous
+        T-cell lymphoma)
+      year: 2022
+      sources:
+        - bsh-tcell-2022
+    - body: NCCN
+      title: T-Cell Lymphomas, Version 2.2022
+      year: 2022
+      sources:
+        - nccn-tcell-2022
+trials:
+  registry_key: nodal-tfh-aitl
+  note: The MeSH term is Immunoblastic Lymphadenopathy.
+datasets:
+  gdc:
+    - RC-PTCL
+  geo:
+    - GSE58445
+    - GSE19069
+  civic:
+    - 3242
+open_questions:
+  - OQ-015
+  - OQ-017
+  - OQ-025
+  - OQ-027
+patient_resources:
+  - name: "Lymphoma Action (UK charity): T-cell lymphomas"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/t-cell-lymphomas
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Curated variant evidence
+    how: CIViC holds no evidence items for this disease. Curate one, for example for TET2, RHOA or IDH2, with its
+      PMID.
+    issue: GFI-039
+  - what: US incidence
+    how: Transcribe the angioimmunoblastic row from the published US table (teras-2016-us-subtypes).
+    issue: GFI-007
+review:
+  status: draft
+  last_checked: 2026-12-21

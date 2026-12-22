@@ -1,0 +1,42 @@
+# Open Lymphoma open question OQ-015. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-015
+slug: ptcl-why-no-progress
+status: open
+lineage: T-NK
+subtypes:
+  - ptcl-nos
+  - ntfhl-angioimmunoblastic
+question: Why has survival in peripheral T-cell lymphoma barely improved while B-cell lymphoma treatment has
+  changed completely?
+field_terms: Drivers of the gap in outcome improvement between mature T-cell lymphomas and B-cell lymphomas.
+why_it_matters: T-cell lymphomas are rarer, so they get fewer trials, and their target biology is harder
+  because the tumour and the healthy immune cells look alike. Naming the real bottleneck tells funders where
+  to push.
+evidence_so_far:
+  summary: A 2026 national database analysis found that over two treatment eras survival barely moved for
+    PTCL-NOS and angioimmunoblastic lymphoma (median overall survival about 15.5 to 18.5 months), while
+    anaplastic large cell lymphoma did improve (median overall survival 65.5 to 114.5 months, 5-year survival
+    50.9% to 61.2%), helped by brentuximab vedotin. So the question is really about the common T-cell subtypes.
+    Genomic and
+    transcriptomic profiling has described distinct molecular and microenvironmental groups, and earlier
+    gene-expression work split PTCL-NOS into TBX21 and GATA3 groups, which WHO-HAEM5 describes as possible
+    biological variants rather than formal subtypes.
+  sources:
+    - ptcl-unmet-2026
+    - ptcl-genomic-2024
+    - iqbal-2014-ptcl-gep
+    - who-haem5
+testable_with:
+  clinicaltrials: trial counts per subtype against incidence, to get trials-per-patient by subtype
+  geo_series:
+    - GSE19069
+    - GSE58445
+  gdc_projects:
+    - RC-PTCL
+  how: Compute an open-trials-per-annual-case ratio for B-cell versus T-cell subtypes using this repo's trial
+    counts and published incidence, and show the gap.
+difficulty: researcher
+needs:
+  - python
+  - care with denominators

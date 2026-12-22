@@ -1,0 +1,30 @@
+# Open Lymphoma open question OQ-023. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-023
+slug: cns-lymphoma-barrier-drugs
+status: open
+lineage: B
+subtypes:
+  - primary-large-b-cell-lymphoma-immune-privileged-sites
+question: Which lymphoma drugs actually reach the brain in useful amounts?
+field_terms: Central nervous system penetration of modern lymphoma agents, including BTK inhibitors,
+  bispecific antibodies and CAR T-cells, in primary CNS lymphoma.
+why_it_matters: WHO-HAEM5 groups CNS, vitreoretinal and testicular lymphoma together as immune-privileged
+  sites with a shared MYD88 and CD79B mutation profile. Drugs that work elsewhere may simply not get there.
+evidence_so_far:
+  summary: WHO-HAEM5 describes the shared activated B-cell phenotype, the concomitant MYD88 and CD79B mutations
+    and the immune-evasion features of these tumours. A 2024 study reported targeted sequencing of primary CNS
+    lymphoma from an ibrutinib trial, with long follow-up.
+  sources:
+    - who-haem5
+    - pcnsl-ibrutinib-2024
+testable_with:
+  cbioportal_studies:
+    - pcnsl_msk_2024
+    - pcnsl_mayo_2015
+  clinicaltrials: open primary CNS lymphoma trials by drug class (76 under the phrase search on 21 Dec 2026)
+  how: Cross the mutation profile of the public CNS cohorts against the drug classes being tested, and show
+    which targets are and are not covered.
+difficulty: researcher
+needs:
+  - python

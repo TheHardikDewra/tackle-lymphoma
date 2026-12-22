@@ -1,0 +1,127 @@
+# Open Lymphoma atlas: Extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: malt-lymphoma
+depth: full
+names:
+  who_haem5: Extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue
+  icc_2022: null
+  short: MALT lymphoma
+  also_called:
+    - extranodal marginal zone lymphoma
+classification:
+  lineage: B
+  family: Marginal zone lymphoma
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-bcell-who-icc
+summary:
+  text: A marginal zone lymphoma that starts outside lymph nodes, in tissue such as the stomach, lung, eye
+    socket, salivary gland or thyroid. Its genetics differ by site.
+  sources:
+    - who-haem5
+cell_of_origin:
+  text: "Marginal zone lymphomas share a phenotype: mature small B cells, usually CD5-negative and
+    CD10-negative, often with plasma cell differentiation and reactive follicles."
+  sources:
+    - who-haem5
+genetics:
+  - alteration: BIRC3::MALT1 fusion, t(11;18)(q21;q21)
+    kind: fusion
+    genes:
+      - BIRC3
+      - MALT1
+    text: MALT1 translocations recur in stomach and lung disease and are rare elsewhere. In the stomach,
+      BIRC3::MALT1 marks cases that do not respond to Helicobacter pylori eradication.
+    sources:
+      - who-haem5
+  - alteration: TNFAIP3 mutation or deletion
+    kind: mutation
+    genes:
+      - TNFAIP3
+    text: Common in eye-socket (ocular adnexal) disease, where gain of 6p with loss of 6q is also seen.
+    sources:
+      - who-haem5
+  - alteration: GPR34 mutation
+    kind: mutation
+    genes:
+      - GPR34
+    text: Recurrent in salivary gland disease.
+    sources:
+      - who-haem5
+  - alteration: CD274, TNFRSF14 and TET2 mutations
+    kind: mutation
+    genes:
+      - CD274
+      - TNFRSF14
+      - TET2
+    text: Most thyroid cases carry harmful mutations in CD274, TNFRSF14 and/or TET2.
+    sources:
+      - who-haem5
+  - alteration: Trisomy 3 and trisomy 18
+    kind: copy-number
+    text: Common across all marginal zone lymphomas.
+    sources:
+      - who-haem5
+diagnosis:
+  markers:
+    - name: CD5
+      role: Usually negative
+      sources:
+        - who-haem5
+    - name: CD10
+      role: Usually negative
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: BSH
+      title: Guideline for the diagnosis and management of marginal zone lymphomas
+      year: 2024
+      sources:
+        - bsh-mzl-2024
+    - body: ESMO
+      title: "Marginal zone lymphomas: ESMO Clinical Practice Guidelines"
+      year: 2020
+      sources:
+        - esmo-mzl-2020
+    - body: NCCN
+      title: B-Cell Lymphomas, Version 4.2026
+      year: 2026
+      sources:
+        - nccn-bcell-2026
+trials:
+  registry_key: malt-lymphoma
+  note: The MeSH term covers all marginal zone lymphoma, so this count is shared with the nodal and splenic pages.
+datasets:
+  cbioportal:
+    - mbn_mdacc_2013
+  geo:
+    - GSE132929
+    - GSE146814
+    - GSE32018
+  civic:
+    - 68
+    - 55
+open_questions:
+  - OQ-028
+patient_resources:
+  - name: "Lymphoma Action (UK charity): MALT lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/malt-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence by site
+    how: Find a registry or series that splits MALT lymphoma by organ, with its citation.
+    issue: GFI-004
+  - what: Which sites appear in public datasets
+    how: Check each marginal zone cohort for a recorded site and list it.
+    issue: GFI-037
+review:
+  status: draft
+  last_checked: 2026-12-22

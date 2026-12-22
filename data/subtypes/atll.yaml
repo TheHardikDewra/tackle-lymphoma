@@ -1,0 +1,119 @@
+# Open Lymphoma atlas: Adult T-cell leukaemia/lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: atll
+depth: full
+names:
+  who_haem5: Adult T-cell leukaemia/lymphoma
+  icc_2022: null
+  short: ATLL
+classification:
+  lineage: T-NK
+  family: Mature T-cell and NK-cell leukaemias
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-tcell-who-icc
+summary:
+  text: A T-cell cancer caused by human T-lymphotropic virus type 1 (HTLV-1).
+  sources:
+    - atll-genomic-2024
+genetics:
+  - alteration: HTLV-1
+    kind: virus
+    text: The virus behind the disease. Distinctive genomic features of HTLV-1-related disease in Western
+      populations were described in 2024.
+    sources:
+      - atll-genomic-2024
+  - alteration: CTLA4::CD28 and ICOS::CD28 fusions
+    kind: fusion
+    genes:
+      - CTLA4
+      - CD28
+      - ICOS
+    text: Part of a central pattern of immune evasion.
+    sources:
+      - who-haem5
+  - alteration: REL C-terminal truncations
+    kind: mutation
+    genes:
+      - REL
+    text: Recurrent truncations at the C-terminal end of REL.
+    sources:
+      - who-haem5
+  - alteration: HLA-A and HLA-B alterations
+    kind: other
+    genes:
+      - HLA-A
+      - HLA-B
+    text: Recurrent, part of immune evasion.
+    sources:
+      - who-haem5
+  - alteration: CD274 (PD-L1) 3' UTR disruption
+    kind: other
+    genes:
+      - CD274
+    text: Structural variants disrupt the end of the PD-L1 gene.
+    sources:
+      - who-haem5
+  - alteration: STAT3 mutation
+    kind: mutation
+    genes:
+      - STAT3
+    text: More common in indolent subtypes. Aggressive subtypes carry more alterations overall.
+    sources:
+      - who-haem5
+treatment:
+  guidelines:
+    - body: JSH
+      title: "JSH practical guidelines for hematological malignancies, 2023: adult T-cell leukemia-lymphoma"
+      year: 2025
+      sources:
+        - jsh-atl-2025
+    - body: ESMO-EHA
+      title: "Peripheral T- and natural killer-cell lymphomas: ESMO-EHA Clinical Practice Guideline"
+      year: 2025
+      sources:
+        - esmo-eha-ptcl-2025
+    - body: BSH
+      title: Guidelines for the management of mature T- and natural killer-cell lymphomas (excluding cutaneous
+        T-cell lymphoma)
+      year: 2022
+      sources:
+        - bsh-tcell-2022
+    - body: NCCN
+      title: T-Cell Lymphomas, Version 2.2022
+      year: 2022
+      sources:
+        - nccn-tcell-2022
+trials:
+  registry_key: atll
+  note: Only 2 open studies by MeSH against 43 by phrase. The phrase results include T-ALL and B-ALL studies.
+    GFI-034 asks for a hand check.
+datasets:
+  geo:
+    - GSE19069
+  civic:
+    - 333
+open_questions:
+  - OQ-020
+  - OQ-024
+patient_resources:
+  - name: "Lymphoma Action (UK charity): T-cell lymphomas"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/t-cell-lymphomas
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Regional incidence and HTLV-1 prevalence
+    how: Add one row per region with its source.
+    issue: GFI-008
+  - what: A hand check of the 43 phrase-search trials
+    how: Open each study and mark whether it really recruits ATLL.
+    issue: GFI-034
+review:
+  status: draft
+  last_checked: 2026-12-22

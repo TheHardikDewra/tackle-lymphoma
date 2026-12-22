@@ -1,0 +1,32 @@
+# Open Lymphoma open question OQ-014. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-014
+slug: nlphl-name-and-treatment
+status: open
+lineage: Hodgkin
+subtypes:
+  - nlphl
+question: Should nodular lymphocyte predominant Hodgkin lymphoma be treated as a B-cell lymphoma, as its
+  biology suggests, rather than as Hodgkin lymphoma?
+field_terms: Clinical consequences of the WHO-HAEM5 versus ICC placement of NLPHL/NLPBL, and whether
+  B-cell-directed therapy outperforms Hodgkin-style therapy.
+why_it_matters: WHO-HAEM5 says the name 'nodular lymphocyte predominant B-cell lymphoma' is more accurate but keeps
+  the Hodgkin name so ongoing trials are not disrupted. The ICC moved it to the large B-cell lymphomas. The name
+  could affect which trials a person can join.
+evidence_so_far:
+  summary: WHO-HAEM5 states the neoplastic cells have a functional B-cell program and accepts the B-cell
+    lymphoma name for future editions, while the ICC already classifies it among large B-cell lymphomas.
+    WHO-HAEM5 also describes six immuno-morphological growth patterns, some linked to more aggressive
+    behaviour in retrospective series.
+  sources:
+    - who-haem5
+    - icc-2022
+    - cmp-bcell-who-icc
+testable_with:
+  clinicaltrials: open trials recruiting NLPHL, split by whether the regimen is Hodgkin-style or B-cell-directed
+    (as of 21 Dec 2026, only 2 interventional studies were open under this name)
+  how: Track the trial landscape and the published series by treatment strategy, and record how each describes
+    the growth pattern.
+difficulty: student
+needs:
+  - a browser

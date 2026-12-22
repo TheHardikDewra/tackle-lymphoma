@@ -1,0 +1,121 @@
+{
+ "about": "US lymphoma approvals that the FDA has withdrawn. An old label file can stay online after an approval ends, so scripts/refresh_approvals.py reads this list and never shows a withdrawn approval as current. Each row comes from the FDA's own notice in the Federal Register. The reasons are paraphrased from the notice.",
+ "how_checked": "On every run the script also reads the titles of all FDA withdrawal notices in the Federal Register (387 since 1995 on 22 Dec 2026), looks for every brand and ingredient name on the list and for the word lymphoma, and prints any notice that is not here yet.",
+ "checked": "2026-12-22",
+ "withdrawn": [
+  {
+   "ingredient": "tazemetostat",
+   "brand": "Tazverik",
+   "scope": "whole approval",
+   "date": "2026-06-22",
+   "named": "Follicular lymphoma",
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "why": "The trial meant to confirm the benefit in follicular lymphoma (SYMPHONY-1) showed a higher rate of second cancers in the group that took it. The company asked for the approval to end.",
+   "document_number": "2026-12367",
+   "url": "https://www.federalregister.gov/documents/2026/06/22/2026-12367/epizyme-inc-withdrawal-of-approval-of-new-drug-application-for-tazverik-tazemetostat-tablet-200"
+  },
+  {
+   "ingredient": "copanlisib",
+   "brand": "Aliqopa",
+   "scope": "whole approval",
+   "date": "2024-03-18",
+   "named": "Follicular lymphoma",
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "why": "The trial required after its accelerated approval did not confirm a clinical benefit in follicular lymphoma.",
+   "document_number": "2024-05619",
+   "url": "https://www.federalregister.gov/documents/2024/03/18/2024-05619/bayer-healthcare-pharmaceuticals-inc-withdrawal-of-approval-of-new-drug-application-for-aliqopa"
+  },
+  {
+   "ingredient": "ibrutinib",
+   "brand": "Imbruvica",
+   "scope": "these uses only",
+   "date": "2023-12-18",
+   "named": "Mantle cell lymphoma and marginal zone lymphoma",
+   "atlas_pages": [
+    "mantle-cell-lymphoma",
+    "malt-lymphoma",
+    "nodal-marginal-zone-lymphoma",
+    "splenic-marginal-zone-lymphoma"
+   ],
+   "why": "The trials required after accelerated approval did not confirm a clinical benefit for these two uses. Its other uses stay approved.",
+   "document_number": "2023-27662",
+   "url": "https://www.federalregister.gov/documents/2023/12/18/2023-27662/pharmacyclics-llc-withdrawal-of-approval-of-indications-for-mantle-cell-lymphoma-and-marginal-zone"
+  },
+  {
+   "ingredient": "umbralisib",
+   "brand": "Ukoniq",
+   "scope": "whole approval",
+   "date": "2022-05-31",
+   "named": "Marginal zone lymphoma and follicular lymphoma",
+   "atlas_pages": [
+    "follicular-lymphoma",
+    "malt-lymphoma",
+    "nodal-marginal-zone-lymphoma",
+    "splenic-marginal-zone-lymphoma"
+   ],
+   "why": "A trial in chronic lymphocytic leukaemia showed a possible higher risk of death and more serious side effects in the group that took it with an antibody.",
+   "document_number": "2022-11631",
+   "url": "https://www.federalregister.gov/documents/2022/05/31/2022-11631/tg-therapeutics-inc-withdrawal-of-approval-of-new-drug-application-for-ukoniq-umbralisib-tosylate"
+  },
+  {
+   "ingredient": "idelalisib",
+   "brand": "Zydelig",
+   "scope": "these uses only",
+   "date": "2022-05-26",
+   "named": "Relapsed follicular lymphoma and relapsed small lymphocytic lymphoma",
+   "atlas_pages": [
+    "follicular-lymphoma",
+    "cll-sll"
+   ],
+   "why": "The company asked to end these two uses while the trials required after accelerated approval were still missing. Its use in relapsed chronic lymphocytic leukaemia stays approved.",
+   "document_number": "2022-11277",
+   "url": "https://www.federalregister.gov/documents/2022/05/26/2022-11277/gilead-sciences-inc-withdrawal-of-approval-of-indications-for-relapsed-follicular-lymphoma-and",
+   "still_covers": [
+    "cll-sll"
+   ]
+  },
+  {
+   "ingredient": "romidepsin",
+   "brand": "Istodax",
+   "scope": "these uses only",
+   "date": "2022-05-09",
+   "named": "Peripheral T-cell lymphoma",
+   "atlas_pages": [
+    "ptcl-nos"
+   ],
+   "why": "The trial required after accelerated approval missed its main goal in peripheral T-cell lymphoma.",
+   "document_number": "2022-09889",
+   "url": "https://www.federalregister.gov/documents/2022/05/09/2022-09889/celgene-corporation-and-teva-pharmaceutical-industries-ltd-withdrawal-of-approval-of-peripheral"
+  },
+  {
+   "ingredient": "duvelisib",
+   "brand": "Copiktra",
+   "scope": "these uses only",
+   "date": "2022-04-13",
+   "named": "Relapsed or refractory follicular lymphoma",
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "why": "The trial meant to confirm its benefit in follicular lymphoma was not under way and would not be done, so the company asked to end this use. Its other uses stay approved.",
+   "document_number": "2022-07931",
+   "url": "https://www.federalregister.gov/documents/2022/04/13/2022-07931/secura-bio-inc-withdrawal-of-approval-of-relapsed-or-refractory-follicular-lymphoma-indication-for"
+  },
+  {
+   "ingredient": "tositumomab",
+   "brand": "Bexxar",
+   "scope": "these uses only",
+   "date": "2013-10-23",
+   "named": "Low-grade, follicular or transformed non-Hodgkin lymphoma not yet treated with rituximab",
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "why": "The trial required after accelerated approval was not completed.",
+   "document_number": "2013-24840",
+   "url": "https://www.federalregister.gov/documents/2013/10/23/2013-24840/glaxosmithkline-llc-withdrawal-of-approval-of-the-indication-for-treatment-of-patients-with-relapsed"
+  }
+ ]
+}

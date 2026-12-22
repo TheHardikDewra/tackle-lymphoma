@@ -1,0 +1,33 @@
+# Open Lymphoma open question OQ-010. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-010
+slug: cd19-loss-after-cart
+status: open
+lineage: B
+subtypes:
+  - dlbcl-nos
+question: How often does lymphoma escape CAR T-cells by dropping the target, and how often by something else?
+field_terms: Relative contribution of antigen loss, T-cell dysfunction and microenvironmental suppression to
+  CD19 CAR T-cell failure in large B-cell lymphoma.
+why_it_matters: The fix depends on the cause. Antigen loss argues for multi-target constructs; T-cell
+  exhaustion argues for better products or combinations.
+evidence_so_far:
+  summary: The tumour microenvironment has been reported to affect anti-CD19 CAR T efficacy, and registry work
+    has described late failures. The split between escape mechanisms is not settled.
+  sources:
+    - cart-tme-2024
+    - cart-late-failure-2026
+    - bispec-after-cart-2025
+testable_with:
+  geo_series:
+    - GSE267097
+    - GSE325315
+  how: Collate reported mechanisms from published relapse cohorts into one table with sample sizes and assay
+    used, and check how often antigen status was actually measured at relapse. GSE267097 (blood before CAR T)
+    and GSE325315 (cell-free RNA around CAR T) are public starting points, though neither measures the tumour's
+    CD19 at relapse directly.
+  caveat: Paired pre and post CAR T tumour data is rarely public; the honest first step is a
+    measurement-availability audit.
+difficulty: researcher
+needs:
+  - systematic review method

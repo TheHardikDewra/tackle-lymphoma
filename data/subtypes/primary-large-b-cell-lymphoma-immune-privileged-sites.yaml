@@ -1,0 +1,119 @@
+# Open Lymphoma atlas: Primary large B-cell lymphoma of immune-privileged sites
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: primary-large-b-cell-lymphoma-immune-privileged-sites
+depth: full
+names:
+  who_haem5: Primary large B-cell lymphoma of immune-privileged sites
+  icc_2022: Primary diffuse large B-cell lymphoma of CNS; primary diffuse large B-cell lymphoma of testis
+  short: LBCL of immune-privileged sites
+  also_called:
+    - primary CNS lymphoma
+    - primary vitreoretinal lymphoma
+    - primary testicular lymphoma
+classification:
+  lineage: B
+  family: Large B-cell lymphomas
+  new_in_haem5: true
+  who_vs_icc:
+    text: WHO-HAEM5 made one new umbrella for the brain, the eye (vitreoretina) and the testis. The ICC keeps
+      primary DLBCL of the CNS and of the testis as separate entities and folds eye disease into CNS.
+    sources:
+      - who-haem5
+      - cmp-bcell-who-icc
+summary:
+  text: Large B-cell lymphoma that starts behind the blood-brain, blood-retina or blood-testis barrier, in
+    places the immune system watches less closely.
+  sources:
+    - who-haem5
+cell_of_origin:
+  text: Activated B-cell phenotype, usually CD10-negative, MUM1-positive and BCL6-positive, and EBV-negative.
+    Its genomic signature matches the C5, MCD and MYD88 groups of DLBCL.
+  sources:
+    - who-haem5
+epidemiology:
+  typical_age:
+    text: Usually over age 60.
+    sources:
+      - who-haem5
+genetics:
+  - alteration: MYD88 and CD79B mutations together
+    kind: mutation
+    genes:
+      - MYD88
+      - CD79B
+    text: Concomitant MYD88 and CD79B mutations are shared across the three sites.
+    sources:
+      - who-haem5
+  - alteration: Loss of MHC class I and II and B2M
+    kind: other
+    genes:
+      - B2M
+    text: Genetic inactivation of MHC class I and II and B2M, with loss of the proteins, helps the tumour hide
+      from immune cells.
+    sources:
+      - who-haem5
+diagnosis:
+  facts:
+    - text: The tumour tends to spread to other immune-privileged sites. Eye disease may come with or after brain
+        disease, and testicular disease tends to come back in the brain or the other testis.
+      sources:
+        - who-haem5
+  markers:
+    - name: CD10
+      role: Usually negative
+      sources:
+        - who-haem5
+    - name: MUM1
+      role: Usually positive
+      sources:
+        - who-haem5
+    - name: BCL6
+      role: Usually positive
+      sources:
+        - who-haem5
+    - name: EBV
+      role: Negative
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: EANO
+      title: EANO guidelines for treatment of primary central nervous system lymphoma
+      year: 2023
+      sources:
+        - eano-pcnsl-2023
+    - body: EHA-ESMO
+      title: "Primary central nervous system lymphomas: EHA-ESMO Clinical Practice Guideline"
+      year: 2024
+      sources:
+        - eha-esmo-pcnsl-2024
+trials:
+  registry_key: primary-cns-lymphoma
+  note: Counts the brain site only, by the phrase primary central nervous system lymphoma. There is no MeSH term.
+datasets:
+  cbioportal:
+    - pcnsl_msk_2024
+    - pcnsl_mayo_2015
+  geo:
+    - GSE61578
+open_questions:
+  - OQ-023
+patient_resources:
+  - name: "Lymphoma Action (UK charity): central nervous system lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/central-nervous-system-cns-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence for each of the three sites
+    how: Use the published subtype tables or a registry paper that splits CNS, eye and testis.
+    issue: GFI-001
+  - what: Which lymphoma drugs have measured brain exposure
+    how: Collect studies that measured drug levels in spinal fluid or brain tissue, one row per drug and paper.
+      See OQ-023.
+review:
+  status: draft
+  last_checked: 2026-12-22

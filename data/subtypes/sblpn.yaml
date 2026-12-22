@@ -1,0 +1,32 @@
+# Open Lymphoma atlas: Splenic B-cell lymphoma/leukaemia with prominent nucleoli
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# This is a stub. Turning it into a full page is a good first issue: see issues/GOOD-FIRST-ISSUES.md.
+slug: sblpn
+depth: stub
+names:
+  who_haem5: Splenic B-cell lymphoma/leukaemia with prominent nucleoli
+  icc_2022: "Splenic B-cell lymphoma/leukemia, unclassifiable: hairy cell leukemia-variant (provisional)"
+classification:
+  lineage: B
+  family: Splenic B-cell lymphomas and leukaemias
+  new_in_haem5: true
+summary:
+  text: Replaces hairy cell leukaemia variant and CD5-negative B-PLL. About 0.4% of chronic lymphoid cancers,
+    mainly in older people. It lacks the hairy cell markers CD25, annexin A1, TRAP and CD123, behaves more
+    aggressively than hairy cell leukaemia and resists single-agent cladribine.
+  sources:
+    - who-haem5
+patient_resources:
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: "A full page: cell of origin, genetics, diagnosis markers, guideline names, trial counts and datasets,
+      each with a citation"
+    how: Follow CONTRIBUTING.md, section Turn a stub into a page. Start from the WHO-HAEM5 section on this entity
+      (who-haem5, open access) and add one cited fact per line.
+review:
+  status: stub
+  last_checked: 2026-12-21

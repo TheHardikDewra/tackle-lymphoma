@@ -1,0 +1,137 @@
+# Open Lymphoma atlas: Burkitt lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: burkitt-lymphoma
+depth: full
+names:
+  who_haem5: Burkitt lymphoma
+  icc_2022: null
+  short: BL
+classification:
+  lineage: B
+  family: Burkitt lymphoma
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-bcell-who-icc
+summary:
+  text: An aggressive B-cell lymphoma of medium-sized cells with a germinal-centre phenotype and an IG::MYC
+    rearrangement.
+  sources:
+    - who-haem5
+genetics:
+  - alteration: IG::MYC rearrangement
+    kind: fusion
+    genes:
+      - MYC
+    text: The defining genetic change.
+    sources:
+      - who-haem5
+  - alteration: EBV-positive and EBV-negative groups
+    kind: virus
+    genes:
+      - TCF3
+      - ID3
+    text: EBV-positive and EBV-negative Burkitt lymphoma form separate biological groups wherever the patient
+      lives. EBV-positive cases show more somatic hypermutation, fewer driver mutations (especially in
+      apoptosis genes) and fewer mutations in TCF3 or its repressor ID3.
+    sources:
+      - who-haem5
+  - alteration: Genetic subgroups across ages
+    kind: signature
+    text: Genetic subgroups across adult and child disease were described in 2023, after genome-wide work on
+      endemic and sporadic cases in 2019.
+    sources:
+      - burkitt-subgroups-2023
+      - burkitt-endemic-2019
+  - alteration: Most often mutated genes in one public cohort
+    kind: mutation
+    genes:
+      - MYC
+      - ID3
+      - TP53
+      - CCND3
+      - TCF3
+    frequency: MYC 47.2% (51 of 108)
+    text: In the MD Anderson cohort (108 samples, 380-gene panel), MYC was mutated in 47.2% (51 of 108), ID3 in
+      36.1%, TP53 in 31.5%, CCND3 in 29.6% and TCF3 in 17.6%. Measured by this repo's analysis 01
+      (analyses/01-mutation-frequencies) from cBioPortal on 21 Dec 2026.
+    sources:
+      - mdacc-mbn-preprint
+      - cbioportal-api
+diagnosis:
+  facts:
+    - text: The old endemic, sporadic and immunodeficiency-associated split is replaced by EBV status.
+      sources:
+        - who-haem5
+  markers:
+    - name: CD10
+      role: Positive
+      sources:
+        - who-haem5
+    - name: BCL6
+      role: Positive
+      sources:
+        - who-haem5
+    - name: BCL2
+      role: Negative or weak
+      sources:
+        - who-haem5
+    - name: Ki67
+      role: Above 95%
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: ERN-EuroBloodNet
+      title: "Diagnosis and treatment of Burkitt lymphoma in adults: clinical practice guidelines from
+        ERN-EuroBloodNet"
+      year: 2025
+      sources:
+        - ern-burkitt-2025
+    - body: NCCN
+      title: B-Cell Lymphomas, Version 4.2026
+      year: 2026
+      sources:
+        - nccn-bcell-2026
+    - body: NCCN
+      title: Pediatric Aggressive Mature B-Cell Lymphomas, Version 3.2022
+      year: 2022
+      sources:
+        - nccn-ped-bcell-2022
+    - body: EHA-ESMO
+      title: "Human immunodeficiency virus-associated lymphomas: EHA-ESMO Clinical Practice Guideline"
+      year: 2024
+      sources:
+        - eha-esmo-hiv-2024
+trials:
+  registry_key: burkitt-lymphoma
+datasets:
+  cbioportal:
+    - mbn_sfu_2023
+    - mbn_mdacc_2013
+  gdc:
+    - CGCI-BLGSP
+  geo:
+    - GSE132929
+  civic:
+    - 205
+open_questions:
+  - OQ-012
+  - OQ-024
+patient_resources:
+  - name: "Lymphoma Action (UK charity): Burkitt lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/burkitt-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence by region, and the share of cases that are EBV-positive in each
+    how: Use GLOBOCAN-era registry papers and cite each regional figure separately.
+    issue: GFI-006
+review:
+  status: draft
+  last_checked: 2026-12-22

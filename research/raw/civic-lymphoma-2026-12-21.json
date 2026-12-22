@@ -1,0 +1,410 @@
+{
+ "generated": "2026-12-21",
+ "source": "CIViC GraphQL API (civicdb.org/api/graphql)",
+ "licence": "CC0 1.0",
+ "query": "diseases(name: \"lymphoma\")",
+ "disease_count": 57,
+ "evidence_items_total": 535,
+ "diseases_with_zero_evidence": 24,
+ "diseases": [
+  {
+   "civic_disease_id": 3014,
+   "name": "B-lymphoblastic Leukemia/lymphoma, BCR-ABL1\u2013like",
+   "doid": "0080650",
+   "evidence_items": 128,
+   "url": "https://civicdb.org/diseases/3014/summary"
+  },
+  {
+   "civic_disease_id": 45,
+   "name": "Diffuse Large B-cell Lymphoma",
+   "doid": "0050745",
+   "evidence_items": 126,
+   "url": "https://civicdb.org/diseases/45/summary"
+  },
+  {
+   "civic_disease_id": 3005,
+   "name": "B-lymphoblastic Leukemia/lymphoma",
+   "doid": "0080630",
+   "evidence_items": 110,
+   "url": "https://civicdb.org/diseases/3005/summary"
+  },
+  {
+   "civic_disease_id": 38,
+   "name": "Mantle Cell Lymphoma",
+   "doid": "0050746",
+   "evidence_items": 33,
+   "url": "https://civicdb.org/diseases/38/summary"
+  },
+  {
+   "civic_disease_id": 205,
+   "name": "Burkitt Lymphoma",
+   "doid": "8584",
+   "evidence_items": 27,
+   "url": "https://civicdb.org/diseases/205/summary"
+  },
+  {
+   "civic_disease_id": 348,
+   "name": "Anaplastic Large Cell Lymphoma",
+   "doid": "0050744",
+   "evidence_items": 15,
+   "url": "https://civicdb.org/diseases/348/summary"
+  },
+  {
+   "civic_disease_id": 51,
+   "name": "Follicular Lymphoma",
+   "doid": "0050873",
+   "evidence_items": 15,
+   "url": "https://civicdb.org/diseases/51/summary"
+  },
+  {
+   "civic_disease_id": 95,
+   "name": "Lymphoma",
+   "doid": "0060058",
+   "evidence_items": 9,
+   "url": "https://civicdb.org/diseases/95/summary"
+  },
+  {
+   "civic_disease_id": 191,
+   "name": "Chronic Lymphocytic Leukemia/small Lymphocytic Lymphoma",
+   "doid": "6354",
+   "evidence_items": 8,
+   "url": "https://civicdb.org/diseases/191/summary"
+  },
+  {
+   "civic_disease_id": 3013,
+   "name": "B-lymphoblastic Leukemia/lymphoma With TCF3-PBX1",
+   "doid": "0080649",
+   "evidence_items": 6,
+   "url": "https://civicdb.org/diseases/3013/summary"
+  },
+  {
+   "civic_disease_id": 3007,
+   "name": "B-lymphoblastic Leukemia/lymphoma With BCR-ABL1",
+   "doid": "0080643",
+   "evidence_items": 5,
+   "url": "https://civicdb.org/diseases/3007/summary"
+  },
+  {
+   "civic_disease_id": 333,
+   "name": "Adult T-cell Leukemia/lymphoma",
+   "doid": "0050523",
+   "evidence_items": 4,
+   "url": "https://civicdb.org/diseases/333/summary"
+  },
+  {
+   "civic_disease_id": 198,
+   "name": "B-cell Lymphoma",
+   "doid": "707",
+   "evidence_items": 4,
+   "url": "https://civicdb.org/diseases/198/summary"
+  },
+  {
+   "civic_disease_id": 3009,
+   "name": "B-lymphoblastic Leukemia/lymphoma With ETV6-RUNX1",
+   "doid": "0080645",
+   "evidence_items": 4,
+   "url": "https://civicdb.org/diseases/3009/summary"
+  },
+  {
+   "civic_disease_id": 3400,
+   "name": "Non-Hodgkin Lymphoma",
+   "doid": "0060060",
+   "evidence_items": 4,
+   "url": "https://civicdb.org/diseases/3400/summary"
+  },
+  {
+   "civic_disease_id": 3545,
+   "name": "B-cell Non-Hodgkin Lymphoma",
+   "doid": null,
+   "evidence_items": 3,
+   "url": "https://civicdb.org/diseases/3545/summary"
+  },
+  {
+   "civic_disease_id": 3539,
+   "name": "B-lymphoblastic Leukaemia/lymphoma With KMT2A Rearrangement",
+   "doid": null,
+   "evidence_items": 3,
+   "url": "https://civicdb.org/diseases/3539/summary"
+  },
+  {
+   "civic_disease_id": 3536,
+   "name": "B-lymphoblastic Leukaemia/lymphoma With Other Defined Genetic Alterations",
+   "doid": null,
+   "evidence_items": 3,
+   "url": "https://civicdb.org/diseases/3536/summary"
+  },
+  {
+   "civic_disease_id": 3012,
+   "name": "B-lymphoblastic Leukemia/lymphoma With IGH::IL3 Fusion",
+   "doid": "0080648",
+   "evidence_items": 3,
+   "url": "https://civicdb.org/diseases/3012/summary"
+  },
+  {
+   "civic_disease_id": 3491,
+   "name": "B-lymphoblastic Leukemia/lymphoma With TCF3::HLF Fusion",
+   "doid": null,
+   "evidence_items": 3,
+   "url": "https://civicdb.org/diseases/3491/summary"
+  },
+  {
+   "civic_disease_id": 3090,
+   "name": "Diffuse Large B-cell Lymphoma Activated B-cell Type",
+   "doid": "0080996",
+   "evidence_items": 3,
+   "url": "https://civicdb.org/diseases/3090/summary"
+  },
+  {
+   "civic_disease_id": 3505,
+   "name": "Large B-cell Lymphoma With IRF4 Rearrangement",
+   "doid": null,
+   "evidence_items": 3,
+   "url": "https://civicdb.org/diseases/3505/summary"
+  },
+  {
+   "civic_disease_id": 317,
+   "name": "Lymphoplasmacytic Lymphoma",
+   "doid": "0060901",
+   "evidence_items": 3,
+   "url": "https://civicdb.org/diseases/317/summary"
+  },
+  {
+   "civic_disease_id": 3472,
+   "name": "High-grade B-cell Lymphoma, With MYC And BCL2 Rearrangements",
+   "doid": null,
+   "evidence_items": 2,
+   "url": "https://civicdb.org/diseases/3472/summary"
+  },
+  {
+   "civic_disease_id": 56,
+   "name": "Peripheral T-cell Lymphoma",
+   "doid": "0050749",
+   "evidence_items": 2,
+   "url": "https://civicdb.org/diseases/56/summary"
+  },
+  {
+   "civic_disease_id": 27,
+   "name": "T-cell Lymphoblastic Leukemia/lymphoma",
+   "doid": "715",
+   "evidence_items": 2,
+   "url": "https://civicdb.org/diseases/27/summary"
+  },
+  {
+   "civic_disease_id": 3008,
+   "name": "B-lymphoblastic Leukemia/lymphoma MLL Rearranged",
+   "doid": "0080644",
+   "evidence_items": 1,
+   "url": "https://civicdb.org/diseases/3008/summary"
+  },
+  {
+   "civic_disease_id": 3015,
+   "name": "B-lymphoblastic Leukemia/lymphoma With IAMP21",
+   "doid": "0080651",
+   "evidence_items": 1,
+   "url": "https://civicdb.org/diseases/3015/summary"
+  },
+  {
+   "civic_disease_id": 3091,
+   "name": "Diffuse Large B-cell Lymphoma Germinal Center B-cell Type",
+   "doid": "0080997",
+   "evidence_items": 1,
+   "url": "https://civicdb.org/diseases/3091/summary"
+  },
+  {
+   "civic_disease_id": 3172,
+   "name": "EZB Diffuse Large B-cell Lymphoma",
+   "doid": "0081065",
+   "evidence_items": 1,
+   "url": "https://civicdb.org/diseases/3172/summary"
+  },
+  {
+   "civic_disease_id": 2064,
+   "name": "Hodgkin's Lymphoma",
+   "doid": "8567",
+   "evidence_items": 1,
+   "url": "https://civicdb.org/diseases/2064/summary"
+  },
+  {
+   "civic_disease_id": 3173,
+   "name": "MCD Diffuse Large B-cell Lymphoma",
+   "doid": "0081066",
+   "evidence_items": 1,
+   "url": "https://civicdb.org/diseases/3173/summary"
+  },
+  {
+   "civic_disease_id": 3043,
+   "name": "Nasal Type Extranodal NK/T-cell Lymphoma",
+   "doid": "0080797",
+   "evidence_items": 1,
+   "url": "https://civicdb.org/diseases/3043/summary"
+  },
+  {
+   "civic_disease_id": 3176,
+   "name": "A53 Diffuse Large B-cell Lymphoma",
+   "doid": "0081069",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3176/summary"
+  },
+  {
+   "civic_disease_id": 3242,
+   "name": "Angioimmunoblastic T-cell Lymphoma",
+   "doid": "0111147",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3242/summary"
+  },
+  {
+   "civic_disease_id": 3556,
+   "name": "B-lymphoblastic Leukaemia/lymphoma With BCR::ABL1-like Features",
+   "doid": null,
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3556/summary"
+  },
+  {
+   "civic_disease_id": 3437,
+   "name": "B-lymphoblastic Leukemia/lymphoma With DUX4 Rearrangements",
+   "doid": null,
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3437/summary"
+  },
+  {
+   "civic_disease_id": 3010,
+   "name": "B-lymphoblastic Leukemia/lymphoma With Hyperdiploidy",
+   "doid": "0080646",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3010/summary"
+  },
+  {
+   "civic_disease_id": 3011,
+   "name": "B-lymphoblastic Leukemia/lymphoma With Hypodiploidy",
+   "doid": "0080647",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3011/summary"
+  },
+  {
+   "civic_disease_id": 3504,
+   "name": "B-lymphoblastic Leukemia/lymphoma With IGH::IL3",
+   "doid": null,
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3504/summary"
+  },
+  {
+   "civic_disease_id": 3433,
+   "name": "B-lymphoblastic Leukemia/lymphoma With PAX5 P80R",
+   "doid": null,
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3433/summary"
+  },
+  {
+   "civic_disease_id": 3171,
+   "name": "BN2 Diffuse Large B-cell Lymphoma",
+   "doid": "0081064",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3171/summary"
+  },
+  {
+   "civic_disease_id": 1449,
+   "name": "Childhood Lymphoma",
+   "doid": "5823",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/1449/summary"
+  },
+  {
+   "civic_disease_id": 3177,
+   "name": "EZB-MYC+ Diffuse Large B-cell Lymphoma",
+   "doid": "0081070",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3177/summary"
+  },
+  {
+   "civic_disease_id": 3178,
+   "name": "EZB-MYC- Diffuse Large B-cell Lymphoma",
+   "doid": "0081071",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3178/summary"
+  },
+  {
+   "civic_disease_id": 68,
+   "name": "Extranodal Marginal Zone Lymphoma Of Mucosa-associated Lymphoid Tissue",
+   "doid": "0050909",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/68/summary"
+  },
+  {
+   "civic_disease_id": 3405,
+   "name": "Lymphomatoid Granulomatosis",
+   "doid": "0081307",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3405/summary"
+  },
+  {
+   "civic_disease_id": 55,
+   "name": "Marginal Zone Lymphoma",
+   "doid": "0050748",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/55/summary"
+  },
+  {
+   "civic_disease_id": 54,
+   "name": "Mature T-cell And NK-cell Lymphoma",
+   "doid": "0050743",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/54/summary"
+  },
+  {
+   "civic_disease_id": 3174,
+   "name": "N1 Diffuse Large B-cell Lymphoma",
+   "doid": "0081067",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3174/summary"
+  },
+  {
+   "civic_disease_id": 3170,
+   "name": "Plasmablastic Lymphoma",
+   "doid": "0080779",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3170/summary"
+  },
+  {
+   "civic_disease_id": 3169,
+   "name": "Primary Mediastinal B-cell Lymphoma",
+   "doid": "0080210",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3169/summary"
+  },
+  {
+   "civic_disease_id": 3168,
+   "name": "Relapsed/refractory Diffuse Large B-cell Lymphoma",
+   "doid": "0080192",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3168/summary"
+  },
+  {
+   "civic_disease_id": 3175,
+   "name": "ST2 Diffuse Large B-cell Lymphoma",
+   "doid": "0081068",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3175/summary"
+  },
+  {
+   "civic_disease_id": 2987,
+   "name": "Systemic Epstein-Barr Virus Positive T-cell Lymphoma Of Childhood",
+   "doid": "0070324",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/2987/summary"
+  },
+  {
+   "civic_disease_id": 2994,
+   "name": "T-cell Childhood Lymphoblastic Lymphoma",
+   "doid": "0080148",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/2994/summary"
+  },
+  {
+   "civic_disease_id": 3406,
+   "name": "T-cell Non-Hodgkin Lymphoma",
+   "doid": "0081312",
+   "evidence_items": 0,
+   "url": "https://civicdb.org/diseases/3406/summary"
+  }
+ ]
+}

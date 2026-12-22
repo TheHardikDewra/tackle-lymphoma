@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: >-
+  If you use Open Lymphoma data or code, please cite it as below.
+  Please cite the original papers too: every fact in the atlas names its source.
+title: "Open Lymphoma: an open, cited atlas of lymphoma subtypes, open research questions and reproducible analyses"
+type: dataset
+url: "https://open-lymphoma.vercel.app"
+authors:
+  - name: Open Lymphoma contributors
+license:
+  - MIT
+  - CC-BY-4.0
+version: 0.1.0
+date-released: 2026-12-22
+keywords:
+  - lymphoma
+  - WHO-HAEM5
+  - open data
+  - cancer genomics
+  - clinical trials
+  - cBioPortal
+abstract: >-
+  An atlas of the 111 lymphoid entries in the 2022 WHO (WHO-HAEM5) and ICC classifications: 106 in
+  WHO-HAEM5 and 5 that only the ICC lists. Each fact carries a citation. It adds a board of open research questions
+  tied to public datasets, and reproducible analyses with pinned data. Not medical advice.

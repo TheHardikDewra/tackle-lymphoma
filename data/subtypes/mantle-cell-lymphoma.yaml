@@ -1,0 +1,160 @@
+# Open Lymphoma atlas: Mantle cell lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: mantle-cell-lymphoma
+depth: full
+names:
+  who_haem5: Mantle cell lymphoma
+  icc_2022: null
+  short: MCL
+classification:
+  lineage: B
+  family: Mantle cell lymphoma
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-bcell-who-icc
+summary:
+  text: A B-cell lymphoma defined by the IGH::CCND1 fusion. Its behaviour ranges from slow to very aggressive,
+    linked to proliferation rate and TP53 mutation.
+  sources:
+    - who-haem5
+    - eha-mcl-2025
+epidemiology:
+  typical_age:
+    text: Median age at diagnosis is about 70, and it is more common in men.
+    sources:
+      - eha-mcl-2025
+genetics:
+  - alteration: IGH::CCND1 fusion, t(11;14)(q13;q32)
+    kind: fusion
+    genes:
+      - IGH
+      - CCND1
+    frequency: at least 95%
+    text: Present in at least 95% of cases. IGK or IGL sometimes partner CCND1, and cases with strong cyclin D1
+      but no visible rearrangement carry hidden IGK or IGL enhancer rearrangements with CCND1.
+    sources:
+      - who-haem5
+  - alteration: CCND2, CCND3 or CCNE rearrangement
+    kind: fusion
+    genes:
+      - CCND2
+      - CCND3
+    text: The small cyclin D1-negative group carries CCND2, CCND3 or CCNE rearrangements instead.
+    sources:
+      - who-haem5
+  - alteration: TP53 mutation
+    kind: mutation
+    genes:
+      - TP53
+    text: One of the best-established high-risk markers.
+    sources:
+      - who-haem5
+  - alteration: Most often mutated genes in one public cohort
+    kind: mutation
+    genes:
+      - ATM
+      - KMT2D
+      - UBR5
+      - TP53
+    frequency: ATM 45.9% (90 of 196)
+    text: In the MD Anderson cohort (196 MCL samples, 380-gene panel), ATM was mutated in 45.9% (90 of 196), KMT2D
+      in 17.3%, UBR5 in 15.8% and TP53 in 12.8%. Measured by this repo's analysis 01
+      (analyses/01-mutation-frequencies) from cBioPortal on 21 Dec 2026.
+    sources:
+      - mdacc-mbn-preprint
+      - cbioportal-api
+diagnosis:
+  facts:
+    - text: "High-risk features: pleomorphic or blastoid cells, a high Ki67 proliferation index, p53 expression and
+        TP53 mutation."
+      sources:
+        - who-haem5
+    - text: "In situ mantle cell neoplasm is rare and usually found by chance: mantle zones colonised by B cells
+        with an IG::CCND1 fusion."
+      sources:
+        - who-haem5
+  markers:
+    - name: Cyclin D1
+      role: Strongly expressed in most cases
+      sources:
+        - who-haem5
+    - name: Ki67
+      role: A high proliferation index marks high risk
+      sources:
+        - who-haem5
+    - name: p53
+      role: Expression marks high risk
+      sources:
+        - who-haem5
+treatment:
+  facts:
+    - text: Most people present with spread disease that needs systemic treatment.
+      sources:
+        - eha-mcl-2025
+    - text: Outcomes for TP53-mutated disease were reported separately in 2025, and a chemotherapy-free combination
+        of zanubrutinib, obinutuzumab and venetoclax was studied first-line in TP53-mutated disease.
+      sources:
+        - mcl-tp53-outcomes-2025
+        - mcl-tp53-zanu-2025
+    - text: For relapsed disease, options named include CAR T-cell therapy, newer BTK-targeting drugs, BCL2
+        inhibitors and T-cell engagers.
+      sources:
+        - eha-mcl-2025
+    - text: Circulating tumour DNA features linked to response in relapsed disease were described in 2025.
+      sources:
+        - mcl-ctdna-2025
+  guidelines:
+    - body: EHA
+      title: EHA-EU MCL network guidelines for diagnosis and treatment of mantle cell lymphoma
+      year: 2025
+      names_first_line: For older people the abstract names immunochemotherapy such as rituximab-bendamustine as
+        still the standard, possibly to be challenged by rituximab plus a covalent BTK inhibitor. It says
+        adding covalent BTK inhibitors may improve outcome at all ages, though cure is not shown.
+      sources:
+        - eha-mcl-2025
+    - body: BSH
+      title: Diagnosis and management of mantle cell lymphoma
+      year: 2024
+      sources:
+        - bsh-mcl-2024
+    - body: NCCN
+      title: B-Cell Lymphomas, Version 4.2026
+      year: 2026
+      sources:
+        - nccn-bcell-2026
+trials:
+  registry_key: mantle-cell-lymphoma
+datasets:
+  cbioportal:
+    - mcl_idibips_2013
+    - mbn_mdacc_2013
+  geo:
+    - GSE132929
+    - GSE146814
+    - GSE32018
+  civic:
+    - 38
+open_questions:
+  - OQ-008
+  - OQ-032
+patient_resources:
+  - name: "Lymphoma Action (UK charity): mantle cell lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/mantle-cell-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: US incidence
+    how: Transcribe the mantle cell row from the published US table (teras-2016-us-subtypes).
+    issue: GFI-003
+  - what: A larger public MCL genomics cohort with outcome
+    how: The only dedicated cBioPortal study has 29 exomes. Search for more and add verified ids.
+    issue: GFI-037
+review:
+  status: draft
+  last_checked: 2026-12-21

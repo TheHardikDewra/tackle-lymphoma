@@ -1,0 +1,29 @@
+name: Propose an analysis
+description: A reproducible analysis of public data, for the analyses/ folder.
+title: "Analysis: "
+labels: ["analysis"]
+body:
+  - type: input
+    id: question
+    attributes:
+      label: Which question does it work on?
+      placeholder: OQ-024
+  - type: textarea
+    id: data
+    attributes:
+      label: Data, pinned
+      description: Exact dataset ids and API calls.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method in a few lines
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits you already expect
+    validations:
+      required: true

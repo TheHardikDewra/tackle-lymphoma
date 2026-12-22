@@ -1,0 +1,287 @@
+{
+ "seer-statfacts-nhl": {
+  "type": "statistics",
+  "name": "SEER Cancer Stat Facts: Non-Hodgkin Lymphoma",
+  "publisher": "National Cancer Institute (US)",
+  "url": "https://seer.cancer.gov/statfacts/html/nhl.html",
+  "accessed": "2026-12-21",
+  "note": "New cases from SEER 12; deaths from US Mortality. Figures for 2026 are estimates.",
+  "terms": "https://seer.cancer.gov/data/citation.html"
+ },
+ "seer-statfacts-hodgkin": {
+  "type": "statistics",
+  "name": "SEER Cancer Stat Facts: Hodgkin Lymphoma",
+  "publisher": "National Cancer Institute (US)",
+  "url": "https://seer.cancer.gov/statfacts/html/hodg.html",
+  "accessed": "2026-12-21",
+  "note": "New cases from SEER 12; deaths from US Mortality. Figures for 2026 are estimates."
+ },
+ "seer-statfacts-cll": {
+  "type": "statistics",
+  "name": "SEER Cancer Stat Facts: Chronic Lymphocytic Leukemia",
+  "publisher": "National Cancer Institute (US)",
+  "url": "https://seer.cancer.gov/statfacts/html/clyl.html",
+  "accessed": "2026-12-21",
+  "note": "Figures for 2026 are estimates."
+ },
+ "seer-statfacts-dlbcl": {
+  "type": "statistics",
+  "name": "SEER Cancer Stat Facts: Diffuse Large B-Cell Lymphoma",
+  "publisher": "National Cancer Institute (US)",
+  "url": "https://seer.cancer.gov/statfacts/html/dlbcl.html",
+  "accessed": "2026-12-22",
+  "note": "Rates for 2019 to 2023, relative survival for people diagnosed from 2016 to 2022."
+ },
+ "seer-statfacts-follicular": {
+  "type": "statistics",
+  "name": "SEER Cancer Stat Facts: Follicular Lymphoma",
+  "publisher": "National Cancer Institute (US)",
+  "url": "https://seer.cancer.gov/statfacts/html/follicular.html",
+  "accessed": "2026-12-22",
+  "note": "Rates for 2019 to 2023, relative survival for people diagnosed from 2016 to 2022."
+ },
+ "seer-explorer": {
+  "type": "statistics",
+  "name": "SEER*Explorer",
+  "publisher": "National Cancer Institute (US)",
+  "url": "https://seer.cancer.gov/statistics-network/explorer/",
+  "accessed": "2026-12-21",
+  "note": "Interactive incidence and survival by site. Its API needs a free key, which this project has not requested yet, so no SEER*Explorer number is used in the atlas."
+ },
+ "iarc-gco-cancer-today": {
+  "type": "statistics",
+  "name": "Global Cancer Observatory: Cancer Today (GLOBOCAN 2024)",
+  "publisher": "International Agency for Research on Cancer, WHO",
+  "url": "https://gco.iarc.who.int/today/",
+  "accessed": "2026-12-22",
+  "note": "GLOBOCAN 2024 estimates, version 1.0, July 2026. The site has no documented open API, so the numbers in this repo come from its public fact sheets (PDF) and the GLOBOCAN papers."
+ },
+ "iarc-factsheet-nhl-2024": {
+  "type": "statistics",
+  "name": "GLOBOCAN 2024 fact sheet: Non-Hodgkin lymphoma (PDF)",
+  "publisher": "International Agency for Research on Cancer, WHO",
+  "url": "https://gco.iarc.who.int/media/globocan/factsheets/cancers/34-non-hodgkin-lymphoma-fact-sheet.pdf",
+  "accessed": "2026-12-22",
+  "note": "Printed 8 July 2026. New cases, deaths, rates, ranks and the split by continent."
+ },
+ "iarc-factsheet-hodgkin-2024": {
+  "type": "statistics",
+  "name": "GLOBOCAN 2024 fact sheet: Hodgkin lymphoma (PDF)",
+  "publisher": "International Agency for Research on Cancer, WHO",
+  "url": "https://gco.iarc.who.int/media/globocan/factsheets/cancers/33-hodgkin-lymphoma-fact-sheet.pdf",
+  "accessed": "2026-12-22",
+  "note": "Printed 8 July 2026. New cases, deaths, rates, ranks and the split by continent."
+ },
+ "clinicaltrials-api-v2": {
+  "type": "registry",
+  "name": "ClinicalTrials.gov API v2",
+  "publisher": "US National Library of Medicine",
+  "url": "https://clinicaltrials.gov/data-api/api",
+  "accessed": "2026-12-21",
+  "note": "Trial counts in this repo come from research/scripts/refresh_trials.py. API version 2.0.5, registry dataTimestamp 2026-12-18T10:00:05.",
+  "terms": "https://clinicaltrials.gov/about-site/terms-conditions"
+ },
+ "openfda-drugsfda": {
+  "type": "regulatory",
+  "name": "openFDA Drugs@FDA API",
+  "publisher": "US Food and Drug Administration",
+  "url": "https://open.fda.gov/apis/drug/drugsfda/",
+  "accessed": "2026-12-22",
+  "note": "Used for first US approval dates of small molecules and antibodies. Does not contain indications or cell therapies."
+ },
+ "fda-cell-gene-therapy": {
+  "type": "regulatory",
+  "name": "FDA Approved Cellular and Gene Therapy Products",
+  "publisher": "US Food and Drug Administration",
+  "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+  "accessed": "2026-12-21",
+  "note": "CAR T products are licensed by CBER and are listed here, not in Drugs@FDA. Approval letter dates were read from each product page."
+ },
+ "ema-medicines": {
+  "type": "regulatory",
+  "name": "European Medicines Agency: Medicines",
+  "publisher": "European Medicines Agency",
+  "url": "https://www.ema.europa.eu/en/medicines",
+  "accessed": "2026-12-22",
+  "note": "The EMA page of each medicine is linked from the atlas pages that list it."
+ },
+ "cbioportal": {
+  "type": "dataset-portal",
+  "name": "cBioPortal for Cancer Genomics",
+  "url": "https://www.cbioportal.org/",
+  "api": "https://docs.cbioportal.org/web-api-and-clients/",
+  "accessed": "2026-12-21",
+  "note": "24 of 556 studies hold lymphoid neoplasms (checked 21 Dec 2026). Study ids are recorded per subtype.",
+  "licence": "ODC-ODbL for the portal's own aggregated data; each study keeps its publication's terms"
+ },
+ "gdc": {
+  "type": "dataset-portal",
+  "name": "NCI Genomic Data Commons",
+  "url": "https://portal.gdc.cancer.gov/",
+  "api": "https://docs.gdc.cancer.gov/API/Users_Guide/Getting_Started/",
+  "accessed": "2026-12-21",
+  "note": "12 projects hold lymphoid cases, including NCICCR-DLBCL (489 cases) and CGCI-BLGSP (324 cases). Raw sequence data is controlled access through dbGaP; summary and open tiers are public."
+ },
+ "geo": {
+  "type": "dataset-portal",
+  "name": "NCBI Gene Expression Omnibus",
+  "url": "https://www.ncbi.nlm.nih.gov/geo/",
+  "accessed": "2026-12-21",
+  "note": "Accessions used in this repo were verified with the Entrez esummary API (db=gds)."
+ },
+ "civic": {
+  "type": "knowledgebase",
+  "name": "CIViC: Clinical Interpretation of Variants in Cancer",
+  "url": "https://civicdb.org/",
+  "api": "https://civicdb.org/api/graphiql",
+  "accessed": "2026-12-21",
+  "licence": "CC0 1.0",
+  "note": "57 lymphoma diseases carry 535 evidence items in total; 24 of them carry none (checked 21 Dec 2026, research/raw/civic-lymphoma-2026-12-21.json)."
+ },
+ "oncokb": {
+  "type": "knowledgebase",
+  "name": "OncoKB",
+  "url": "https://www.oncokb.org/",
+  "accessed": "2026-12-21",
+  "note": "Free for academic use with a licence and an API token; not redistributable, so this repo links to it and never copies its content."
+ },
+ "lymphgen-tool": {
+  "type": "tool",
+  "name": "LymphGen classifier",
+  "url": "https://llmpp.nih.gov/lymphgen/index.php",
+  "accessed": "2026-12-21",
+  "note": "Web tool from the NCI that assigns a DLBCL genetic subtype from mutation, copy number and fusion input. Described in wright-2020-lymphgen."
+ },
+ "europe-pmc": {
+  "type": "literature",
+  "name": "Europe PMC REST API",
+  "url": "https://europepmc.org/RestfulWebService",
+  "accessed": "2026-12-21",
+  "note": "Used to find open-access papers and to pull open-access full text (XML) for tables."
+ },
+ "pubmed-eutils": {
+  "type": "literature",
+  "name": "NCBI E-utilities (esummary, esearch)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK25501/",
+  "accessed": "2026-12-21",
+  "note": "Used to verify that every PMID in this repo resolves to the paper it claims to be."
+ },
+ "esmo-guidelines": {
+  "type": "guideline-index",
+  "name": "ESMO Clinical Practice Guidelines: Haematological Malignancies",
+  "publisher": "European Society for Medical Oncology",
+  "url": "https://www.esmo.org/guidelines",
+  "accessed": "2026-12-21",
+  "note": "Guidelines are cited by name and year only. No guideline text is copied into this repo."
+ },
+ "nccn-guidelines": {
+  "type": "guideline-index",
+  "name": "NCCN Clinical Practice Guidelines in Oncology",
+  "publisher": "National Comprehensive Cancer Network",
+  "url": "https://www.nccn.org/guidelines/category_1",
+  "accessed": "2026-12-21",
+  "note": "Free to read after registration. Copyright is strict: cited by name, version and year only, never quoted."
+ },
+ "bsh-guidelines": {
+  "type": "guideline-index",
+  "name": "British Society for Haematology Guidelines",
+  "publisher": "British Society for Haematology",
+  "url": "https://b-s-h.org.uk/guidelines/",
+  "accessed": "2026-12-21",
+  "note": "Cited by name and year only."
+ },
+ "lymphoma-action": {
+  "type": "patient-resource",
+  "name": "Lymphoma Action (UK)",
+  "url": "https://lymphoma-action.org.uk/",
+  "accessed": "2026-12-22",
+  "note": "Patient information charity with a free helpline. Linked per subtype, never copied."
+ },
+ "lrf": {
+  "type": "patient-resource",
+  "name": "Lymphoma Research Foundation (US)",
+  "url": "https://lymphoma.org/understanding-lymphoma/aboutlymphoma/",
+  "accessed": "2026-12-22",
+  "note": "Patient information charity with a free helpline. The link opens its list of lymphoma types."
+ },
+ "blood-cancer-united": {
+  "type": "patient-resource",
+  "name": "Blood Cancer United (US), until August 2025 the Leukemia & Lymphoma Society",
+  "url": "https://bloodcancerunited.org/blood-cancer/lymphoma",
+  "accessed": "2026-12-22",
+  "note": "Patient information charity with a free helpline."
+ },
+ "lymphoma-coalition": {
+  "type": "patient-resource",
+  "name": "Lymphoma Coalition: patient groups by country",
+  "url": "https://lymphomacoalition.org/member-organisation/",
+  "accessed": "2026-12-22",
+  "note": "A global network of more than 100 patient groups in over 55 countries."
+ },
+ "nci-cis": {
+  "type": "patient-resource",
+  "name": "NCI Cancer Information Service (US)",
+  "publisher": "National Cancer Institute (US)",
+  "url": "https://www.cancer.gov/contact",
+  "accessed": "2026-12-22",
+  "note": "Free phone line and live chat, in English and Spanish."
+ },
+ "nci-dictionary": {
+  "type": "reference",
+  "name": "NCI Dictionary of Cancer Terms",
+  "publisher": "National Cancer Institute (US)",
+  "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms",
+  "accessed": "2026-12-22",
+  "note": "Plain definitions of medical words. Public domain."
+ },
+ "openfda-labels": {
+  "type": "regulatory",
+  "name": "openFDA drug label API (Structured Product Labeling, as on DailyMed)",
+  "publisher": "US Food and Drug Administration",
+  "url": "https://open.fda.gov/apis/drug/label/",
+  "accessed": "2026-12-22",
+  "note": "Used by scripts/refresh_approvals.py to read the Indications and Usage section of each current US label. Public domain.",
+  "terms": "https://open.fda.gov/terms/"
+ },
+ "federal-register-fda": {
+  "type": "regulatory",
+  "name": "Federal Register: FDA notices of withdrawal of approval",
+  "publisher": "US National Archives",
+  "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+  "accessed": "2026-12-22",
+  "note": "The official notice for every withdrawn approval in data/approvals/us-withdrawn.json. Public domain."
+ },
+ "dailymed": {
+  "type": "regulatory",
+  "name": "DailyMed",
+  "publisher": "US National Library of Medicine",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/",
+  "accessed": "2026-12-22",
+  "note": "Every US label this repo mentions links to its DailyMed page by set id."
+ },
+ "ema-medicines-report": {
+  "type": "regulatory",
+  "name": "EMA medicines report: all centrally authorised human medicines (Excel)",
+  "publisher": "European Medicines Agency",
+  "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+  "accessed": "2026-12-22",
+  "note": "Marketing authorisation dates, status and indication text, read by scripts/refresh_approvals.py. Reuse allowed with acknowledgement.",
+  "terms": "https://www.ema.europa.eu/en/about-us/legal-notice"
+ },
+ "mdacc-mbn-preprint": {
+  "type": "preprint",
+  "name": "Targeted deep sequencing of 380 genes across 755 mature B-cell malignancies (MD Anderson), the paper behind cBioPortal study mbn_mdacc_2013",
+  "publisher": "bioRxiv",
+  "url": "https://doi.org/10.1101/674259",
+  "accessed": "2026-12-21",
+  "note": "A preprint, not peer-reviewed as posted. Cited for the cohort only."
+ },
+ "cbioportal-api": {
+  "type": "dataset-portal",
+  "name": "cBioPortal web API (mutated-genes and studies endpoints)",
+  "publisher": "cBioPortal for Cancer Genomics",
+  "url": "https://www.cbioportal.org/api/swagger-ui/index.html",
+  "accessed": "2026-12-22",
+  "note": "Used by analyses/01-mutation-frequencies/analysis.py."
+ }
+}

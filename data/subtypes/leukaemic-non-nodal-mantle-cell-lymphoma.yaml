@@ -1,0 +1,83 @@
+# Open Lymphoma atlas: Leukaemic non-nodal mantle cell lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: leukaemic-non-nodal-mantle-cell-lymphoma
+depth: full
+names:
+  who_haem5: Leukaemic non-nodal mantle cell lymphoma
+  icc_2022: null
+  short: Leukaemic non-nodal MCL
+  also_called:
+    - non-nodal MCL
+classification:
+  lineage: B
+  family: Mantle cell lymphoma
+  new_in_haem5: false
+summary:
+  text: "A separate WHO-HAEM5 entity: mantle cell lymphoma in the blood, bone marrow and spleen with little or
+    no lymph node growth. It is mostly without symptoms and has a better outcome than classic mantle cell
+    lymphoma."
+  sources:
+    - who-haem5
+cell_of_origin:
+  text: Uses the IGHV1-8 gene more often and carries more somatic hypermutation than classic mantle cell lymphoma.
+  sources:
+    - who-haem5
+genetics:
+  - alteration: Fewer genetic changes
+    kind: other
+    text: Carries fewer genetic alterations than classic mantle cell lymphoma.
+    sources:
+      - who-haem5
+diagnosis:
+  facts:
+    - text: Telling it apart from classic mantle cell lymphoma matters because it is mostly without symptoms and has
+        a better outcome.
+      sources:
+        - who-haem5
+  markers:
+    - name: SOX11
+      role: Usually not expressed
+      sources:
+        - who-haem5
+    - name: Ki67
+      role: Low
+      sources:
+        - who-haem5
+    - name: CD5
+      role: Often absent
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: EHA
+      title: EHA-EU MCL network guidelines for diagnosis and treatment of mantle cell lymphoma
+      year: 2025
+      sources:
+        - eha-mcl-2025
+    - body: BSH
+      title: Diagnosis and management of mantle cell lymphoma
+      year: 2024
+      sources:
+        - bsh-mcl-2024
+trials:
+  registry_key: mantle-cell-lymphoma
+  note: No separate count. Trials for this form are counted inside mantle cell lymphoma.
+patient_resources:
+  - name: "Lymphoma Action (UK charity): mantle cell lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/mantle-cell-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Share of mantle cell lymphoma that is leukaemic non-nodal
+    how: Find a population series that reports it, with its citation.
+    issue: GFI-003
+  - what: Any public dataset for this form
+    how: Search cBioPortal and GEO for non-nodal or SOX11-negative MCL cohorts.
+    issue: GFI-037
+review:
+  status: draft
+  last_checked: 2026-12-21

@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.vercel/
+.env
+.env.*
+research/cache/
+dist/
+test-results/
+.qa/

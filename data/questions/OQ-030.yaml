@@ -1,0 +1,31 @@
+# Open Lymphoma open question OQ-030. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-030
+slug: fl-grading-dropped
+status: open
+lineage: B
+subtypes:
+  - follicular-lymphoma
+question: Now that follicular lymphoma grading is optional, what should replace it?
+field_terms: A reproducible substitute for centroblast-count grading of follicular lymphoma that predicts outcome.
+why_it_matters: "WHO-HAEM5 made grading optional because pathologists do not reproduce it and it does not
+  clearly change outcomes for individuals. That leaves a gap: there is now no agreed way to say which
+  follicular lymphoma is more dangerous on the slide."
+evidence_so_far:
+  summary: WHO-HAEM5 sets out why grading was made optional, including the inconsistent definition of a
+    high-power field and poor agreement on what a centroblast is, and notes that digital and
+    immunohistochemical approaches have not been tested against patient outcome. It also introduces classic
+    FL, follicular large B-cell lymphoma and FL with uncommon features.
+  sources:
+    - who-haem5
+    - pastore-2015-m7flipi
+testable_with:
+  geo_series:
+    - GSE119214
+  how: Test whether a molecular score outperforms grade on a public follicular lymphoma cohort. GSE119214 has a
+    gene-expression score and outcome, though it does not record grade, which is itself part of the problem.
+  note: A student-level version is to count how many of the past five years of follicular lymphoma trials still
+    use grade in eligibility.
+difficulty: researcher
+needs:
+  - R or python

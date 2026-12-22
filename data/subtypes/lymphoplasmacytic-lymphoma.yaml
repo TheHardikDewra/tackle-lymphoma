@@ -1,0 +1,92 @@
+# Open Lymphoma atlas: Lymphoplasmacytic lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: lymphoplasmacytic-lymphoma
+depth: full
+names:
+  who_haem5: Lymphoplasmacytic lymphoma
+  icc_2022: null
+  short: LPL
+  also_called:
+    - Waldenstrom macroglobulinaemia
+classification:
+  lineage: B
+  family: Lymphoplasmacytic lymphoma
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-bcell-who-icc
+summary:
+  text: A B-cell lymphoma of small lymphocytes and plasma-like cells. Its common form, IgM-LPL, is also called
+    Waldenstrom macroglobulinaemia.
+  sources:
+    - who-haem5
+genetics:
+  - alteration: MYD88 p.L265P
+    kind: mutation
+    genes:
+      - MYD88
+    frequency: more than 90%
+    text: The hallmark mutation. It helps separate LPL from marginal zone lymphoma with plasmacytoid features and
+      from plasma cell myeloma, which generally lack it.
+    sources:
+      - who-haem5
+  - alteration: CXCR4 mutation
+    kind: mutation
+    genes:
+      - CXCR4
+    frequency: up to 40%
+    text: Usually found with MYD88. WHO-HAEM5 calls CXCR4 testing desirable before BTK inhibitor treatment,
+      because this setting is linked to shorter time to treatment and resistance to ibrutinib.
+    sources:
+      - who-haem5
+diagnosis:
+  facts:
+    - text: The non-WM type is about 5% of LPL. It covers IgG or IgA cases, non-secretory LPL, and IgM LPL without
+        bone marrow involvement.
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: LYSA
+      title: "Waldenstrom's macroglobulinemia: the LYSA pragmatic guidelines"
+      year: 2026
+      sources:
+        - lysa-wm-2026
+    - body: BSH
+      title: Diagnosis and management of Waldenstrom macroglobulinaemia
+      year: 2022
+      sources:
+        - bsh-wm-2022
+    - body: NCCN
+      title: Waldenstrom Macroglobulinemia/Lymphoplasmacytic Lymphoma, Version 2.2024
+      year: 2024
+      sources:
+        - nccn-wm-2024
+trials:
+  registry_key: lpl-waldenstrom
+  note: The MeSH term is Waldenstrom Macroglobulinemia.
+datasets:
+  geo:
+    - GSE171739
+  civic:
+    - 317
+patient_resources:
+  - name: "Lymphoma Action (UK charity): lymphoplasmacytic lymphoma and Waldenstrom macroglobulinaemia"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/Lymphoplasmacytic-lymphoma-and-Waldenstroms-macroglobulinaemia
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: US and UK incidence
+    how: Transcribe the LPL rows from the published subtype tables.
+    issue: GFI-004
+  - what: A public genomics dataset for LPL
+    how: Search cBioPortal, GDC and GEO and add verified ids to data/datasets.yaml.
+    issue: GFI-037
+review:
+  status: draft
+  last_checked: 2026-12-22

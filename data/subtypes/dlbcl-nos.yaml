@@ -1,0 +1,239 @@
+# Open Lymphoma atlas: Diffuse large B-cell lymphoma, NOS
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: dlbcl-nos
+depth: full
+names:
+  who_haem5: Diffuse large B-cell lymphoma, NOS
+  icc_2022: null
+  short: DLBCL, NOS
+  also_called:
+    - DLBCL
+classification:
+  lineage: B
+  family: Large B-cell lymphomas
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-bcell-who-icc
+summary:
+  text: A lymphoma of large mature B cells that does not meet the criteria of any more specific large B-cell
+    lymphoma. It is the most common lymphoma, with 39.9% of the 5,796 lymphomas in one UK registry, which leaves out
+    chronic lymphocytic leukaemia.
+  sources:
+    - who-haem5
+    - hmrn-2015-subtypes
+cell_of_origin:
+  text: Two subtypes are still recommended. Germinal centre B-cell-like (GCB) cases have a germinal-centre
+    expression profile. Activated B-cell-like (ABC) cases come from cells leaving or past the germinal centre,
+    depend on B-cell receptor signalling and NF-kappa-B activity, and express IRF4/MUM1.
+  sources:
+    - who-haem5
+epidemiology:
+  facts:
+    - text: Large B-cell lymphoma, the group this entity belongs to, makes up about one third of adult lymphoma
+        cases.
+      sources:
+        - eha-lbcl-2025
+genetics:
+  - alteration: IGH::BCL2 fusion, t(14;18)(q32;q21)
+    kind: fusion
+    genes:
+      - IGH
+      - BCL2
+    text: Enriched in the GCB subtype.
+    sources:
+      - who-haem5
+  - alteration: GCB-type mutations
+    kind: mutation
+    genes:
+      - EZH2
+      - GNA13
+      - MEF2B
+      - KMT2D
+      - TNFRSF14
+      - B2M
+      - CREBBP
+    text: Mutations enriched in the GCB subtype.
+    sources:
+      - who-haem5
+  - alteration: MYD88 p.L265P and other ABC-type mutations
+    kind: mutation
+    genes:
+      - MYD88
+      - CD79B
+      - PIM1
+    text: Enriched in the ABC subtype, mostly MYD88 p.L265P, together with CD79B and PIM1 mutations.
+    sources:
+      - who-haem5
+  - alteration: BCL6 rearrangement and PRDM1/BLIMP1 loss
+    kind: other
+    genes:
+      - BCL6
+      - PRDM1
+    text: Also enriched in the ABC subtype.
+    sources:
+      - who-haem5
+  - alteration: About 150 recurrent drivers
+    kind: other
+    text: Around 150 genetic drivers are recurrently mutated, with a mean of about 8% of these genes mutated per
+      patient.
+    sources:
+      - who-haem5
+  - alteration: Genetic groups (MCD, BN2, N1, EZB; C1 to C5; LymphGen)
+    kind: signature
+    text: "Independent groups built overlapping schemes: MCD, BN2, N1 and EZB from the NCI, clusters C1 to C5 from
+      DFCI, and the LymphGen classifier, later tested on a 400-gene clinical panel. WHO-HAEM5 adopted none of
+      them, saying the effect on outcome and on targeted treatment is still unclear."
+    sources:
+      - schmitz-2018
+      - chapuy-2018
+      - wright-2020-lymphgen
+      - lymphgen-validation-2024
+      - who-haem5
+  - alteration: Mutation frequencies differ between public cohorts
+    kind: mutation
+    genes:
+      - TP53
+      - B2M
+      - PIM1
+    frequency: "TP53: 9.3% to 28.3% by cohort"
+    text: Across five public cohorts (1,721 samples), TP53 was mutated in 9.3% of the Duke cohort (93 of 1,001)
+      and 28.3% of the MSK cohort (112 of 396). 10 of the 20 most often mutated genes differed between cohorts
+      by more than chance would explain. Measured by this repo's analysis 01
+      (analyses/01-mutation-frequencies) from cBioPortal on 21 Dec 2026.
+    sources:
+      - reddy-2017
+      - lymphgen-validation-2024
+      - chapuy-2018
+      - mdacc-mbn-preprint
+      - cbioportal-api
+diagnosis:
+  facts:
+    - text: Diagnosis needs large-cell morphology, a mature B-cell phenotype and no criteria for a more specific
+        large B-cell lymphoma.
+      sources:
+        - who-haem5
+    - text: Immunohistochemistry algorithms that sort cases into GCB and non-GCB are widely used, although they do
+        not always agree with expression profiling.
+      sources:
+        - who-haem5
+  markers:
+    - name: IRF4/MUM1
+      role: Expressed in the ABC subtype
+      sources:
+        - who-haem5
+treatment:
+  facts:
+    - text: About 30% to 40% of people with large B-cell lymphoma have disease that comes back or does not respond
+        after first-line treatment.
+      sources:
+        - eha-lbcl-2025
+    - text: The best order of CAR T-cells and bispecific antibodies after relapse is still an open question.
+      sources:
+        - bispec-after-cart-2025
+        - cart-late-failure-2026
+    - text: Circulating tumour DNA is being studied as a way to judge remission.
+      sources:
+        - ctdna-lbcl-2025
+        - ctdna-review-2025
+  guidelines:
+    - body: EHA
+      title: "Large B-cell lymphoma (LBCL): EHA Clinical Practice Guidelines"
+      year: 2025
+      names_first_line: The abstract names R-CHOP or Pola-R-CHP for advanced stage, chosen by IPI score, and says
+        interim PET can guide first-line care. For fit people whose disease comes back within a year, it names
+        CAR T-cells as the standard second line.
+      sources:
+        - eha-lbcl-2025
+    - body: BSH
+      title: The management of newly diagnosed large B-cell lymphoma
+      year: 2024
+      sources:
+        - bsh-lbcl-newly-2024
+    - body: BSH
+      title: Management of relapsed or refractory large B-cell lymphoma
+      year: 2025
+      sources:
+        - bsh-lbcl-relapsed-2025
+    - body: NCCN
+      title: B-Cell Lymphomas, Version 4.2026
+      year: 2026
+      sources:
+        - nccn-bcell-2026
+    - body: ESMO
+      title: "Lymphomas: ESMO Clinical Practice Guideline"
+      year: 2025
+      sources:
+        - esmo-lymphomas-2025
+trials:
+  registry_key: dlbcl-nos
+datasets:
+  cbioportal:
+    - dlbcl_duke_2017
+    - mbn_msk_2024
+    - dlbcl_dfci_2018
+    - mbn_mdacc_2013
+    - mbn_sfu_2023
+    - nhl_bcgsc_2013
+    - dlbc_tcga_pan_can_atlas_2018
+    - dlbclnos_tcga_gdc
+    - lymphoma_cellline_msk_2020
+  gdc:
+    - NCICCR-DLBCL
+    - TCGA-DLBC
+    - CTSP-DLBCL1
+    - CGCI-HTMCP-DLBCL
+  geo:
+    - GSE181063
+    - GSE117556
+    - GSE31312
+    - GSE10846
+    - GSE132929
+    - GSE87371
+    - GSE98588
+    - GSE267097
+    - GSE32018
+    - GSE325315
+  civic:
+    - 45
+    - 3090
+    - 3091
+    - 3172
+    - 3173
+    - 3171
+    - 3174
+    - 3175
+    - 3176
+    - 3177
+    - 3178
+    - 3168
+open_questions:
+  - OQ-001
+  - OQ-002
+  - OQ-003
+  - OQ-009
+  - OQ-010
+  - OQ-011
+  - OQ-024
+  - OQ-026
+  - OQ-032
+patient_resources:
+  - name: "Lymphoma Action (UK charity): diffuse large B-cell lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/diffuse-large-b-cell-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: The date each CAR T-cell product was approved for large B-cell lymphoma
+    how: Read the dated FDA approval letters on each product page and add one row per indication.
+    issue: GFI-011
+  - what: A Hindi version of the summary
+    how: Translate the summary and cell-of-origin text into plain Hindi, keeping every citation.
+    issue: GFI-043
+review:
+  status: draft
+  last_checked: 2026-12-22

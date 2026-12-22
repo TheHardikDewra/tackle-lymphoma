@@ -1,0 +1,31 @@
+# Open Lymphoma open question OQ-029. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-029
+slug: mbl-who-progresses
+status: open
+lineage: B
+subtypes:
+  - monoclonal-b-cell-lymphocytosis
+  - cll-sll
+question: Who with a tiny clone of abnormal B-cells in their blood will go on to develop chronic lymphocytic leukaemia?
+field_terms: Predictors of progression from monoclonal B-cell lymphocytosis to CLL requiring treatment, and
+  the infection risk that comes with MBL itself.
+why_it_matters: Monoclonal B-cell lymphocytosis usually comes before chronic lymphocytic leukaemia, but not everyone
+  who has it goes on to develop leukaemia. WHO-HAEM5 also notes that every subtype carries immune impairment and a
+  higher infection risk, so it matters even when it stays small.
+evidence_so_far:
+  summary: WHO-HAEM5 defines three MBL subtypes by clonal B-cell count and phenotype, states that the thresholds
+    are arbitrary, and reports immune impairment with poorer vaccine responses and higher infection risk
+    across subtypes.
+  sources:
+    - who-haem5
+testable_with:
+  cbioportal_studies:
+    - cll_broad_2022
+    - cll_iuopa_2015
+  how: Check whether the drivers found in treated CLL are already present in the lowest-count clones described
+    in published MBL series.
+  caveat: Public MBL-specific sequencing is scarce; this is partly a data-availability question.
+difficulty: lab
+needs:
+  - cohort access

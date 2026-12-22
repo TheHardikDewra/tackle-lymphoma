@@ -1,0 +1,32 @@
+# Open Lymphoma atlas: High grade B-cell lymphoma with MYC and BCL6 rearrangements (provisional entity)
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# This is a stub. Turning it into a full page is a good first issue: see issues/GOOD-FIRST-ISSUES.md.
+slug: hgbl-myc-bcl6
+depth: stub
+names:
+  who_haem5: High-grade B-cell lymphoma with MYC and BCL6 rearrangements
+  icc_2022: High grade B-cell lymphoma with MYC and BCL6 rearrangements (provisional entity)
+classification:
+  lineage: B
+  family: Large B-cell lymphomas
+  new_in_haem5: false
+summary:
+  text: WHO-HAEM5 does not treat MYC plus BCL6 cases as an entity and files them as DLBCL NOS or HGBL NOS. The
+    ICC keeps them as a provisional entity.
+  sources:
+    - who-haem5
+    - cmp-bcell-who-icc
+patient_resources:
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: "A full page: cell of origin, genetics, diagnosis markers, guideline names, trial counts and datasets,
+      each with a citation"
+    how: Follow CONTRIBUTING.md, section Turn a stub into a page. Start from the WHO-HAEM5 section on this entity
+      (who-haem5, open access) and add one cited fact per line.
+review:
+  status: stub
+  last_checked: 2026-12-22

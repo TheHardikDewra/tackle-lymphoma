@@ -1,0 +1,33 @@
+# Open Lymphoma open question OQ-003. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-003
+slug: ctdna-replacing-scans
+status: open
+lineage: B
+subtypes:
+  - dlbcl-nos
+  - dlbcl-hgbl-myc-bcl2
+question: Can a blood test for tumour DNA show who is in deep enough remission to change treatment, instead of a scan?
+field_terms: Whether end-of-treatment or on-treatment ctDNA status has enough positive and negative predictive
+  value in large B-cell lymphoma to guide response-adapted therapy.
+why_it_matters: Scans expose people to radiation, cost a lot and are not available everywhere. A blood test
+  that works would change follow-up worldwide, especially where PET scanners are scarce.
+evidence_so_far:
+  summary: ctDNA dynamics have been reported to track response and to add information to PET in large B-cell
+    lymphoma, including after CAR T-cell therapy, and reviews from 2025 set out the assay types and their
+    limits. Trials that act on the ctDNA result are still the missing piece.
+  sources:
+    - ctdna-lbcl-2025
+    - ctdna-review-2025
+    - ctdna-clustering-2025
+testable_with:
+  clinicaltrials: ClinicalTrials.gov API v2, interventional studies with ctDNA or 'circulating tumor DNA' in
+    outcome measures for lymphoma conditions
+  how: Map how many registered trials use ctDNA as an eligibility or treatment-switching criterion rather than
+    only as a correlative endpoint, by subtype and phase, and track that count over time.
+  note: Patient-level ctDNA datasets are mostly not public yet, so the public-data version of this question is a
+    landscape count, not a reanalysis.
+difficulty: student
+needs:
+  - a browser
+  - a spreadsheet

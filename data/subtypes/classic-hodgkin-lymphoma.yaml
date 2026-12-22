@@ -1,0 +1,125 @@
+# Open Lymphoma atlas: Classic Hodgkin lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: classic-hodgkin-lymphoma
+depth: full
+names:
+  who_haem5: Classic Hodgkin lymphoma
+  icc_2022: null
+  short: cHL
+  also_called:
+    - classical Hodgkin lymphoma
+classification:
+  lineage: Hodgkin
+  family: Hodgkin lymphoma
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-bcell-who-icc
+summary:
+  text: A cancer of germinal-centre B cells in which the diagnostic Hodgkin and Reed-Sternberg cells are a small
+    minority, surrounded by many reactive immune cells, and have lost much of their B-cell program.
+  sources:
+    - who-haem5
+epidemiology:
+  facts:
+    - text: SEER estimates 8,920 new US cases of Hodgkin lymphoma and 1,100 deaths in 2026. These are estimates for
+        all Hodgkin types together. 5-year relative survival, which leaves out other causes of death, was 89.3%
+        for 2016 to 2022.
+      sources:
+        - seer-statfacts-hodgkin
+    - text: Worldwide, GLOBOCAN estimated 84,495 new Hodgkin lymphoma cases and 19,515 deaths in 2024. It is the
+        26th most common cancer for new cases.
+      sources:
+        - iarc-factsheet-hodgkin-2024
+        - globocan-2024
+  typical_age:
+    text: Median age at diagnosis of Hodgkin lymphoma in the US is 38, against 68 for non-Hodgkin lymphoma.
+    sources:
+      - seer-statfacts-hodgkin
+      - seer-statfacts-nhl
+genetics:
+  - alteration: Whole-genome view of disease evolution
+    kind: signature
+    text: Exome and whole-genome sequencing of 61 cases described how the disease evolves.
+    sources:
+      - chl-wgs-2023
+diagnosis:
+  facts:
+    - text: "Four subtypes are kept: nodular sclerosis, mixed cellularity, lymphocyte rich and lymphocyte depleted.
+        They have lost most of their prognostic weight with modern treatment but stay useful for research."
+      sources:
+        - who-haem5
+    - text: The list of look-alikes is growing, including nodal T-follicular helper cell lymphomas and immune
+        deficiency-related disorders with EBV-positive Hodgkin-like cells.
+      sources:
+        - who-haem5
+treatment:
+  facts:
+    - text: Spatial features of the surrounding immune cells predicted outcome in relapsed or refractory disease.
+      sources:
+        - hl-tme-spatial-2024
+    - text: Late effects matter because many people are diagnosed young (median age 38 in the US) and most survive the
+        cancer for at least 5 years (US 5-year relative survival 89.3%). One survivor study linked a higher dose of
+        doxorubicin to a higher risk of breast cancer later.
+      sources:
+        - seer-statfacts-hodgkin
+        - hl-breast-risk-2024
+    - text: Treatment patterns and outcome gaps in low- and middle-income countries were reported in 2025.
+      sources:
+        - hl-lmic-2025
+  guidelines:
+    - body: EHA
+      title: "Hodgkin lymphoma: EHA Clinical Practice Guidelines"
+      year: 2026
+      names_first_line: For early-stage favourable disease the abstract names 2 cycles of ABVD followed by 20 Gy
+        involved-site radiotherapy. For advanced disease it names BrECADD for people up to 60, or 6 cycles of
+        N-AVD as a less intensive option and the preferred one over 60, with radiotherapy guided by PET.
+      sources:
+        - eha-hl-2026
+    - body: BSH
+      title: Guideline for the first-line management of Classical Hodgkin Lymphoma
+      year: 2022
+      sources:
+        - bsh-chl-2022
+    - body: NCCN
+      title: Hodgkin Lymphoma, Version 1.2026
+      year: 2026
+      sources:
+        - nccn-hl-2026
+    - body: ESMO
+      title: "Hodgkin lymphoma: ESMO Clinical Practice Guidelines"
+      year: 2018
+      sources:
+        - esmo-hl-2018
+trials:
+  registry_key: classic-hodgkin-lymphoma
+  note: The MeSH term is Hodgkin Disease, which also covers NLPHL. An unquoted search returned B-ALL and atopic
+    dermatitis studies, so it is not used.
+datasets:
+  cbioportal:
+    - chl_sccc_2023
+  geo:
+    - GSE12453
+  civic:
+    - 2064
+open_questions:
+  - OQ-013
+  - OQ-024
+  - OQ-026
+  - OQ-027
+patient_resources:
+  - name: "Lymphoma Action (UK charity): classical Hodgkin lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/hodgkin-lymphoma/classical-hodgkin-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Late-effect risk numbers
+    how: Add second-cancer and heart risk figures for survivors, each with its source.
+review:
+  status: draft
+  last_checked: 2026-12-22

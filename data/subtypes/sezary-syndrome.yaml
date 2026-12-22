@@ -1,0 +1,77 @@
+# Open Lymphoma atlas: Sezary syndrome
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: sezary-syndrome
+depth: full
+names:
+  who_haem5: Sezary syndrome
+  icc_2022: null
+  short: SS
+classification:
+  lineage: T-NK
+  family: Mature T-cell and NK-cell leukaemias
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-tcell-who-icc
+summary:
+  text: A T-cell cancer of the skin and blood, closely related to mycosis fungoides. WHO-HAEM5 lists it with the
+    mature T-cell and NK-cell leukaemias to reflect how it presents.
+  sources:
+    - who-haem5
+genetics:
+  - alteration: Mutational landscape
+    kind: signature
+    text: An exome study of 25 Sezary syndrome and 17 other cutaneous T-cell lymphoma tumour-normal pairs mapped
+      the mutations.
+    sources:
+      - ctcl-mutations-2015
+  - alteration: Ageing and UV signatures
+    kind: signature
+    text: Genomic signature studies point to cellular ageing and UV exposure.
+    sources:
+      - who-haem5
+      - ctcl-mutations-2015
+treatment:
+  guidelines:
+    - body: EHA
+      title: "Management of advanced mycosis fungoides and Sezary syndrome: international recommendations from the
+        EHA, the EORTC Cutaneous Lymphoma Tumours Group, the ISCL and the EBMT Lymphoma Working Party"
+      year: 2026
+      sources:
+        - eha-mfss-2026
+    - body: ESMO
+      title: "Primary cutaneous lymphomas: ESMO Clinical Practice Guidelines"
+      year: 2018
+      sources:
+        - esmo-cutaneous-2018
+    - body: NCCN
+      title: "NCCN Guidelines Insights: Primary Cutaneous Lymphomas, Version 2.2020"
+      year: 2020
+      sources:
+        - nccn-cutaneous-2020
+trials:
+  registry_key: sezary-syndrome
+datasets:
+  cbioportal:
+    - ctcl_columbia_2015
+  geo:
+    - GSE302772
+open_questions:
+  - OQ-021
+patient_resources:
+  - name: "Lymphoma Action (UK charity): skin T-cell lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/skin-lymphoma/skin-cutaneous-t-cell-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence
+    how: Find a registry paper for Sezary syndrome with its citation.
+    issue: GFI-007
+review:
+  status: draft
+  last_checked: 2026-12-22

@@ -1,0 +1,34 @@
+# Open Lymphoma open question OQ-005. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-005
+slug: pod24-prediction-at-diagnosis
+status: open
+lineage: B
+subtypes:
+  - follicular-lymphoma
+question: Can we tell at diagnosis which follicular lymphoma will come back within two years?
+field_terms: Prediction of progression of disease within 24 months (POD24) in follicular lymphoma from
+  baseline clinical and molecular features.
+why_it_matters: People whose follicular lymphoma returns within two years do much worse than the rest. Knowing
+  who they are at the start would let trials enrol them first, instead of finding them after they relapse.
+evidence_so_far:
+  summary: Clinicogenetic models (m7-FLIPI and related) were built to predict failure of first-line
+    immunochemotherapy, and later cohort work described POD24 patterns and outcomes. The models have not
+    displaced clinical scores in routine care.
+  sources:
+    - pastore-2015-m7flipi
+    - jurinovic-2016-pod24
+    - pod24-leo-2025
+    - fl-ctdna-2023
+testable_with:
+  geo_series:
+    - GSE119214
+  how: Re-fit published risk models on a public follicular lymphoma expression cohort with outcome data
+    (GSE119214 carries the m7-FLIPI and a gene score for 137 people), and report calibration, not only
+    discrimination.
+  caveat: Public follicular lymphoma cohorts with both mutations and outcome are small; this is the bottleneck,
+    and saying so is part of the answer. GSE119214 has outcome and a gene score but no raw mutation calls.
+difficulty: researcher
+needs:
+  - R or python
+  - survival analysis

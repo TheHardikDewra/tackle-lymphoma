@@ -1,0 +1,28 @@
+# Open Lymphoma open question OQ-018. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-018
+slug: alcl-alk-negative-subgroups
+status: open
+lineage: T-NK
+subtypes:
+  - alcl-alk-negative
+question: Are the genetic groups inside ALK-negative anaplastic large cell lymphoma prognostic markers or
+  separate diseases?
+field_terms: Whether TP63 rearrangement, TP53 loss and DUSP22 rearrangement define subtypes of ALK-negative
+  ALCL or only risk groups.
+why_it_matters: WHO-HAEM5 says there are not yet enough data to decide, and the answer changes whether these
+  tests should sit in the diagnosis or in the prognosis.
+evidence_so_far:
+  summary: WHO-HAEM5 reports that TP63 rearrangement, TP53 loss and IL-2R-alpha overexpression are associated
+    with poor outcomes, while an early favourable association for DUSP22 rearrangement was not confirmed by
+    later studies.
+  sources:
+    - who-haem5
+    - ptcl-genomic-2024
+testable_with:
+  civic: CIViC evidence for ALCL (disease id 348 carried 15 evidence items on 21 Dec 2026)
+  clinicaltrials: open ALCL trials and whether any stratify by DUSP22 or TP63
+  how: "Build a public evidence table for each marker: study, n, effect, and whether it replicated."
+difficulty: researcher
+needs:
+  - systematic review method

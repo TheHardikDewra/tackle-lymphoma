@@ -1,0 +1,32 @@
+# Open Lymphoma open question OQ-009. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-009
+slug: cart-vs-bispecific-order
+status: open
+lineage: B
+subtypes:
+  - dlbcl-nos
+  - dlbcl-hgbl-myc-bcl2
+question: For relapsed large B-cell lymphoma, is it better to give CAR T-cells first and a bispecific antibody
+  later, or the other way round?
+field_terms: Optimal sequencing of CD19 CAR T-cell therapy and CD20xCD3 bispecific antibodies in relapsed or
+  refractory large B-cell lymphoma.
+why_it_matters: Both are used when large B-cell lymphoma comes back, both are expensive, and the order may change
+  how well the second one works. We know of no randomised trial that has compared the two orders.
+evidence_so_far:
+  summary: Outcomes of bispecific antibody therapy after CAR T-cell failure have been reported in 2025, and late
+    failure after CAR T has been described in a 2026 registry study. Evidence for the reverse order is
+    sparser.
+  sources:
+    - bispec-after-cart-2025
+    - cart-late-failure-2026
+    - cart-tme-2024
+testable_with:
+  clinicaltrials: count registered trials by sequence (CAR T after bispecific versus bispecific after CAR T),
+    phase and recruiting status
+  how: A registry-level landscape count plus a systematic list of published cohorts for each order, with sample
+    sizes.
+difficulty: student
+needs:
+  - a browser
+  - careful reading

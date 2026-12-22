@@ -1,0 +1,75 @@
+# Open Lymphoma atlas: Primary cutaneous marginal zone lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: primary-cutaneous-marginal-zone-lymphoma
+depth: full
+names:
+  who_haem5: Primary cutaneous marginal zone lymphoma
+  icc_2022: Primary cutaneous marginal zone lymphoproliferative disorder
+  short: Primary cutaneous MZL
+classification:
+  lineage: B
+  family: Marginal zone lymphoma
+  new_in_haem5: true
+  who_vs_icc:
+    text: WHO-HAEM5 calls it a lymphoma and newly lists it on its own. The ICC calls it a lymphoproliferative
+      disorder because it grows slowly, rarely spreads beyond the skin, and has good survival with gentle
+      treatment.
+    sources:
+      - who-haem5
+      - cmp-bcell-who-icc
+summary:
+  text: A marginal zone B-cell growth that starts in the skin.
+  sources:
+    - who-haem5
+genetics:
+  - alteration: FAS mutation
+    kind: mutation
+    genes:
+      - FAS
+    text: Often present.
+    sources:
+      - who-haem5
+  - alteration: No recurrent fusions
+    kind: other
+    text: No recurrent gene fusions or rearrangements are described.
+    sources:
+      - who-haem5
+treatment:
+  guidelines:
+    - body: EORTC
+      title: EORTC, USCLC and ISCL consensus recommendations for management and treatment of cutaneous
+        lymphoproliferative disorders
+      year: 2025
+      sources:
+        - eortc-skin-lpd-2025
+    - body: ESMO
+      title: "Primary cutaneous lymphomas: ESMO Clinical Practice Guidelines"
+      year: 2018
+      sources:
+        - esmo-cutaneous-2018
+    - body: NCCN
+      title: "NCCN Guidelines Insights: Primary Cutaneous Lymphomas, Version 2.2020"
+      year: 2020
+      sources:
+        - nccn-cutaneous-2020
+trials:
+  registry_key: malt-lymphoma
+  note: No separate count. Counted inside the marginal zone MeSH total.
+open_questions:
+  - OQ-004
+patient_resources:
+  - name: "Lymphoma Action (UK charity): skin B-cell lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/skin-lymphoma/skin-cutaneous-b-cell-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence
+    how: Find a registry or series for primary cutaneous marginal zone disease, with its citation.
+    issue: GFI-004
+review:
+  status: draft
+  last_checked: 2026-12-22

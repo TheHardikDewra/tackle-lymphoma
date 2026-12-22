@@ -1,0 +1,30 @@
+# Open Lymphoma open question OQ-013. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-013
+slug: hodgkin-less-treatment-less-harm
+status: open
+lineage: Hodgkin
+subtypes:
+  - classic-hodgkin-lymphoma
+question: How much treatment can be taken away from Hodgkin lymphoma without making the results worse?
+field_terms: Lower limits of effective therapy in classic Hodgkin lymphoma given the long-term risks of
+  radiotherapy and anthracyclines.
+why_it_matters: In the US, half of the people with Hodgkin lymphoma are 38 or younger at diagnosis, and 5-year
+  relative survival is 89.3% (SEER). So the late harms of treatment, such as second cancers and heart disease,
+  matter for a long time.
+evidence_so_far:
+  summary: One survivor study linked a higher total dose of doxorubicin to a higher risk of breast cancer later.
+    Spatial microenvironment features have been reported to predict outcome in relapsed or refractory disease.
+  sources:
+    - hl-breast-risk-2024
+    - hl-tme-spatial-2024
+    - seer-statfacts-hodgkin
+testable_with:
+  clinicaltrials: count de-escalation trials in Hodgkin lymphoma by year of registration and by what they remove
+    (radiotherapy, bleomycin, anthracycline)
+  seer: SEER incidence of second primary cancers in Hodgkin survivors, from published statistics
+  how: Show the de-escalation trial landscape over time, with a source line per number.
+difficulty: student
+needs:
+  - a browser
+  - a spreadsheet

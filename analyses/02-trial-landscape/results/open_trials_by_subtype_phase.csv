@@ -1,0 +1,25 @@
+key,subtype,method,open_studies,phase_early_1,phase_1,phase_1_2,phase_2,phase_2_3,phase_3,phase_4,phase_not_given,industry_led,industry_share,mesh_open_21dec,phrase_open_21dec
+dlbcl-nos,Diffuse large B-cell,mesh,247,3,50,42,109,6,18,4,15,63,0.26,247,311
+follicular-lymphoma,Follicular,mesh,203,3,43,21,63,2,16,1,54,58,0.29,203,233
+cll-sll,CLL / SLL,mesh,179,4,33,30,68,0,22,6,16,65,0.36,179,204
+burkitt-lymphoma,Burkitt,mesh,126,9,40,26,27,6,7,1,10,22,0.17,126,126
+mantle-cell-lymphoma,Mantle cell,mesh,123,0,33,22,53,0,6,1,8,34,0.28,123,128
+nodal-marginal-zone-lymphoma,Nodal marginal zone,phrase,83,0,20,8,41,0,5,2,7,19,0.23,,83
+classic-hodgkin-lymphoma,Hodgkin (MeSH: all),mesh,81,1,19,9,36,1,5,1,9,8,0.1,81,39
+malt-lymphoma,Marginal zone (MeSH: all),mesh,78,0,22,7,36,0,5,2,6,20,0.26,78,84
+primary-cns-lymphoma,Primary CNS,phrase,76,0,14,11,34,3,2,2,10,9,0.12,,76
+ptcl-nos,Peripheral T-cell,mesh,73,2,12,20,25,2,8,0,4,22,0.3,73,180
+high-grade-bcl-myc-bcl2,High-grade B-cell,phrase,58,0,15,11,29,2,0,0,1,14,0.24,,58
+lpl-waldenstrom,Waldenstrom / LPL,mesh,41,0,13,5,13,1,1,2,6,16,0.39,41,46
+pmbcl,Primary mediastinal,phrase,36,0,11,8,14,0,0,0,3,7,0.19,,36
+mycosis-fungoides,Mycosis fungoides,mesh,25,2,7,2,13,0,1,0,0,6,0.24,25,27
+enktl,Extranodal NK/T-cell,mesh,24,1,2,3,12,0,4,0,2,3,0.12,24,16
+alcl,Anaplastic large cell,mesh,16,0,9,1,3,1,2,0,0,1,0.06,16,18
+sezary-syndrome,Sezary syndrome,mesh,11,1,3,3,4,0,0,0,0,4,0.36,11,12
+plasmablastic-lymphoma,Plasmablastic,mesh,9,1,6,0,2,0,0,0,0,1,0.11,9,10
+nodal-tfh-aitl,Angioimmunoblastic (nTFHL-AI),mesh,8,0,4,0,1,0,3,0,0,4,0.5,8,10
+splenic-marginal-zone-lymphoma,Splenic marginal zone,phrase,6,0,4,0,2,0,0,0,0,2,0.33,,6
+primary-effusion-lymphoma,Primary effusion,mesh,5,1,2,1,1,0,0,0,0,2,0.4,5,4
+nlphl,Nodular lymphocyte predominant HL,phrase,2,0,0,0,2,0,0,0,0,0,0.0,,2
+atll,Adult T-cell leukaemia/lymphoma,mesh,2,0,1,0,1,0,0,0,0,1,0.5,2,43
+hstcl,Hepatosplenic T-cell,phrase,2,0,1,1,0,0,0,0,0,1,0.5,,2

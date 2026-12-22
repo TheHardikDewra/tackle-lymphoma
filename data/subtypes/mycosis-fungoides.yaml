@@ -1,0 +1,88 @@
+# Open Lymphoma atlas: Mycosis fungoides
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: mycosis-fungoides
+depth: full
+names:
+  who_haem5: Mycosis fungoides
+  icc_2022: null
+  short: MF
+classification:
+  lineage: T-NK
+  family: Primary cutaneous T-cell lymphomas
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-tcell-who-icc
+summary:
+  text: A T-cell lymphoma that starts in the skin. WHO-HAEM5 places it in a family of nine primary cutaneous
+    T-cell lymphomas.
+  sources:
+    - who-haem5
+genetics:
+  - alteration: Mutational landscape of cutaneous T-cell lymphoma
+    kind: signature
+    text: Exome sequencing of 42 tumour-normal pairs (25 Sezary syndrome, 17 other cutaneous T-cell lymphomas,
+      of which 8 were mycosis fungoides) mapped the mutations. The matching cBioPortal study lists 43 samples.
+    sources:
+      - ctcl-mutations-2015
+  - alteration: Single-cell atlas
+    kind: expression
+    text: A 2024 single-cell atlas of cutaneous T-cell lymphoma described malignant TH2-like cells supported by a
+      B cell-rich tumour environment.
+    sources:
+      - ctcl-atlas-2024
+diagnosis:
+  facts:
+    - text: WHO-HAEM5 calls skin examination and clinical photos indispensable, because the skin entities overlap
+        under the microscope and in their markers.
+      sources:
+        - who-haem5
+    - text: MF keeps its variants as subtypes. In folliculotropic MF, WHO-HAEM5 now asks for early and advanced
+        patterns to be told apart because their outcomes differ.
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: EHA
+      title: "Management of advanced mycosis fungoides and Sezary syndrome: international recommendations from the
+        EHA, the EORTC Cutaneous Lymphoma Tumours Group, the ISCL and the EBMT Lymphoma Working Party"
+      year: 2026
+      sources:
+        - eha-mfss-2026
+    - body: ESMO
+      title: "Primary cutaneous lymphomas: ESMO Clinical Practice Guidelines"
+      year: 2018
+      sources:
+        - esmo-cutaneous-2018
+    - body: NCCN
+      title: "NCCN Guidelines Insights: Primary Cutaneous Lymphomas, Version 2.2020"
+      year: 2020
+      sources:
+        - nccn-cutaneous-2020
+trials:
+  registry_key: mycosis-fungoides
+datasets:
+  cbioportal:
+    - ctcl_columbia_2015
+  geo:
+    - GSE272226
+    - GSE275677
+open_questions:
+  - OQ-021
+patient_resources:
+  - name: "Lymphoma Action (UK charity): skin T-cell lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/skin-lymphoma/skin-cutaneous-t-cell-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence outside the UK
+    how: Find a registry paper for mycosis fungoides from another country, with its citation.
+    issue: GFI-007
+review:
+  status: draft
+  last_checked: 2026-12-22

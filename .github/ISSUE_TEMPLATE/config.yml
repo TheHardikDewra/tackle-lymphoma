@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A medical question about you or someone you know (UK charity)
+    url: https://lymphoma-action.org.uk/
+    about: This project cannot answer personal medical questions. Please talk to your care team. Lymphoma Action gives plain-language information and support.
+  - name: Patient support in the United States (Lymphoma Research Foundation)
+    url: https://lymphoma.org/
+    about: Information and support for patients and families from a lymphoma charity.

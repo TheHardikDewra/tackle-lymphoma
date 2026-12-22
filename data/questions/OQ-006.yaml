@@ -1,0 +1,33 @@
+# Open Lymphoma open question OQ-006. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-006
+slug: fl-transformation-trigger
+status: open
+lineage: B
+subtypes:
+  - follicular-lymphoma
+  - transformation-of-indolent-b-cell-lymphoma
+question: What makes a slow follicular lymphoma turn into an aggressive one?
+field_terms: Molecular events that drive histological transformation of follicular lymphoma to aggressive
+  B-cell lymphoma, and whether they can be detected before transformation happens.
+why_it_matters: Transformation is the event that turns a long-lived disease into a dangerous one. If it can be
+  seen coming, treatment could change before it happens rather than after.
+evidence_so_far:
+  summary: Transformation has been studied through paired biopsies, proteomics and imaging-based models, with
+    candidate markers reported but no accepted pre-transformation test. WHO-HAEM5 added a dedicated section on
+    transformation of indolent B-cell lymphomas.
+  sources:
+    - fl-transformation-2023
+    - who-haem5
+    - fl-ctdna-2023
+testable_with:
+  geo_series:
+    - GSE142334
+    - GSE81183
+    - GSE303548
+  how: Compare transformed follicular lymphoma against untransformed follicular lymphoma in public cohorts that
+    hold both (GSE142334 is six matched before-and-after pairs; GSE303548 and GSE81183 add more cases), and
+    check whether reported markers separate the groups.
+difficulty: researcher
+needs:
+  - python or R

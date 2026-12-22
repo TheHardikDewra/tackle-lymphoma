@@ -1,0 +1,43 @@
+name: Add or correct a fact
+description: A fact that is missing, wrong or out of date on a subtype page.
+title: "Fact: "
+labels: ["data"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Subtype page
+      description: The file name in data/subtypes/, without .yaml.
+      placeholder: follicular-lymphoma
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change
+      options:
+        - Add a new fact
+        - Correct a wrong fact
+        - Update an out-of-date fact
+    validations:
+      required: true
+  - type: textarea
+    id: fact
+    attributes:
+      label: The fact, in plain words
+      description: One claim. Hedge it if the source does.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: PubMed id, DOI or official URL. Not an AI answer, not a shadow library.
+      placeholder: "PMID 35732829"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the source
+      description: Section, table or page, so a reviewer can find it fast.

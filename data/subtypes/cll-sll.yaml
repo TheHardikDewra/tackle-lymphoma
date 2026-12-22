@@ -1,0 +1,167 @@
+# Open Lymphoma atlas: Chronic lymphocytic leukaemia/small lymphocytic lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: cll-sll
+depth: full
+names:
+  who_haem5: Chronic lymphocytic leukaemia/small lymphocytic lymphoma
+  icc_2022: null
+  short: CLL/SLL
+classification:
+  lineage: B
+  family: Pre-neoplastic and neoplastic small lymphocytic proliferations
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications treat chronic lymphocytic leukaemia and small lymphocytic lymphoma as one entity
+      under the same name.
+    sources:
+      - cmp-bcell-who-icc
+summary:
+  text: A cancer of small mature B cells in the blood, bone marrow and lymph nodes. It is usually preceded by
+    monoclonal B-cell lymphocytosis.
+  sources:
+    - who-haem5
+epidemiology:
+  facts:
+    - text: SEER estimates 22,760 new US cases and 4,350 deaths in 2026. These are estimates, not counts.
+      sources:
+        - seer-statfacts-cll
+    - text: About 235,781 people in the US were living with CLL in 2023.
+      sources:
+        - seer-statfacts-cll
+  typical_age:
+    text: Median age at diagnosis in the US is 71.
+    sources:
+      - seer-statfacts-cll
+genetics:
+  - alteration: del(11q), del(13q), del(17p) and trisomy 12
+    kind: copy-number
+    text: Part of the standard prognostic work-up.
+    sources:
+      - who-haem5
+  - alteration: TP53 mutation
+    kind: mutation
+    genes:
+      - TP53
+    text: TP53 mutation analysis is part of the essential work-up.
+    sources:
+      - who-haem5
+  - alteration: IGHV somatic hypermutation status
+    kind: other
+    genes:
+      - IGHV
+    text: Whether the IGHV genes are mutated is part of the essential work-up.
+    sources:
+      - who-haem5
+  - alteration: "B-cell receptor stereotype subset #2"
+    kind: other
+    text: Stereotype subset analysis is part of the essential work-up.
+    sources:
+      - who-haem5
+  - alteration: BTK, PLCG2 and BCL2 mutations
+    kind: mutation
+    genes:
+      - BTK
+      - PLCG2
+      - BCL2
+    text: Desirable to test, together with karyotype complexity, when targeted therapy is used.
+    sources:
+      - who-haem5
+diagnosis:
+  facts:
+    - text: "Risk scores named by WHO-HAEM5: CLL-IPI (IGHV status, TP53 aberration, age, clinical stage,
+        beta-2-microglobulin) and IPS-E for early-stage disease (IGHV status, lymphocyte count above 15 x
+        10^9/L, palpable nodes)."
+      sources:
+        - who-haem5
+    - text: Monoclonal B-cell lymphocytosis comes in three subtypes split by clone size and phenotype. WHO-HAEM5
+        calls the thresholds arbitrary and says every subtype carries immune impairment, with poorer vaccine
+        responses and more infections.
+      sources:
+        - who-haem5
+    - text: WHO-HAEM5 prefers the term Richter transformation to Richter syndrome.
+      sources:
+        - who-haem5
+  markers:
+    - name: CD5, CD19, CD20, CD23, kappa and lambda light chains
+      role: Essential markers
+      sources:
+        - who-haem5
+    - name: CD10, CD43, CD79b, CD81, CD200, ROR1
+      role: Useful extra markers to tell CLL from other small B-cell tumours
+      sources:
+        - who-haem5
+treatment:
+  facts:
+    - text: Most Richter transformations (about 80%) grow from the CLL clone itself and resist chemotherapy,
+        with a median survival near one year. A minority arise as a clonally unrelated new DLBCL, which behaves
+        like an ordinary DLBCL.
+      sources:
+        - richter-molecular-2023
+    - text: A phase 2 trial combined tislelizumab with zanubrutinib for Richter transformation.
+      sources:
+        - richter-rt1-2024
+  guidelines:
+    - body: EHA
+      title: EHA Guidelines on management of chronic lymphocytic leukemia and Richter transformation
+      year: 2026
+      names_first_line: The abstract names the EMA-approved, time-limited combination of acalabrutinib and
+        venetoclax, with or without obinutuzumab, as a new first-line option. After a covalent BTK inhibitor
+        it names continuous pirtobrutinib.
+      sources:
+        - eha-cll-guidelines-2026
+    - body: BSH
+      title: 2025 British Society for Haematology Guideline for the treatment of chronic lymphocytic leukaemia
+      year: 2025
+      sources:
+        - bsh-cll-2025
+    - body: ESMO
+      title: "Chronic lymphocytic leukaemia: ESMO Clinical Practice Guidelines"
+      year: 2021
+      sources:
+        - esmo-cll-2021
+    - body: ESMO
+      title: ESMO interim update on new targeted therapies in the first line and at relapse of CLL
+      year: 2024
+      sources:
+        - esmo-cll-update-2024
+    - body: NCCN
+      title: "NCCN Guidelines Insights: Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma, Version 2.2026"
+      year: 2026
+      sources:
+        - nccn-cll-2026
+trials:
+  registry_key: cll-sll
+datasets:
+  cbioportal:
+    - cll_broad_2022
+    - cll_iuopa_2015
+    - cll_broad_2015
+    - lcll_broad_2013
+    - cllsll_icgc_2011
+    - cllsll_msk_2026
+    - mbn_mdacc_2013
+  geo:
+    - GSE32018
+  civic:
+    - 191
+open_questions:
+  - OQ-007
+  - OQ-029
+patient_resources:
+  - name: "Lymphoma Action (UK charity): CLL and SLL"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/chronic-lymphocytic-leukaemia-cll-and-small-lymphocytic-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence by stage at diagnosis
+    how: Find a registry source that reports CLL stage at diagnosis and add it with its citation.
+  - what: Public sequencing of monoclonal B-cell lymphocytosis
+    how: Search cBioPortal, GEO and dbGaP for MBL cohorts. See OQ-029.
+    issue: GFI-037
+review:
+  status: draft
+  last_checked: 2026-12-22

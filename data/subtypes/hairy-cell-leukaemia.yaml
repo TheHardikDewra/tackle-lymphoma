@@ -1,0 +1,40 @@
+# Open Lymphoma atlas: Hairy cell leukaemia
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# This is a stub. Turning it into a full page is a good first issue: see issues/GOOD-FIRST-ISSUES.md.
+slug: hairy-cell-leukaemia
+depth: stub
+names:
+  who_haem5: Hairy cell leukaemia
+  icc_2022: null
+classification:
+  lineage: B
+  family: Splenic B-cell lymphomas and leukaemias
+  new_in_haem5: false
+summary:
+  text: Carries BRAF p.V600E in at least 95% of cases.
+  sources:
+    - who-haem5
+treatment:
+  guidelines:
+    - body: ESMO
+      title: "Hairy cell leukaemia: ESMO Clinical Practice Guidelines"
+      year: 2015
+      sources:
+        - esmo-hcl-2015
+patient_resources:
+  - name: "Lymphoma Action (UK charity): hairy cell leukaemia"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/hairy-cell-leukaemia
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: "A full page: cell of origin, genetics, diagnosis markers, guideline names, trial counts and datasets,
+      each with a citation"
+    how: Follow CONTRIBUTING.md, section Turn a stub into a page. Start from the WHO-HAEM5 section on this entity
+      (who-haem5, open access) and add one cited fact per line.
+    issue: GFI-022
+review:
+  status: stub
+  last_checked: 2026-12-21

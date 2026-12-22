@@ -1,0 +1,86 @@
+# Open Lymphoma atlas: Nodular lymphocyte predominant Hodgkin lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: nlphl
+depth: full
+names:
+  who_haem5: Nodular lymphocyte predominant Hodgkin lymphoma
+  icc_2022: Nodular lymphocyte predominant B-cell lymphoma (placed with large B-cell lymphomas)
+  short: NLPHL
+  also_called:
+    - NLPBL
+    - nodular lymphocyte predominant B-cell lymphoma
+classification:
+  lineage: Hodgkin
+  family: Hodgkin lymphoma
+  new_in_haem5: false
+  who_vs_icc:
+    text: WHO-HAEM5 keeps it under Hodgkin lymphoma so ongoing trials are not disrupted, while saying the name
+      nodular lymphocyte predominant B-cell lymphoma is more accurate because the tumour cells keep a working
+      B-cell program. The ICC has already moved it to the large B-cell lymphomas under that name.
+    sources:
+      - who-haem5
+      - cmp-bcell-who-icc
+summary:
+  text: A lymphoma whose tumour cells keep a working B-cell program. WHO-HAEM5 files it under Hodgkin lymphoma
+    and the ICC under B-cell lymphoma.
+  sources:
+    - who-haem5
+    - cmp-bcell-who-icc
+diagnosis:
+  facts:
+    - text: WHO-HAEM5 names six growth patterns, A to F. Patterns C, D and E have been linked to more aggressive
+        behaviour in retrospective studies.
+      sources:
+        - who-haem5
+    - text: Pattern E can be impossible to tell from T-cell/histiocyte-rich large B-cell lymphoma, especially on a
+        small biopsy.
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: EHA
+      title: "Hodgkin lymphoma: EHA Clinical Practice Guidelines"
+      year: 2026
+      names_first_line: The abstract says NLPHL treatment differs from classic Hodgkin lymphoma in some situations
+        and may include an anti-CD20 antibody.
+      sources:
+        - eha-hl-2026
+    - body: NCCN
+      title: Hodgkin Lymphoma, Version 1.2026
+      year: 2026
+      sources:
+        - nccn-hl-2026
+    - body: ESMO
+      title: "Hodgkin lymphoma: ESMO Clinical Practice Guidelines"
+      year: 2018
+      sources:
+        - esmo-hl-2018
+trials:
+  registry_key: nlphl
+  note: "No MeSH term. Phrase search: 2 open studies worldwide on 21 Dec 2026."
+datasets:
+  geo:
+    - GSE12453
+    - GSE47044
+open_questions:
+  - OQ-004
+  - OQ-014
+patient_resources:
+  - name: "Lymphoma Action (UK charity): nodular lymphocyte predominant Hodgkin lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/hodgkin-lymphoma/nodular-lymphocyte-predominant-hodgkin-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence outside the UK
+    how: SEER reports Hodgkin lymphoma as one group. Find another registry that splits NLPHL out.
+    issue: GFI-005
+  - what: Any public dataset
+    how: Search GEO and cBioPortal for NLPHL cohorts and add verified ids.
+    issue: GFI-037
+review:
+  status: draft
+  last_checked: 2026-12-21

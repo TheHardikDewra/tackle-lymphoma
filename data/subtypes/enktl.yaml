@@ -1,0 +1,107 @@
+# Open Lymphoma atlas: Extranodal NK/T-cell lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: enktl
+depth: full
+names:
+  who_haem5: Extranodal NK/T-cell lymphoma
+  icc_2022: Extranodal NK/T-cell lymphoma, nasal type
+  short: ENKTL
+classification:
+  lineage: T-NK
+  family: EBV-positive NK/T-cell lymphomas
+  new_in_haem5: false
+  who_vs_icc:
+    text: WHO-HAEM5 drops nasal type from the name because the disease shows up at several sites outside lymph
+      nodes. The ICC keeps it.
+    sources:
+      - who-haem5
+      - cmp-tcell-who-icc
+summary:
+  text: An EBV-positive lymphoma of NK cells or T cells that starts outside lymph nodes.
+  sources:
+    - who-haem5
+genetics:
+  - alteration: 6q21-25 deletion
+    kind: copy-number
+    text: A recurrent deletion of part of chromosome 6.
+    sources:
+      - who-haem5
+  - alteration: JAK-STAT, epigenetic, TP53, MGA and DDX3X mutations
+    kind: mutation
+    genes:
+      - TP53
+      - MGA
+      - DDX3X
+    text: Mutations hit JAK-STAT pathway genes, epigenetic regulators, tumour suppressors (TP53, MGA) and the RNA
+      helicase DDX3X.
+    sources:
+      - who-haem5
+  - alteration: EBV
+    kind: virus
+    text: Positive by definition. This separates it from indolent NK-cell lymphoproliferative disorder of the gut,
+      whose markers can otherwise look almost the same.
+    sources:
+      - who-haem5
+treatment:
+  facts:
+    - text: WHO-HAEM5 records that L-asparaginase-based chemotherapy with radiotherapy markedly improved outcomes,
+        and that immune checkpoint inhibitors have shown promise in relapsed or refractory disease.
+      sources:
+        - who-haem5
+    - text: A 2023 review covers treatment past and future.
+      sources:
+        - enktl-treatment-2023
+  guidelines:
+    - body: JSH
+      title: "JSH practical guidelines for hematological malignancies, 2023: extranodal NK/T-cell lymphoma, nasal
+        type"
+      year: 2025
+      sources:
+        - jsh-enktl-2025
+    - body: ESMO-EHA
+      title: "Peripheral T- and natural killer-cell lymphomas: ESMO-EHA Clinical Practice Guideline"
+      year: 2025
+      sources:
+        - esmo-eha-ptcl-2025
+    - body: BSH
+      title: Guidelines for the management of mature T- and natural killer-cell lymphomas (excluding cutaneous
+        T-cell lymphoma)
+      year: 2022
+      sources:
+        - bsh-tcell-2022
+    - body: NCCN
+      title: T-Cell Lymphomas, Version 2.2022
+      year: 2022
+      sources:
+        - nccn-tcell-2022
+trials:
+  registry_key: enktl
+datasets:
+  geo:
+    - GSE19067
+    - GSE328647
+  civic:
+    - 3043
+open_questions:
+  - OQ-019
+  - OQ-024
+  - OQ-025
+patient_resources:
+  - name: "Lymphoma Action (UK charity): T-cell lymphomas"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/t-cell-lymphomas
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence by region
+    how: Add one cited figure per region.
+    issue: GFI-009
+  - what: Trial locations against where the disease occurs
+    how: Compare trial countries with regional burden.
+    issue: GFI-042
+review:
+  status: draft
+  last_checked: 2026-12-22

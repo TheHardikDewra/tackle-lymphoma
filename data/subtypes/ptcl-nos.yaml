@@ -1,0 +1,98 @@
+# Open Lymphoma atlas: Peripheral T-cell lymphoma, not otherwise specified
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: ptcl-nos
+depth: full
+names:
+  who_haem5: Peripheral T-cell lymphoma, not otherwise specified
+  icc_2022: Peripheral T-cell lymphoma, NOS
+  short: PTCL, NOS
+classification:
+  lineage: T-NK
+  family: Other peripheral T-cell lymphomas
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-tcell-who-icc
+summary:
+  text: A mixed group of mature T-cell lymphomas, diagnosed when no more specific T-cell lymphoma fits. Nodal
+    T-follicular helper cell lymphomas are high on the list to rule out first.
+  sources:
+    - who-haem5
+genetics:
+  - alteration: PTCL-TBX21 and PTCL-GATA3 groups
+    kind: expression
+    genes:
+      - TBX21
+      - GATA3
+    text: Two possible biological groups, defined by T-helper-1 and T-helper-2 programs. GATA3 cases are uniform.
+      TBX21 cases are mixed and may include an aggressive cytotoxic group. WHO-HAEM5 judged the evidence not
+      yet enough to make them formal subtypes.
+    sources:
+      - who-haem5
+      - iqbal-2014-ptcl-gep
+  - alteration: Molecular and microenvironment groups
+    kind: signature
+    text: Genomic and transcriptomic profiling in 2024 described distinct molecular and microenvironment groups.
+    sources:
+      - ptcl-genomic-2024
+treatment:
+  facts:
+    - text: A 2026 national database analysis of survival trends in the era of new therapies found unmet needs
+        remain.
+      sources:
+        - ptcl-unmet-2026
+  guidelines:
+    - body: ESMO-EHA
+      title: "Peripheral T- and natural killer-cell lymphomas: ESMO-EHA Clinical Practice Guideline"
+      year: 2025
+      sources:
+        - esmo-eha-ptcl-2025
+    - body: BSH
+      title: Guidelines for the management of mature T- and natural killer-cell lymphomas (excluding cutaneous
+        T-cell lymphoma)
+      year: 2022
+      sources:
+        - bsh-tcell-2022
+    - body: NCCN
+      title: T-Cell Lymphomas, Version 2.2022
+      year: 2022
+      sources:
+        - nccn-tcell-2022
+trials:
+  registry_key: ptcl-nos
+  note: 73 open by MeSH against 180 by phrase. GFI-035 asks for a hand check.
+datasets:
+  gdc:
+    - RC-PTCL
+  geo:
+    - GSE58445
+    - GSE19069
+  civic:
+    - 56
+open_questions:
+  - OQ-015
+  - OQ-016
+  - OQ-025
+patient_resources:
+  - name: "Lymphoma Action (UK charity): T-cell lymphomas"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/t-cell-lymphomas
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: US incidence
+    how: Transcribe the PTCL NOS row from the published US table (teras-2016-us-subtypes).
+    issue: GFI-007
+  - what: Which of the two trial counts is right
+    how: Sample 20 phrase-only studies and classify them by hand.
+    issue: GFI-035
+  - what: Public mutation data for T-cell lymphomas
+    how: Search cBioPortal, GDC and GEO for PTCL cohorts with mutation calls.
+    issue: GFI-038
+review:
+  status: draft
+  last_checked: 2026-12-21

@@ -1,0 +1,102 @@
+# Open Lymphoma atlas: Nodal marginal zone lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: nodal-marginal-zone-lymphoma
+depth: full
+names:
+  who_haem5: Nodal marginal zone lymphoma
+  icc_2022: null
+  short: Nodal MZL
+classification:
+  lineage: B
+  family: Marginal zone lymphoma
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name. The ICC keeps paediatric nodal marginal zone lymphoma as
+      provisional, while WHO-HAEM5 makes paediatric marginal zone lymphoma its own entity.
+    sources:
+      - who-haem5
+      - cmp-bcell-who-icc
+summary:
+  text: A marginal zone lymphoma that starts in lymph nodes.
+  sources:
+    - who-haem5
+cell_of_origin:
+  text: "Marginal zone lymphomas share a phenotype: mature small B cells, usually CD5-negative and
+    CD10-negative, often with plasma cell differentiation and reactive follicles."
+  sources:
+    - who-haem5
+genetics:
+  - alteration: Gains of 2p and 6p, losses of 1p and 6q
+    kind: copy-number
+    text: Frequent in nodal marginal zone lymphoma.
+    sources:
+      - who-haem5
+  - alteration: KMT2D, PTPRD, NOTCH2 and KLF2 mutations
+    kind: mutation
+    genes:
+      - KMT2D
+      - PTPRD
+      - NOTCH2
+      - KLF2
+    text: Frequent here but not in extranodal disease.
+    sources:
+      - who-haem5
+  - alteration: No recurrent fusions
+    kind: other
+    text: No recurrent gene fusions or rearrangements are described.
+    sources:
+      - who-haem5
+diagnosis:
+  facts:
+    - text: Paediatric marginal zone lymphoma overlaps with paediatric-type follicular lymphoma, but WHO-HAEM5 says
+        the evidence is not yet enough to group them.
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: BSH
+      title: Guideline for the diagnosis and management of marginal zone lymphomas
+      year: 2024
+      sources:
+        - bsh-mzl-2024
+    - body: ESMO
+      title: "Marginal zone lymphomas: ESMO Clinical Practice Guidelines"
+      year: 2020
+      sources:
+        - esmo-mzl-2020
+    - body: NCCN
+      title: B-Cell Lymphomas, Version 4.2026
+      year: 2026
+      sources:
+        - nccn-bcell-2026
+trials:
+  registry_key: nodal-marginal-zone-lymphoma
+  note: No MeSH term. Phrase search.
+datasets:
+  cbioportal:
+    - mbn_mdacc_2013
+  geo:
+    - GSE132929
+    - GSE146814
+    - GSE32018
+  civic:
+    - 55
+open_questions:
+  - OQ-028
+  - OQ-031
+patient_resources:
+  - name: "Lymphoma Action (UK charity): nodal marginal zone lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/nodal-marginal-zone-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: US and UK incidence
+    how: Transcribe the nodal marginal zone rows from the published subtype tables.
+    issue: GFI-004
+review:
+  status: draft
+  last_checked: 2026-12-22

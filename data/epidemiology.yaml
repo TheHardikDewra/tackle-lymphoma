@@ -1,0 +1,155 @@
+# Open Lymphoma: the case numbers, kept in one place so every page and chart reads the same figures.
+#   us_2026        US estimates for the big groups, from SEER
+#   us_by_type     US rates for the types SEER reports on their own
+#   uk_by_type     rates for more than 20 types from one UK registry, the only open table that splits them this finely
+#   world_2024     world estimates, from GLOBOCAN 2024 (IARC)
+#   world_2045     the published projection for non-Hodgkin lymphoma
+# Licence of this file: CC BY 4.0. Check with: npm run validate
+us_2026:
+  title: United States, 2026
+  accessed: "2026-12-21"
+  note: The 2026 case and death counts are estimates, not observed counts. New cases come from SEER 12, deaths
+    from US mortality data. SEER reports CLL on its own page.
+  groups:
+    - key: nhl
+      name: Non-Hodgkin lymphoma
+      new_cases_estimated: 79320
+      share_of_new_cancers_percent: 3.8
+      deaths_estimated: 19970
+      share_of_cancer_deaths_percent: 3.2
+      five_year_relative_survival_percent: 74.3
+      survival_period: 2016-2022
+      new_cases_per_100k: 18.7
+      deaths_per_100k: 4.8
+      median_age_at_diagnosis: 68
+      lifetime_risk_percent: 2.0
+      living_with_it_2023: 872940
+      sources: [seer-statfacts-nhl]
+    - key: cll
+      name: Chronic lymphocytic leukaemia
+      new_cases_estimated: 22760
+      share_of_new_cancers_percent: 1.1
+      deaths_estimated: 4350
+      share_of_cancer_deaths_percent: 0.7
+      five_year_relative_survival_percent: 90.2
+      survival_period: 2016-2022
+      new_cases_per_100k: 4.8
+      deaths_per_100k: 1.0
+      median_age_at_diagnosis: 71
+      lifetime_risk_percent: 0.6
+      living_with_it_2023: 235781
+      sources: [seer-statfacts-cll]
+    - key: hl
+      name: Hodgkin lymphoma
+      new_cases_estimated: 8920
+      share_of_new_cancers_percent: 0.4
+      deaths_estimated: 1100
+      share_of_cancer_deaths_percent: 0.2
+      five_year_relative_survival_percent: 89.3
+      survival_period: 2016-2022
+      new_cases_per_100k: 2.5
+      deaths_per_100k: 0.2
+      median_age_at_diagnosis: 38
+      lifetime_risk_percent: 0.2
+      living_with_it_2023: 240775
+      sources: [seer-statfacts-hodgkin]
+us_by_type:
+  title: United States, 2019 to 2023, by type
+  accessed: "2026-12-22"
+  note: New cases and deaths per 100,000 people a year, adjusted for age. Survival is relative survival, for people
+    diagnosed from 2016 to 2022. It estimates how many survive the effects of the cancer itself and leaves out other
+    causes of death.
+  types:
+    - atlas_page: dlbcl-nos
+      name: Diffuse large B-cell lymphoma
+      new_cases_per_100k: 5.6
+      deaths_per_100k: 1.7
+      five_year_relative_survival_percent: 64.8
+      survival_period: 2016-2022
+      median_age_at_diagnosis: 67
+      sources: [seer-statfacts-dlbcl]
+    - atlas_page: follicular-lymphoma
+      name: Follicular lymphoma
+      new_cases_per_100k: 2.4
+      deaths_per_100k: 0.4
+      five_year_relative_survival_percent: 88.9
+      survival_period: 2016-2022
+      median_age_at_diagnosis: 64
+      sources: [seer-statfacts-follicular]
+    - atlas_page: cll-sll
+      name: Chronic lymphocytic leukaemia
+      new_cases_per_100k: 4.8
+      deaths_per_100k: 1.0
+      deaths_period: 2020 to 2024
+      five_year_relative_survival_percent: 90.2
+      survival_period: 2016-2022
+      median_age_at_diagnosis: 71
+      sources: [seer-statfacts-cll]
+uk_by_type:
+  title: United Kingdom, September 2004 to August 2012, by type
+  accessed: "2026-12-22"
+  people: 5796
+  note: Every lymphoma diagnosed in a UK region of nearly 4 million people (HMRN). Rates are new cases per 100,000 people a
+    year, not adjusted for age. The region used the older WHO names, so each row is matched to the closest atlas
+    page. The share is out of all 5,796 lymphomas. CLL is not in this table.
+  sources: [hmrn-2015-subtypes]
+  types:
+    - { atlas_page: dlbcl-nos, source_name: "DLBCL, NOS", cases: 2312, share_percent: 39.9, rate_per_100k: 8.09, median_age: 70.0 }
+    - { atlas_page: thrlbcl, source_name: "T-cell/histiocyte-rich", cases: 32, share_percent: 0.6, rate_per_100k: 0.30, median_age: 65.5, partial_period: "2009 to 2012" }
+    - { atlas_page: plasmablastic-lymphoma, source_name: Plasmablastic, cases: 24, share_percent: 0.4, rate_per_100k: 0.11, median_age: 70.9 }
+    - { atlas_page: malt-lymphoma, source_name: Extranodal MZL, cases: 211, share_percent: 3.6, rate_per_100k: 0.74, median_age: 68.8 }
+    - { atlas_page: null, source_name: Systemic MZL, cases: 772, share_percent: 13.3, rate_per_100k: 2.70, median_age: 72.9 }
+    - { atlas_page: follicular-lymphoma, source_name: FL, cases: 923, share_percent: 15.9, rate_per_100k: 3.23, median_age: 64.9 }
+    - { atlas_page: mantle-cell-lymphoma, source_name: MCL, cases: 247, share_percent: 4.3, rate_per_100k: 0.86, median_age: 73.5 }
+    - { atlas_page: burkitt-lymphoma, source_name: BL, cases: 103, share_percent: 1.8, rate_per_100k: 0.36, median_age: 52.2 }
+    - { atlas_page: mediastinal-grey-zone-lymphoma, source_name: Intermediate DLBCL/CHL, cases: 24, share_percent: 0.4, rate_per_100k: 0.22, median_age: 59.3, partial_period: "2009 to 2012" }
+    - { atlas_page: classic-hodgkin-lymphoma, source_name: CHL, cases: 737, share_percent: 12.7, rate_per_100k: 2.58, median_age: 40.9 }
+    - { atlas_page: nlphl, source_name: Lymphocyte predominant nodular HL, cases: 98, share_percent: 1.7, rate_per_100k: 0.37, median_age: 43.6 }
+    - { atlas_page: ptcl-nos, source_name: "Peripheral, common, unspecified", cases: 91, share_percent: 1.6, rate_per_100k: 0.32, median_age: 68.5 }
+    - { atlas_page: ntfhl-angioimmunoblastic, source_name: Angioimmunoblastic, cases: 55, share_percent: 0.9, rate_per_100k: 0.22, median_age: 71.9 }
+    - { atlas_page: alcl-alk-negative, source_name: "Anaplastic large cell, ALK-negative", cases: 27, share_percent: 0.5, rate_per_100k: 0.11, median_age: 69.0 }
+    - { atlas_page: alcl-alk-positive, source_name: "Anaplastic large cell, ALK-positive", cases: 16, share_percent: 0.3, rate_per_100k: 0.08, median_age: 35.6 }
+    - { atlas_page: mycosis-fungoides, source_name: Mycosis fungoides, cases: 39, share_percent: 0.7, rate_per_100k: 0.16, median_age: 65.8 }
+    - { atlas_page: eatl, source_name: Enteropathy-type, cases: 24, share_percent: 0.4, rate_per_100k: 0.11, median_age: 62.7 }
+world_2024:
+  title: Worldwide, 2024 (GLOBOCAN estimates)
+  accessed: "2026-12-22"
+  note: GLOBOCAN 2024 numbers are estimates by the International Agency for Research on Cancer, published in July 2026.
+    Rates are per 100,000 people, adjusted to one world age structure.
+  nhl:
+    new_cases: 562793
+    incidence_asr_per_100k: 5.4
+    rank_new_cases: 10
+    deaths: 234903
+    mortality_asr_per_100k: 2.1
+    rank_deaths: 12
+    cases_by_continent:
+      - { region: Asia, value: 250711, percent: 44.5 }
+      - { region: Europe, value: 128816, percent: 22.9 }
+      - { region: Northern America, value: 85494, percent: 15.2 }
+      - { region: Africa, value: 46502, percent: 8.3 }
+      - { region: Latin America and the Caribbean, value: 42721, percent: 7.6 }
+      - { region: Oceania, value: 8549, percent: 1.5 }
+    sources: [iarc-factsheet-nhl-2024, globocan-2024]
+  hodgkin:
+    new_cases: 84495
+    incidence_asr_per_100k: 0.96
+    rank_new_cases: 26
+    deaths: 19515
+    mortality_asr_per_100k: 0.19
+    rank_deaths: 28
+    cases_by_continent:
+      - { region: Asia, value: 32850, percent: 38.9 }
+      - { region: Europe, value: 19375, percent: 22.9 }
+      - { region: Latin America and the Caribbean, value: 11179, percent: 13.2 }
+      - { region: Africa, value: 10262, percent: 12.1 }
+      - { region: Northern America, value: 9763, percent: 11.6 }
+      - { region: Oceania, value: 1066, percent: 1.3 }
+    sources: [iarc-factsheet-hodgkin-2024, globocan-2024]
+world_2045:
+  title: Worldwide, non-Hodgkin lymphoma, projected for 2045
+  note: A projection built on the 2022 estimates (553,389 new cases and 250,679 deaths). It assumes today's rates and a
+    growing, ageing population.
+  new_cases: 889841
+  deaths: 433254
+  sources: [globocan-nhl-2022]

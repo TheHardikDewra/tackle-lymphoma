@@ -1,0 +1,146 @@
+# key   PMID    # what we use it for
+# One line per cited paper. Keys are used in RESEARCH.md and in the subtype data files.
+# Rebuild sources.json after editing:  python3 -I research/scripts/build_sources.py
+
+# --- classification -------------------------------------------------------------
+who-haem5                 35732829   # WHO-HAEM5 lymphoid neoplasms (Alaggio 2022, Leukemia)
+icc-2022                  35653592   # International Consensus Classification (Campo 2022, Blood)
+cmp-bcell-who-icc         36460764   # WHO-HAEM5 vs ICC, mature B-cell (Falini 2023, Leukemia)
+cmp-tcell-who-icc         37762472   # WHO-HAEM5 vs ICC, mature T-cell (Int J Mol Sci 2023)
+
+# --- epidemiology ---------------------------------------------------------------
+teras-2016-us-subtypes    27618563   # US lymphoid malignancy statistics by WHO subtype
+globocan-2024             42417444   # Global cancer statistics 2024 (GLOBOCAN), free full text
+bray-2024-globocan        38572751   # Global cancer statistics 2022 (GLOBOCAN), the older estimates
+globocan-nhl-2022         42540595   # Global NHL burden 2022 and projection to 2045
+hmrn-2015-subtypes        25867256   # UK HMRN lymphoma incidence and survival by subtype
+
+# --- DLBCL ----------------------------------------------------------------------
+schmitz-2018              29641966   # NCI genetic subtypes of DLBCL (MCD, BN2, N1, EZB)
+chapuy-2018               29713087   # DFCI genetic subsets C1-C5
+wright-2020-lymphgen      32289277   # LymphGen probabilistic classifier
+lacy-2020-hmrn            32187361   # HMRN targeted sequencing, molecular subtypes, outcomes
+reddy-2017                28985567   # Duke 1,001-case exome and functional screen
+lymphgen-validation-2024  38497151   # LymphGen on a 400-gene clinical panel (MSK)
+ctdna-lbcl-2025           40802906   # Remission assessment by ctDNA in large B-cell lymphoma
+ctdna-review-2025         40069858   # ctDNA in lymphoma: technologies and applications
+ctdna-clustering-2025     39825831   # molecular clustering on ctDNA improves stratification
+chip-dlbcl-2023           36384248   # clonal haematopoiesis in DLBCL
+
+# --- follicular lymphoma ---------------------------------------------------------
+pastore-2015-m7flipi      26256760   # m7-FLIPI clinicogenetic risk model
+fl-gep-risk-2019          30606786   # FL expression cohort with outcome, behind GEO GSE119214
+jurinovic-2016-pod24      27418643   # clinicogenetic models for early progression
+pod24-leo-2025            39602301   # POD24 treatment patterns and outcomes (LEO Consortium)
+fl-ctdna-2023             36269794   # ctDNA predicts response and early progression in FL
+fl-transformation-2023    37824846   # proteomic predictors of histological transformation
+
+# --- mantle cell lymphoma --------------------------------------------------------
+mcl-tp53-zanu-2025        39437708   # zanubrutinib + obinutuzumab + venetoclax, TP53-mutated MCL
+mcl-ctdna-2025            40402132   # ctDNA determinants of response in relapsed/refractory MCL
+mcl-tp53-outcomes-2025    40686686   # outcomes in TP53-mutated MCL
+
+# --- CLL/SLL and Richter transformation ------------------------------------------
+richter-molecular-2023    36658118   # molecular characterisation of Richter syndrome
+richter-rt1-2024          38071379   # tislelizumab + zanubrutinib, phase 2 RT1 trial
+eha-cll-guidelines-2026   42293463   # EHA guidelines on CLL and Richter transformation
+
+# --- Burkitt lymphoma -------------------------------------------------------------
+burkitt-subgroups-2023    36201743   # genetic subgroups in adult and paediatric Burkitt lymphoma
+burkitt-endemic-2019      30617194   # genome-wide mutations in endemic and sporadic Burkitt lymphoma
+
+# --- Hodgkin lymphoma --------------------------------------------------------------
+chl-wgs-2023              36723991   # whole-genome evolution of classic Hodgkin lymphoma
+hl-tme-spatial-2024       38113419   # spatially resolved microenvironment predicts outcome
+hl-lmic-2025              42317305   # Hodgkin treatment patterns and outcomes in LMICs
+hl-breast-risk-2024       38359378   # doxorubicin dose and breast cancer risk in survivors
+
+# --- T-cell and NK-cell lymphomas ---------------------------------------------------
+ptcl-genomic-2024         38350451   # genomic and transcriptomic profiling of PTCL
+iqbal-2014-ptcl-gep       24632715   # gene expression signatures of PTCL subgroups
+ptcl-unmet-2026           42236669   # survival trends and unmet needs in PTCL
+ctcl-mutations-2015       26551667   # mutational landscape of CTCL and Sezary syndrome
+ctcl-atlas-2024           39558094   # single-cell CTCL atlas, malignant TH2 cells
+enktl-treatment-2023      36825002   # treatment of extranodal NK/T-cell lymphoma
+atll-genomic-2024         39113648   # genomic features of HTLV-1-related ATLL
+
+# --- cell therapy and bispecific antibodies ------------------------------------------
+cart-tme-2024             38233586   # tumour microenvironment and anti-CD19 CAR T efficacy
+bispec-after-cart-2025    40238938   # bispecific antibody therapy after CAR T failure
+cart-late-failure-2026    41124667   # late failure after CAR T (DESCAR-T, LYSA)
+bispec-infections-2024    38625983   # infections with bispecific antibodies, meta-analysis
+cart-access-2025          39951161   # improving access to CAR T for relapsed/refractory DLBCL
+
+# --- computational and imaging -------------------------------------------------------
+ai-histopath-review-2025  39951716   # AI in lymphoma histopathology, systematic review
+pet-deep-learning-2024    38135556   # deep learning for FDG-PET-CT classification in lymphoma
+
+# --- clinical practice guidelines (added 21 Dec 2026) ------------------------
+# Named and dated only. This repo never copies guideline text; where a page says what a
+# guideline names for first-line treatment, it paraphrases the guideline's own abstract.
+esmo-lymphomas-2025       40774601   # ESMO: Lymphomas, Clinical Practice Guideline (Ann Oncol 2025)
+eha-lbcl-2025             40995463   # EHA: Large B-cell lymphoma (LBCL) Clinical Practice Guidelines (HemaSphere 2025)
+bsh-lbcl-newly-2024       38247115   # BSH: management of newly diagnosed large B-cell lymphoma (2024)
+bsh-lbcl-relapsed-2025    40384597   # BSH: relapsed or refractory large B-cell lymphoma (2025)
+nccn-bcell-2026           42753811   # NCCN: B-Cell Lymphomas, Version 4.2026 (JNCCN)
+esmo-extranodal-pmbcl-2016 27377716  # ESMO: extranodal DLBCL and primary mediastinal B-cell lymphoma (2016)
+bsh-pmbcl-2026            42634099   # BSH: diagnosis and management of PMBCL (2026)
+eha-esmo-pcnsl-2024       38836097   # EHA-ESMO: primary central nervous system lymphomas (the free HemaSphere copy, 2024)
+eha-fl-2026               42903357   # EHA: newly diagnosed and relapsed follicular lymphoma (HemaSphere 2026)
+esmo-fl-2021              33249059   # ESMO: newly diagnosed and relapsed follicular lymphoma (2021)
+eha-mcl-2025              41132246   # EHA-EU MCL network guidelines, mantle cell lymphoma (2025)
+bsh-mcl-2024              37880821   # BSH: diagnosis and management of mantle cell lymphoma (2024)
+bsh-cll-2025              41069109   # BSH: treatment of chronic lymphocytic leukaemia (2025)
+esmo-cll-2021             33091559   # ESMO: chronic lymphocytic leukaemia (2021)
+esmo-cll-update-2024      38969011   # ESMO interim update, targeted therapies in CLL (2024)
+nccn-cll-2026             41825137   # NCCN Guidelines Insights: CLL/SLL, Version 2.2026
+bsh-wm-2022               35020191   # BSH: diagnosis and management of Waldenstrom macroglobulinaemia (2022)
+nccn-wm-2024              38244272   # NCCN: Waldenstrom macroglobulinemia/LPL, Version 2.2024
+esmo-mzl-2020             31912792   # ESMO: marginal zone lymphomas (2020)
+esmo-cutaneous-2018       29878045   # ESMO: primary cutaneous lymphomas (2018)
+nccn-cutaneous-2020       32380458   # NCCN Guidelines Insights: Primary Cutaneous Lymphomas, Version 2.2020
+nccn-ped-bcell-2022       36351334   # NCCN: Pediatric Aggressive Mature B-Cell Lymphomas, Version 3.2022
+eha-esmo-hiv-2024         39233903   # EHA-ESMO: HIV-associated lymphomas (the free HemaSphere copy, 2024)
+eha-hl-2026               42345030   # EHA: Hodgkin lymphoma Clinical Practice Guidelines (HemaSphere 2026)
+bsh-chl-2022              35191541   # BSH: first-line management of classical Hodgkin lymphoma (2022)
+nccn-hl-2026              41671432   # NCCN: Hodgkin Lymphoma, Version 1.2026
+esmo-hl-2018              29796651   # ESMO: Hodgkin lymphoma (2018)
+bsh-richter-2022          34607388   # BSH good practice paper: Richter transformation of CLL (2022)
+esmo-eha-ptcl-2025        40342876   # ESMO-EHA: peripheral T- and NK-cell lymphomas (the free HemaSphere copy, 2025)
+bsh-tcell-2022            34811725   # BSH: mature T- and NK-cell lymphomas, excluding CTCL (2022)
+nccn-tcell-2022           35276674   # NCCN: T-Cell Lymphomas, Version 2.2022
+esmo-hcl-2015             26269205   # ESMO: hairy cell leukaemia (2015)
+
+# --- newer guidelines (added 22 Dec 2026) -------------------------------------
+bsh-mzl-2024              37957111   # BSH: marginal zone lymphomas (Br J Haematol, January 2024)
+ern-burkitt-2025          39909657   # ERN-EuroBloodNet: Burkitt lymphoma in adults (2025)
+eortc-skin-lpd-2025       40795052   # EORTC, USCLC and ISCL: skin lymphoproliferative disorders (2025)
+eha-mfss-2026             42992161   # EHA, EORTC, ISCL and EBMT: advanced mycosis fungoides and Sezary syndrome (2026)
+eano-pcnsl-2023           35953526   # EANO: primary central nervous system lymphoma (2023)
+lysa-wm-2026              41349152   # LYSA: Waldenstrom macroglobulinaemia (2026)
+jsh-atl-2025              40465105   # Japanese Society of Hematology: adult T-cell leukaemia/lymphoma (published 2025)
+jsh-enktl-2025            40504334   # Japanese Society of Hematology: extranodal NK/T-cell lymphoma (published 2025)
+
+# --- behind the open questions (added 22 Dec 2026) ----------------------------
+hstcl-ibd-2020            31990422   # hepatosplenic T-cell lymphoma and bowel disease drugs, review with FDA reports
+pcnsl-ibrutinib-2024      38995739   # ibrutinib in CNS lymphoma, long follow-up, behind cBioPortal pcnsl_msk_2024
+
+# --- papers behind GEO datasets (added 22 Dec 2026) ----------------------------
+geo-fl-tfl-pairs-2020     33569544   # GSE142334, six pairs before and after transformation
+geo-tfl-copy-number-2017  27389057   # GSE81183, transformed follicular lymphoma
+geo-fl-transform-2026     42550967   # GSE303548, follicular, transformed and DLBCL lymph nodes
+geo-pmbcl-2019            31292115   # GSE134511, 120 primary mediastinal tumours
+geo-cart-blood-2025       41071708   # GSE267097, blood before CAR T-cell therapy
+geo-mcl-mzl-2020          32457837   # GSE146814, mantle cell and marginal zone tumours
+geo-smzl-7q-2012          23028731   # GSE35426, splenic marginal zone lymphoma
+geo-wm-mgus-2021          33921415   # GSE171739, Waldenstrom and its precursor
+geo-nlphl-thrlbcl-2013    24244368   # GSE47044, NLPHL against THRLBCL
+geo-nlphl-2008            18794340   # GSE12453, microdissected Hodgkin cells
+geo-mf-runx2-2024         39435287   # GSE275677, early mycosis fungoides that did or did not progress
+geo-mf-clusters-2025      39245139   # GSE272226, mycosis fungoides at diagnosis and follow-up
+geo-sezary-rna-2025       40918137   # GSE302772, Sezary cells over time
+geo-enktl-2011            21052088   # GSE19067, NK-cell tumours
+geo-enktl-methyl-2026     42457877   # GSE328647, DNA methylation of NK/T-cell tumours
+geo-hstcl-2014            25057852   # GSE57944, hepatosplenic T-cell lymphoma
+geo-hstcl-methyl-2019     30337361   # GSE110081, DNA methylation of hepatosplenic T-cell lymphoma
+geo-privileged-2016       26702065   # GSE61578, brain, testis and mediastinum

@@ -1,0 +1,40 @@
+# Open Lymphoma open question OQ-002. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-002
+slug: gene-frequency-across-dlbcl-cohorts
+status: open
+lineage: B
+subtypes:
+  - dlbcl-nos
+question: Do the most commonly mutated genes in diffuse large B-cell lymphoma come out the same in every public cohort?
+field_terms: Concordance of top recurrently mutated genes in DLBCL across independent public cohorts, and how
+  much of the difference is explained by assay and cohort composition.
+why_it_matters: Frequencies from one cohort are quoted as if they were facts about the disease. If independent
+  cohorts disagree, every downstream number (trial eligibility, biomarker prevalence) inherits that
+  uncertainty.
+evidence_so_far:
+  summary: Large sequencing cohorts of DLBCL were published between 2017 and 2024 with different assays and
+    different patient mixes, and each reported its own set of top mutated genes.
+  sources:
+    - reddy-2017
+    - chapuy-2018
+    - schmitz-2018
+    - lymphgen-validation-2024
+testable_with:
+  cbioportal_studies:
+    - dlbcl_dfci_2018
+    - dlbcl_duke_2017
+    - mbn_msk_2024
+    - mbn_sfu_2023
+    - dlbc_tcga_pan_can_atlas_2018
+  api: POST https://www.cbioportal.org/api/mutated-genes/fetch with {"studyIds":[...]} returns
+    numberOfAlteredCases and numberOfProfiledCases per gene
+  how: Pull per-gene altered and profiled counts per study, compute a frequency with a confidence interval, and
+    plot the cohorts side by side.
+difficulty: researcher
+needs:
+  - python
+  - basic statistics
+note: This repo ships a worked version of this analysis, so it is also the best first task for learning the data.
+analyses:
+  - analyses/01-mutation-frequencies

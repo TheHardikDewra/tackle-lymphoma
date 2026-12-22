@@ -1,0 +1,33 @@
+# Open Lymphoma open question OQ-032. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-032
+slug: second-cancers-after-cart
+status: open
+lineage: all
+subtypes:
+  - dlbcl-nos
+  - mantle-cell-lymphoma
+  - follicular-lymphoma
+question: How often do new cancers appear after CAR T-cell therapy, and is the therapy the cause?
+field_terms: Incidence and attribution of secondary malignancies, including T-cell neoplasms, after CD19 CAR
+  T-cell therapy.
+why_it_matters: Some people now live for years after CAR T-cell therapy, so late effects matter. Telling cancers
+  caused by the therapy apart from the background risk of people who have had many treatments is hard, and the
+  answer has consequences.
+evidence_so_far:
+  summary: Late failure after CAR T has been described in registry data, and secondary malignancies after
+    lymphoma treatment have long been tracked in survivor studies. Clonal haematopoiesis is a plausible shared
+    background.
+  sources:
+    - cart-late-failure-2026
+    - chip-dlbcl-2023
+    - hl-breast-risk-2024
+testable_with:
+  openfda: openFDA FAERS reports of malignancy events for CAR T products
+  clinicaltrials: long-term follow-up studies registered for each product
+  how: Show what is being followed and for how long, product by product, and state plainly where no denominator
+    exists.
+  caveat: Spontaneous reports cannot establish causation or rate.
+difficulty: lab
+needs:
+  - registry access for a real answer

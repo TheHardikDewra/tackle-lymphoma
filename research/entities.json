@@ -1,0 +1,1115 @@
+{
+ "generated": "2026-12-21",
+ "what_this_is": "Every lymphoid proliferation and lymphoma named in WHO-HAEM5 (2022), with its ICC 2022 name where the two differ. This is the spine of the atlas: each entity becomes one data file. 'depth' says whether this repo plans a full-depth page or a cited stub that needs a contributor.",
+ "sources": {
+  "who_haem5": "who-haem5 (Alaggio 2022, Leukemia; Tables 1-3 of the paper)",
+  "icc": "icc-2022 (Campo 2022, Blood), read through the two open-access side-by-side comparisons cmp-bcell-who-icc (Falini 2023, Leukemia, Table 1) and cmp-tcell-who-icc (Int J Mol Sci 2023, Table 1), because the ICC paper itself is not open access",
+  "see": "research/raw/who-haem5-tables.txt and research/raw/icc-vs-who-tables.txt for the extracted tables"
+ },
+ "field_notes": {
+  "icc_name": "null means the ICC name matches WHO-HAEM5 as printed in the comparison tables. A string means the ICC calls it something else or places it elsewhere.",
+  "lineage": "B, T-NK, Hodgkin, plasma-cell or stroma",
+  "depth": "full = this repo writes the whole page now; stub = correct names, lineage and a 'needs contributor' marker",
+  "scope": "in = a lymphoid proliferation or lymphoma; context = listed by WHO-HAEM5 in the same chapter but outside this atlas's scope (plasma cell neoplasms, stroma-derived tumours), kept so the list is complete and so nobody files them as missing"
+ },
+ "counts": {
+  "families": 28,
+  "total_listed": 124,
+  "in_scope": 111,
+  "context_only": 13,
+  "full_depth_planned": 26
+ },
+ "families": [
+  {
+   "family": "Tumour-like lesions with B-cell predominance",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "reactive-b-cell-rich-proliferations",
+     "who_haem5": "Reactive B-cell-rich lymphoid proliferations that can mimic lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "igg4-related-disease",
+     "who_haem5": "IgG4-related disease",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "unicentric-castleman-disease",
+     "who_haem5": "Unicentric Castleman disease",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "idiopathic-multicentric-castleman-disease",
+     "who_haem5": "Idiopathic multicentric Castleman disease",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "kshv-multicentric-castleman-disease",
+     "who_haem5": "KSHV/HHV8-associated multicentric Castleman disease",
+     "icc_name": "Multicentric Castleman disease",
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "B-lymphoblastic leukaemias/lymphomas",
+   "lineage": "B",
+   "note": "Precursor B-cell neoplasms. Listed in full because WHO-HAEM5 defines them here, but they are leukaemias first and are treated as such.",
+   "entities": [
+    {
+     "slug": "b-all-nos",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma, NOS",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "b-all-high-hyperdiploidy",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with high hyperdiploidy",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "b-all-hypodiploidy",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with hypodiploidy",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "b-all-iamp21",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with iAMP21",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "b-all-bcr-abl1",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with BCR::ABL1 fusion",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "b-all-bcr-abl1-like",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with BCR::ABL1-like features",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "b-all-kmt2a",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with KMT2A rearrangement",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "b-all-etv6-runx1",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with ETV6::RUNX1 fusion",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "b-all-etv6-runx1-like",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with ETV6::RUNX1-like features",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "b-all-tcf3-pbx1",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with TCF3::PBX1 fusion",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "b-all-igh-il3",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with IGH::IL3 fusion",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "b-all-tcf3-hlf",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with TCF3::HLF fusion",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "b-all-other-defined",
+     "who_haem5": "B-lymphoblastic leukaemia/lymphoma with other defined genetic abnormalities",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Pre-neoplastic and neoplastic small lymphocytic proliferations",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "monoclonal-b-cell-lymphocytosis",
+     "who_haem5": "Monoclonal B-cell lymphocytosis",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "note": "WHO-HAEM5 recognises three subtypes: low-count (clonal B-cell expansion), CLL/SLL-type and non-CLL/SLL-type"
+    },
+    {
+     "slug": "cll-sll",
+     "who_haem5": "Chronic lymphocytic leukaemia/small lymphocytic lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "b-pll-deleted",
+     "who_haem5": "B-cell prolymphocytic leukaemia",
+     "icc_name": "B-cell prolymphocytic leukemia",
+     "depth": "stub",
+     "scope": "in",
+     "note": "WHO-HAEM5 removed B-PLL; the ICC kept it. One of the clearest disagreements between the two classifications.",
+     "in_who": false,
+     "status": "WHO-HAEM5 removed this as an entity; its cases now sit under mantle cell lymphoma, prolymphocytic progression of CLL, or splenic B-cell lymphoma/leukaemia with prominent nucleoli. The ICC keeps it."
+    }
+   ]
+  },
+  {
+   "family": "Splenic B-cell lymphomas and leukaemias",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "hairy-cell-leukaemia",
+     "who_haem5": "Hairy cell leukaemia",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "splenic-marginal-zone-lymphoma",
+     "who_haem5": "Splenic marginal zone lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "splenic-diffuse-red-pulp-lymphoma",
+     "who_haem5": "Splenic diffuse red pulp small B-cell lymphoma",
+     "icc_name": "Splenic B-cell lymphoma/leukemia, unclassifiable: splenic diffuse red pulp small B-cell lymphoma (provisional)",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "sblpn",
+     "who_haem5": "Splenic B-cell lymphoma/leukaemia with prominent nucleoli",
+     "icc_name": "Splenic B-cell lymphoma/leukemia, unclassifiable: hairy cell leukemia-variant (provisional)",
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true,
+     "note": "Replaces 'hairy cell leukaemia variant' and CD5-negative B-PLL. About 0.4% of chronic lymphoid malignancies (who-haem5)."
+    }
+   ]
+  },
+  {
+   "family": "Lymphoplasmacytic lymphoma",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "lymphoplasmacytic-lymphoma",
+     "who_haem5": "Lymphoplasmacytic lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in",
+     "note": "WHO-HAEM5 recognises IgM-LPL/Waldenstrom macroglobulinaemia and non-WM type (about 5% of LPL)"
+    }
+   ]
+  },
+  {
+   "family": "Marginal zone lymphoma",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "malt-lymphoma",
+     "who_haem5": "Extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "primary-cutaneous-marginal-zone-lymphoma",
+     "who_haem5": "Primary cutaneous marginal zone lymphoma",
+     "icc_name": "Primary cutaneous marginal zone lymphoproliferative disorder",
+     "depth": "full",
+     "scope": "in",
+     "new_in_haem5": true,
+     "note": "WHO calls it a lymphoma, the ICC calls it a lymphoproliferative disorder. A named disagreement."
+    },
+    {
+     "slug": "nodal-marginal-zone-lymphoma",
+     "who_haem5": "Nodal marginal zone lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "paediatric-marginal-zone-lymphoma",
+     "who_haem5": "Paediatric marginal zone lymphoma",
+     "icc_name": "Pediatric nodal marginal zone lymphoma (provisional)",
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Follicular lymphoma",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "in-situ-follicular-b-cell-neoplasm",
+     "who_haem5": "In situ follicular B-cell neoplasm",
+     "icc_name": "In situ follicular neoplasia",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "follicular-lymphoma",
+     "who_haem5": "Follicular lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in",
+     "note": "WHO-HAEM5 splits it into classic FL (cFL), follicular large B-cell lymphoma (FLBL, the old grade 3B) and FL with uncommon features (uFL); grading is no longer mandatory"
+    },
+    {
+     "slug": "paediatric-type-follicular-lymphoma",
+     "who_haem5": "Paediatric-type follicular lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "duodenal-type-follicular-lymphoma",
+     "who_haem5": "Duodenal-type follicular lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "testicular-follicular-lymphoma",
+     "who_haem5": "Testicular follicular lymphoma",
+     "icc_name": "Testicular follicular lymphoma (distinct entity)",
+     "depth": "stub",
+     "scope": "in",
+     "note": "ICC-only entity",
+     "in_who": false,
+     "status": "Listed by the ICC only, as a distinct form of follicular lymphoma in young boys. WHO-HAEM5 does not list it on its own."
+    },
+    {
+     "slug": "bcl2-r-negative-cd23-positive-follicle-centre-lymphoma",
+     "who_haem5": "BCL2-R-negative, CD23-positive follicle centre lymphoma",
+     "icc_name": "BCL2-R-negative, CD23-positive follicle center lymphoma (provisional entity)",
+     "depth": "stub",
+     "scope": "in",
+     "note": "ICC-only provisional entity",
+     "in_who": false,
+     "status": "A provisional ICC entity. WHO-HAEM5 covers these cases as follicular lymphoma with a mostly diffuse pattern."
+    }
+   ]
+  },
+  {
+   "family": "Cutaneous follicle centre lymphoma",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "primary-cutaneous-follicle-centre-lymphoma",
+     "who_haem5": "Primary cutaneous follicle centre lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Mantle cell lymphoma",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "in-situ-mantle-cell-neoplasm",
+     "who_haem5": "In situ mantle cell neoplasm",
+     "icc_name": "In situ mantle cell neoplasia",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "mantle-cell-lymphoma",
+     "who_haem5": "Mantle cell lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "leukaemic-non-nodal-mantle-cell-lymphoma",
+     "who_haem5": "Leukaemic non-nodal mantle cell lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Transformations of indolent B-cell lymphomas",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "transformation-of-indolent-b-cell-lymphoma",
+     "who_haem5": "Transformations of indolent B-cell lymphomas",
+     "icc_name": "(not an entity in the ICC)",
+     "depth": "full",
+     "scope": "in",
+     "new_in_haem5": true,
+     "note": "First time WHO-HAEM5 gives transformation its own section. Includes Richter transformation of CLL/SLL."
+    }
+   ]
+  },
+  {
+   "family": "Large B-cell lymphomas",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "dlbcl-nos",
+     "who_haem5": "Diffuse large B-cell lymphoma, NOS",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in",
+     "note": "Germinal centre B-cell-like (GCB) and activated B-cell-like (ABC) subtypes are still recommended"
+    },
+    {
+     "slug": "thrlbcl",
+     "who_haem5": "T-cell/histiocyte-rich large B-cell lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "dlbcl-hgbl-myc-bcl2",
+     "who_haem5": "Diffuse large B-cell lymphoma/high grade B-cell lymphoma with MYC and BCL2 rearrangements",
+     "icc_name": "High grade B-cell lymphoma with MYC and BCL2 rearrangements",
+     "depth": "full",
+     "scope": "in",
+     "note": "MYC+BCL6 cases are excluded by WHO-HAEM5 and become DLBCL NOS or HGBL NOS; the ICC keeps them as a provisional entity"
+    },
+    {
+     "slug": "hgbl-myc-bcl6",
+     "who_haem5": "High-grade B-cell lymphoma with MYC and BCL6 rearrangements",
+     "icc_name": "High grade B-cell lymphoma with MYC and BCL6 rearrangements (provisional entity)",
+     "depth": "stub",
+     "scope": "in",
+     "note": "ICC-only provisional entity",
+     "in_who": false,
+     "status": "A provisional ICC entity. WHO-HAEM5 files these cases as DLBCL NOS or high-grade B-cell lymphoma NOS by how they look."
+    },
+    {
+     "slug": "alk-positive-large-b-cell-lymphoma",
+     "who_haem5": "ALK-positive large B-cell lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "large-b-cell-lymphoma-irf4",
+     "who_haem5": "Large B-cell lymphoma with IRF4 rearrangement",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "hgbl-11q",
+     "who_haem5": "High-grade B-cell lymphoma with 11q aberrations",
+     "icc_name": "Large B-cell lymphoma with 11q aberration (provisional entity)",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "lymphomatoid-granulomatosis",
+     "who_haem5": "Lymphomatoid granulomatosis",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "ebv-positive-dlbcl",
+     "who_haem5": "EBV-positive diffuse large B-cell lymphoma",
+     "icc_name": "EBV-positive diffuse large B-cell lymphoma, NOS",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "dlbcl-chronic-inflammation",
+     "who_haem5": "Diffuse large B-cell lymphoma associated with chronic inflammation",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "fibrin-associated-large-b-cell-lymphoma",
+     "who_haem5": "Fibrin-associated large B-cell lymphoma",
+     "icc_name": "Fibrin-associated large B-cell lymphoma (subtype of DLBCL associated with chronic inflammation)",
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "fluid-overload-associated-large-b-cell-lymphoma",
+     "who_haem5": "Fluid overload-associated large B-cell lymphoma",
+     "icc_name": "HHV8 and EBV-negative primary effusion-based lymphoma (provisional entity)",
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "plasmablastic-lymphoma",
+     "who_haem5": "Plasmablastic lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "primary-large-b-cell-lymphoma-immune-privileged-sites",
+     "who_haem5": "Primary large B-cell lymphoma of immune-privileged sites",
+     "icc_name": "Primary diffuse large B-cell lymphoma of CNS; primary diffuse large B-cell lymphoma of testis",
+     "depth": "full",
+     "scope": "in",
+     "new_in_haem5": true,
+     "note": "New umbrella covering CNS, vitreoretinal and testicular primaries. The ICC keeps CNS and testis separate and folds vitreoretinal into CNS."
+    },
+    {
+     "slug": "primary-cutaneous-dlbcl-leg-type",
+     "who_haem5": "Primary cutaneous diffuse large B-cell lymphoma, leg type",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "intravascular-large-b-cell-lymphoma",
+     "who_haem5": "Intravascular large B-cell lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "pmbcl",
+     "who_haem5": "Primary mediastinal large B-cell lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "mediastinal-grey-zone-lymphoma",
+     "who_haem5": "Mediastinal grey zone lymphoma",
+     "icc_name": "Mediastinal gray zone lymphoma",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "hgbl-nos",
+     "who_haem5": "High-grade B-cell lymphoma, NOS",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Burkitt lymphoma",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "burkitt-lymphoma",
+     "who_haem5": "Burkitt lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in",
+     "note": "WHO-HAEM5 recommends splitting by EBV status instead of the old endemic/sporadic/immunodeficiency groups"
+    }
+   ]
+  },
+  {
+   "family": "KSHV/HHV8-associated B-cell lymphoid proliferations and lymphomas",
+   "lineage": "B",
+   "entities": [
+    {
+     "slug": "primary-effusion-lymphoma",
+     "who_haem5": "Primary effusion lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "kshv-positive-dlbcl",
+     "who_haem5": "KSHV/HHV8-positive diffuse large B-cell lymphoma",
+     "icc_name": "HHV8-positive diffuse large B-cell lymphoma, NOS",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "kshv-germinotropic-lpd",
+     "who_haem5": "KSHV/HHV8-positive germinotropic lymphoproliferative disorder",
+     "icc_name": "HHV8-positive germinotropic lymphoproliferative disorder",
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Lymphoid proliferations and lymphomas associated with immune deficiency and dysregulation",
+   "lineage": "B",
+   "note": "WHO-HAEM5 names these with a three-part scheme: the lesion, the setting of immune deficiency or dysregulation, and the virus.",
+   "entities": [
+    {
+     "slug": "hyperplasias-in-immune-deficiency",
+     "who_haem5": "Hyperplasias arising in immune deficiency/dysregulation",
+     "icc_name": "Non-destructive post-transplant lymphoproliferative disorders",
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "polymorphic-lpd-immune-deficiency",
+     "who_haem5": "Polymorphic lymphoproliferative disorders arising in immune deficiency/dysregulation",
+     "icc_name": "Polymorphic post-transplant lymphoproliferative disorder",
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "ebv-positive-mucocutaneous-ulcer",
+     "who_haem5": "EBV-positive mucocutaneous ulcer",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "lymphomas-in-immune-deficiency",
+     "who_haem5": "Lymphomas arising in immune deficiency/dysregulation",
+     "icc_name": "Monomorphic B- and T-cell neoplasms and classic Hodgkin lymphoma post-transplant",
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "inborn-error-immunity-lymphoid-proliferations",
+     "who_haem5": "Inborn error of immunity-associated lymphoid proliferations and lymphomas",
+     "icc_name": "Lymphoproliferative diseases associated with primary immune disorders",
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Hodgkin lymphoma",
+   "lineage": "Hodgkin",
+   "entities": [
+    {
+     "slug": "classic-hodgkin-lymphoma",
+     "who_haem5": "Classic Hodgkin lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in",
+     "note": "Four subtypes kept from the 4th edition: nodular sclerosis, mixed cellularity, lymphocyte rich, lymphocyte depleted"
+    },
+    {
+     "slug": "nlphl",
+     "who_haem5": "Nodular lymphocyte predominant Hodgkin lymphoma",
+     "icc_name": "Nodular lymphocyte predominant B-cell lymphoma (placed with large B-cell lymphomas)",
+     "depth": "full",
+     "scope": "in",
+     "note": "The clearest naming split between the two classifications: WHO keeps it under Hodgkin lymphoma so ongoing trials are not disrupted, while accepting the B-cell lymphoma name for the future"
+    }
+   ]
+  },
+  {
+   "family": "Tumour-like lesions with T-cell predominance",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "kikuchi-fujimoto-disease",
+     "who_haem5": "Kikuchi-Fujimoto disease",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "indolent-t-lymphoblastic-proliferation",
+     "who_haem5": "Indolent T-lymphoblastic proliferation",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "autoimmune-lymphoproliferative-syndrome",
+     "who_haem5": "Autoimmune lymphoproliferative syndrome",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    }
+   ]
+  },
+  {
+   "family": "T-lymphoblastic leukaemia/lymphoma",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "t-all-nos",
+     "who_haem5": "T-lymphoblastic leukaemia/lymphoma, NOS",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "etp-all",
+     "who_haem5": "Early T-precursor lymphoblastic leukaemia/lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "nk-lymphoblastic-leukaemia-deleted",
+     "who_haem5": "NK-lymphoblastic leukaemia/lymphoma",
+     "icc_name": "NK-lymphoblastic leukaemia/lymphoma",
+     "depth": "stub",
+     "scope": "in",
+     "in_who": false,
+     "status": "WHO-HAEM5 no longer lists this as a separate entity. The ICC keeps it."
+    }
+   ]
+  },
+  {
+   "family": "Mature T-cell and NK-cell leukaemias",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "t-prolymphocytic-leukaemia",
+     "who_haem5": "T-prolymphocytic leukaemia",
+     "icc_name": "T-cell prolymphocytic leukemia",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "t-lgl-leukaemia",
+     "who_haem5": "T-large granular lymphocytic leukaemia",
+     "icc_name": "T-cell large granular lymphocytic leukemia",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "nk-lgl-leukaemia",
+     "who_haem5": "NK-large granular lymphocytic leukaemia",
+     "icc_name": "Chronic lymphoproliferative disorder of NK cells",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "atll",
+     "who_haem5": "Adult T-cell leukaemia/lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "sezary-syndrome",
+     "who_haem5": "Sezary syndrome",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "aggressive-nk-cell-leukaemia",
+     "who_haem5": "Aggressive NK-cell leukaemia",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Primary cutaneous T-cell lymphomas",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "pc-cd4-small-medium-lpd",
+     "who_haem5": "Primary cutaneous CD4-positive small or medium T-cell lymphoproliferative disorder",
+     "icc_name": "Primary cutaneous small/medium CD4 T-cell lymphoproliferative disorder",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "pc-acral-cd8-lpd",
+     "who_haem5": "Primary cutaneous acral CD8-positive lymphoproliferative disorder",
+     "icc_name": "Primary cutaneous acral CD8 T-cell lymphoproliferative disorder",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "mycosis-fungoides",
+     "who_haem5": "Mycosis fungoides",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "lymphomatoid-papulosis",
+     "who_haem5": "Primary cutaneous CD30-positive T-cell lymphoproliferative disorder: lymphomatoid papulosis",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "primary-cutaneous-alcl",
+     "who_haem5": "Primary cutaneous CD30-positive T-cell lymphoproliferative disorder: primary cutaneous anaplastic large cell lymphoma",
+     "icc_name": "Primary cutaneous anaplastic large-cell lymphoma",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "subcutaneous-panniculitis-like-tcl",
+     "who_haem5": "Subcutaneous panniculitis-like T-cell lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "pc-gamma-delta-tcl",
+     "who_haem5": "Primary cutaneous gamma/delta T-cell lymphoma",
+     "icc_name": "Primary cutaneous gamma-delta T-cell lymphoma",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "pc-cd8-aggressive-epidermotropic-tcl",
+     "who_haem5": "Primary cutaneous CD8-positive aggressive epidermotropic cytotoxic T-cell lymphoma",
+     "icc_name": "Primary cutaneous CD8 aggressive epidermotropic cytotoxic T-cell lymphoma",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "pc-ptcl-nos",
+     "who_haem5": "Primary cutaneous peripheral T-cell lymphoma, NOS",
+     "icc_name": "(not included in the ICC)",
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    }
+   ]
+  },
+  {
+   "family": "Intestinal T-cell and NK-cell lymphoid proliferations and lymphomas",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "indolent-t-cell-lymphoma-gi-tract",
+     "who_haem5": "Indolent T-cell lymphoma of the gastrointestinal tract",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "indolent-nk-cell-lpd-gi-tract",
+     "who_haem5": "Indolent NK-cell lymphoproliferative disorder of the gastrointestinal tract",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "eatl",
+     "who_haem5": "Enteropathy-associated T-cell lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "meitl",
+     "who_haem5": "Monomorphic epitheliotropic intestinal T-cell lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "intestinal-t-cell-lymphoma-nos",
+     "who_haem5": "Intestinal T-cell lymphoma, NOS",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Hepatosplenic T-cell lymphoma",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "hstcl",
+     "who_haem5": "Hepatosplenic T-cell lymphoma",
+     "icc_name": null,
+     "depth": "full",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Anaplastic large cell lymphoma",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "alcl-alk-positive",
+     "who_haem5": "ALK-positive anaplastic large cell lymphoma",
+     "icc_name": "Anaplastic large-cell lymphoma, ALK positive",
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "alcl-alk-negative",
+     "who_haem5": "ALK-negative anaplastic large cell lymphoma",
+     "icc_name": "Anaplastic large-cell lymphoma, ALK negative",
+     "depth": "full",
+     "scope": "in"
+    },
+    {
+     "slug": "bia-alcl",
+     "who_haem5": "Breast implant-associated anaplastic large cell lymphoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Nodal T-follicular helper cell lymphoma",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "ntfhl-angioimmunoblastic",
+     "who_haem5": "Nodal TFH cell lymphoma, angioimmunoblastic-type",
+     "icc_name": "Follicular helper T-cell lymphoma, angioimmunoblastic type",
+     "depth": "full",
+     "scope": "in",
+     "note": "Formerly angioimmunoblastic T-cell lymphoma (AITL)"
+    },
+    {
+     "slug": "ntfhl-follicular",
+     "who_haem5": "Nodal TFH cell lymphoma, follicular-type",
+     "icc_name": "Follicular helper T-cell lymphoma, follicular type",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "ntfhl-nos",
+     "who_haem5": "Nodal TFH cell lymphoma, NOS",
+     "icc_name": "Follicular helper T-cell lymphoma, NOS",
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Other peripheral T-cell lymphomas",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "ptcl-nos",
+     "who_haem5": "Peripheral T-cell lymphoma, not otherwise specified",
+     "icc_name": "Peripheral T-cell lymphoma, NOS",
+     "depth": "full",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "EBV-positive NK/T-cell lymphomas",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "ebv-positive-nodal-t-nk-lymphoma",
+     "who_haem5": "EBV-positive nodal T- and NK-cell lymphoma",
+     "icc_name": "(not included in the ICC)",
+     "depth": "stub",
+     "scope": "in",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "enktl",
+     "who_haem5": "Extranodal NK/T-cell lymphoma",
+     "icc_name": "Extranodal NK/T-cell lymphoma, nasal type",
+     "depth": "full",
+     "scope": "in",
+     "note": "WHO-HAEM5 drops the 'nasal-type' qualifier"
+    }
+   ]
+  },
+  {
+   "family": "EBV-positive T- and NK-cell lymphoid proliferations and lymphomas of childhood",
+   "lineage": "T-NK",
+   "entities": [
+    {
+     "slug": "severe-mosquito-bite-allergy",
+     "who_haem5": "Severe mosquito bite allergy",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "hydroa-vacciniforme-lpd",
+     "who_haem5": "Hydroa vacciniforme lymphoproliferative disorder",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "systemic-chronic-active-ebv-disease",
+     "who_haem5": "Systemic chronic active EBV disease",
+     "icc_name": "Chronic active Epstein-Barr virus disease, systemic (T-cell and NK-cell phenotype)",
+     "depth": "stub",
+     "scope": "in"
+    },
+    {
+     "slug": "systemic-ebv-positive-tcl-childhood",
+     "who_haem5": "Systemic EBV-positive T-cell lymphoma of childhood",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "in"
+    }
+   ]
+  },
+  {
+   "family": "Plasma cell neoplasms and other diseases with paraproteins",
+   "lineage": "plasma-cell",
+   "note": "Listed by WHO-HAEM5 in the same paper, kept here for completeness. Out of scope for this atlas: these are plasma cell diseases, not lymphomas, and myeloma has its own well-served resources. Lymphoplasmacytic lymphoma and IgM MGUS sit on the border and are covered above.",
+   "entities": [
+    {
+     "slug": "igm-mgus",
+     "who_haem5": "IgM monoclonal gammopathy of undetermined significance",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "context"
+    },
+    {
+     "slug": "non-igm-mgus",
+     "who_haem5": "Non-IgM monoclonal gammopathy of undetermined significance",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "context"
+    },
+    {
+     "slug": "cold-agglutinin-disease",
+     "who_haem5": "Cold agglutinin disease",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "context",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "monoclonal-gammopathy-renal-significance",
+     "who_haem5": "Monoclonal gammopathy of renal significance",
+     "icc_name": "(not an entity in the ICC)",
+     "depth": "stub",
+     "scope": "context",
+     "new_in_haem5": true
+    },
+    {
+     "slug": "al-amyloidosis",
+     "who_haem5": "Immunoglobulin-related (AL) amyloidosis",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "context"
+    },
+    {
+     "slug": "monoclonal-immunoglobulin-deposition-disease",
+     "who_haem5": "Monoclonal immunoglobulin deposition disease",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "context"
+    },
+    {
+     "slug": "heavy-chain-diseases",
+     "who_haem5": "Mu, gamma and alpha heavy chain diseases",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "context"
+    },
+    {
+     "slug": "plasmacytoma",
+     "who_haem5": "Plasmacytoma",
+     "icc_name": "Solitary plasmacytoma of bone; extraosseous plasmacytoma",
+     "depth": "stub",
+     "scope": "context"
+    },
+    {
+     "slug": "plasma-cell-myeloma",
+     "who_haem5": "Plasma cell myeloma",
+     "icc_name": "Multiple myeloma (plasma cell myeloma), with genetic subtypes",
+     "depth": "stub",
+     "scope": "context"
+    },
+    {
+     "slug": "plasma-cell-neoplasms-paraneoplastic",
+     "who_haem5": "Plasma cell neoplasms with associated paraneoplastic syndrome (POEMS, TEMPI, AESOP)",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "context"
+    }
+   ]
+  },
+  {
+   "family": "Stroma-derived neoplasms of lymphoid tissues",
+   "lineage": "stroma",
+   "note": "Out of scope for this atlas: these arise from the stroma of lymph node and spleen, not from lymphocytes. Listed so the WHO-HAEM5 list is complete.",
+   "entities": [
+    {
+     "slug": "follicular-dendritic-cell-sarcoma",
+     "who_haem5": "Follicular dendritic cell sarcoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "context"
+    },
+    {
+     "slug": "ebv-positive-inflammatory-fdc-sarcoma",
+     "who_haem5": "EBV-positive inflammatory follicular dendritic cell sarcoma",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "context"
+    },
+    {
+     "slug": "fibroblastic-reticular-cell-tumour",
+     "who_haem5": "Fibroblastic reticular cell tumour",
+     "icc_name": null,
+     "depth": "stub",
+     "scope": "context"
+    }
+   ]
+  }
+ ]
+}

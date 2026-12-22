@@ -1,0 +1,27 @@
+# Open Lymphoma atlas: High-grade B-cell lymphoma with 11q aberrations
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# This is a stub. Turning it into a full page is a good first issue: see issues/GOOD-FIRST-ISSUES.md.
+slug: hgbl-11q
+depth: stub
+names:
+  who_haem5: High-grade B-cell lymphoma with 11q aberrations
+  icc_2022: Large B-cell lymphoma with 11q aberration (provisional entity)
+classification:
+  lineage: B
+  family: Large B-cell lymphomas
+  new_in_haem5: false
+patient_resources:
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: "A full page: cell of origin, genetics, diagnosis markers, guideline names, trial counts and datasets,
+      each with a citation"
+    how: Follow CONTRIBUTING.md, section Turn a stub into a page. Start from the WHO-HAEM5 section on this entity
+      (who-haem5, open access) and add one cited fact per line.
+    issue: GFI-025
+review:
+  status: stub
+  last_checked: 2026-12-21

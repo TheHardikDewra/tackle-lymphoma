@@ -1,0 +1,183 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:open-lymphoma:schema:question",
+  "title": "Open Lymphoma open question (data/questions/OQ-<nnn>.yaml)",
+  "description": "A real, open research question, written plainly first and in field terms second, with the evidence so far (cited) and the exact public data that could move it. Hedged wording only: these are questions, not claims.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "slug",
+    "status",
+    "lineage",
+    "subtypes",
+    "question",
+    "field_terms",
+    "why_it_matters",
+    "evidence_so_far",
+    "testable_with",
+    "difficulty"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^OQ-[0-9]{3}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "status": {
+      "enum": [
+        "open",
+        "answered",
+        "retired"
+      ]
+    },
+    "lineage": {
+      "enum": [
+        "B",
+        "T-NK",
+        "Hodgkin",
+        "all"
+      ]
+    },
+    "subtypes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "question": {
+      "type": "string",
+      "minLength": 20
+    },
+    "field_terms": {
+      "type": "string",
+      "minLength": 20
+    },
+    "why_it_matters": {
+      "type": "string",
+      "minLength": 20
+    },
+    "evidence_so_far": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary",
+        "sources"
+      ],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 20
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "repo_data": {
+          "type": "string",
+          "description": "A file in this repo that holds the evidence, and the script that made it."
+        }
+      }
+    },
+    "testable_with": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "how"
+      ],
+      "properties": {
+        "cbioportal_studies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "gdc_projects": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "civic": {
+          "type": "string"
+        },
+        "clinicaltrials": {
+          "type": "string"
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "api": {
+          "type": "string"
+        },
+        "how": {
+          "type": "string",
+          "minLength": 20
+        },
+        "geo_series": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^GSE[0-9]+$"
+          }
+        },
+        "caveat": {
+          "type": "string"
+        },
+        "globocan": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "openfda": {
+          "type": "string"
+        },
+        "repo_data": {
+          "type": "string"
+        },
+        "seer": {
+          "type": "string"
+        }
+      }
+    },
+    "difficulty": {
+      "enum": [
+        "student",
+        "researcher",
+        "lab"
+      ]
+    },
+    "needs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "answer": {
+      "type": "object",
+      "description": "Only when status is answered: what the field found, with sources."
+    },
+    "analyses": {
+      "type": "array",
+      "description": "Repo paths of analyses that work on this question, for example analyses/01-mutation-frequencies.",
+      "items": {
+        "type": "string",
+        "pattern": "^analyses/[0-9]{2}-[a-z0-9-]+$"
+      }
+    }
+  }
+}

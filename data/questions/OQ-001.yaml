@@ -1,0 +1,42 @@
+# Open Lymphoma open question OQ-001. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-001
+slug: lymphgen-unclassified-share
+status: open
+lineage: B
+subtypes:
+  - dlbcl-nos
+question: How many people with diffuse large B-cell lymphoma cannot be put in any genetic group, and does that
+  share change with the kind of test used?
+field_terms: Proportion of DLBCL cases classified as 'Other' by LymphGen, and how that proportion varies with
+  panel size, sample type and cohort ancestry.
+why_it_matters: If a large share of patients fall outside every genetic group, then genetics-guided treatment
+  cannot reach them yet. The size of that share tells you how much work is left before a genetic
+  classification can be used in clinic.
+evidence_so_far:
+  summary: Genetic groups of DLBCL were described from whole-exome and targeted sequencing of research cohorts,
+    and a probabilistic classifier (LymphGen) was published in 2020. A 2024 validation on a 400-gene clinical
+    panel reported how the classifier behaves on routine clinical sequencing.
+  sources:
+    - schmitz-2018
+    - chapuy-2018
+    - wright-2020-lymphgen
+    - lymphgen-validation-2024
+    - lacy-2020-hmrn
+testable_with:
+  cbioportal_studies:
+    - dlbcl_dfci_2018
+    - dlbcl_duke_2017
+    - mbn_msk_2024
+    - dlbclnos_tcga_gdc
+  gdc_projects:
+    - NCICCR-DLBCL
+    - TCGA-DLBC
+  tools:
+    - LymphGen web tool (https://llmpp.nih.gov/lymphgen/index.php)
+  how: Count, per cohort, what share of cases each published classification assigns to a named group versus
+    leaves unassigned, and tabulate it against the assay (WES, WGS, targeted panel) and the sample type.
+difficulty: researcher
+needs:
+  - python or R
+  - comfort with mutation data formats

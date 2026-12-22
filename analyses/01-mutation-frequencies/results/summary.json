@@ -1,0 +1,250 @@
+{
+ "generated": "2026-12-22",
+ "part_a": {
+  "cohorts": [
+   {
+    "key": "duke",
+    "study": "dlbcl_duke_2017",
+    "label": "Duke 2017",
+    "paper": "reddy-2017",
+    "assay": "exome, 150 driver genes reported",
+    "cases": 1001
+   },
+   {
+    "key": "msk",
+    "study": "mbn_msk_2024",
+    "label": "MSK 2024",
+    "paper": "lymphgen-validation-2024",
+    "assay": "400-gene clinical panel",
+    "cases": 396
+   },
+   {
+    "key": "mdacc",
+    "study": "mbn_mdacc_2013",
+    "label": "MD Anderson",
+    "paper": null,
+    "assay": "380-gene panel",
+    "filter": "DLBCLNOS",
+    "cases": 148
+   },
+   {
+    "key": "dfci",
+    "study": "dlbcl_dfci_2018",
+    "label": "DFCI 2018",
+    "paper": "chapuy-2018",
+    "assay": "exome",
+    "cases": 135
+   },
+   {
+    "key": "tcga",
+    "study": "dlbc_tcga_pan_can_atlas_2018",
+    "label": "TCGA",
+    "paper": null,
+    "assay": "exome",
+    "cases": 41
+   }
+  ],
+  "genes": [
+   "KMT2D",
+   "PIM1",
+   "MYD88",
+   "CREBBP",
+   "TP53",
+   "H1-4",
+   "SOCS1",
+   "CARD11",
+   "B2M",
+   "ARID1A",
+   "SPEN",
+   "BTG1",
+   "CD79B",
+   "IRF8",
+   "TBL1XR1",
+   "TET2",
+   "TNFAIP3",
+   "MYC",
+   "CD58",
+   "FAS"
+  ],
+  "genes_differing_beyond_chance": [
+   "PIM1",
+   "CREBBP",
+   "TP53",
+   "SOCS1",
+   "B2M",
+   "BTG1",
+   "CD79B",
+   "TNFAIP3",
+   "CD58",
+   "FAS"
+  ],
+  "bonferroni_threshold": 0.0025,
+  "rank_agreement": [
+   {
+    "cohort_a": "Duke 2017",
+    "cohort_b": "MSK 2024",
+    "genes": 20,
+    "spearman_rho": 0.64
+   },
+   {
+    "cohort_a": "Duke 2017",
+    "cohort_b": "MD Anderson",
+    "genes": 20,
+    "spearman_rho": 0.6
+   },
+   {
+    "cohort_a": "Duke 2017",
+    "cohort_b": "DFCI 2018",
+    "genes": 20,
+    "spearman_rho": 0.38
+   },
+   {
+    "cohort_a": "Duke 2017",
+    "cohort_b": "TCGA",
+    "genes": 20,
+    "spearman_rho": 0.55
+   },
+   {
+    "cohort_a": "MSK 2024",
+    "cohort_b": "MD Anderson",
+    "genes": 20,
+    "spearman_rho": 0.75
+   },
+   {
+    "cohort_a": "MSK 2024",
+    "cohort_b": "DFCI 2018",
+    "genes": 20,
+    "spearman_rho": 0.76
+   },
+   {
+    "cohort_a": "MSK 2024",
+    "cohort_b": "TCGA",
+    "genes": 20,
+    "spearman_rho": 0.8
+   },
+   {
+    "cohort_a": "MD Anderson",
+    "cohort_b": "DFCI 2018",
+    "genes": 20,
+    "spearman_rho": 0.4
+   },
+   {
+    "cohort_a": "MD Anderson",
+    "cohort_b": "TCGA",
+    "genes": 20,
+    "spearman_rho": 0.87
+   },
+   {
+    "cohort_a": "DFCI 2018",
+    "cohort_b": "TCGA",
+    "genes": 20,
+    "spearman_rho": 0.49
+   }
+  ],
+  "widest_spread": [
+   {
+    "gene": "TP53",
+    "min": 9.3,
+    "max": 28.3
+   },
+   {
+    "gene": "B2M",
+    "min": 5.6,
+    "max": 23.6
+   },
+   {
+    "gene": "SOCS1",
+    "min": 3.7,
+    "max": 20.3
+   },
+   {
+    "gene": "BTG1",
+    "min": 3.9,
+    "max": 18.5
+   },
+   {
+    "gene": "PIM1",
+    "min": 14.7,
+    "max": 26.3
+   }
+  ]
+ },
+ "part_b": {
+  "subtypes": [
+   {
+    "code": "DLBCLNOS",
+    "label": "DLBCL",
+    "slug": "dlbcl-nos",
+    "cases": 148
+   },
+   {
+    "code": "FL",
+    "label": "Follicular",
+    "slug": "follicular-lymphoma",
+    "cases": 199
+   },
+   {
+    "code": "MCL",
+    "label": "Mantle cell",
+    "slug": "mantle-cell-lymphoma",
+    "cases": 196
+   },
+   {
+    "code": "BL",
+    "label": "Burkitt",
+    "slug": "burkitt-lymphoma",
+    "cases": 108
+   },
+   {
+    "code": "CLLSLL",
+    "label": "CLL/SLL",
+    "slug": "cll-sll",
+    "cases": 45
+   },
+   {
+    "code": "MZL",
+    "label": "Marginal zone",
+    "slug": "",
+    "cases": 24
+   }
+  ],
+  "genes": [
+   "PIM1",
+   "B2M",
+   "MYD88",
+   "TET2",
+   "STAT6",
+   "CD79B",
+   "PRDM1",
+   "PTPRD",
+   "KMT2D",
+   "CREBBP",
+   "BCL2",
+   "TNFRSF14",
+   "EZH2",
+   "NOTCH2",
+   "ATM",
+   "UBR5",
+   "MYC",
+   "ID3",
+   "TP53",
+   "CCND3",
+   "ARID1A",
+   "TCF3",
+   "GNA13",
+   "SF3B1",
+   "PLCG2",
+   "TNFAIP3",
+   "TBL1XR1",
+   "FAS"
+  ],
+  "who_named_not_reported": [
+   "BTK",
+   "KLF2",
+   "GPR34",
+   "CD274",
+   "MEF2B"
+  ],
+  "genes_reported_by_cohort": 439
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "open-lymphoma",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An open, cited atlas of lymphoma and an open board of research questions. Data, analyses and the site that shows them.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "validate:links": "node scripts/validate.mjs --links",
+    "build": "node site/build.mjs",
+    "dev": "node scripts/dev-server.mjs",
+    "qa": "node tests/qa.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@phosphor-icons/core": "^2.1.1",
+    "ajv": "^8.17.1",
+    "yaml": "^2.6.1"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.65.1"
+  }
+}

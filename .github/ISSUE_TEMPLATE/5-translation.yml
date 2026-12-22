@@ -1,0 +1,23 @@
+name: Offer a translation
+description: Translate the plain-language text of subtype pages.
+title: "Translation: "
+labels: ["translation"]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Language
+      placeholder: Hindi (hi)
+    validations:
+      required: true
+  - type: input
+    id: pages
+    attributes:
+      label: Pages
+      placeholder: dlbcl-nos, follicular-lymphoma
+    validations:
+      required: true
+  - type: input
+    id: reviewer
+    attributes:
+      label: A second speaker who can review it (GitHub name, optional)

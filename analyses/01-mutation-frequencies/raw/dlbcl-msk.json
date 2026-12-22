@@ -1,0 +1,2587 @@
+{
+ "pulled": "2026-12-22",
+ "call": {
+  "method": "POST",
+  "url": "https://www.cbioportal.org/api/mutated-genes/fetch",
+  "body": {
+   "studyIds": [
+    "mbn_msk_2024"
+   ]
+  }
+ },
+ "study": {
+  "studyId": "mbn_msk_2024",
+  "name": "Diffuse Large B-Cell Lymphoma (MSK, Haematologica 2024)",
+  "citation": "Zhu, Meng-Lei et al. Haematologica 2024",
+  "pmid": "38497151",
+  "importDate": "2026-01-08 15:19:43",
+  "allSampleCount": 396
+ },
+ "note": "Trimmed to genes with 3 or more altered cases, to keep the repo small. Re-run without --offline to pull everything.",
+ "genes": [
+  {
+   "gene": "KMT2D",
+   "altered": 125,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TP53",
+   "altered": 112,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PIM1",
+   "altered": 104,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MYD88",
+   "altered": 91,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CREBBP",
+   "altered": 86,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TNFRSF14",
+   "altered": 73,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H1-4",
+   "altered": 69,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BTG1",
+   "altered": 67,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SETD1B",
+   "altered": 64,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BCL2",
+   "altered": 63,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SOCS1",
+   "altered": 62,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "B2M",
+   "altered": 58,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "HLA-A",
+   "altered": 55,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CD79B",
+   "altered": 54,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CARD11",
+   "altered": 50,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "IRF8",
+   "altered": 48,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "DTX1",
+   "altered": 47,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FAT1",
+   "altered": 44,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ARID1A",
+   "altered": 43,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "EZH2",
+   "altered": 43,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TBL1XR1",
+   "altered": 42,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "EP300",
+   "altered": 41,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TNFAIP3",
+   "altered": 41,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FAS",
+   "altered": 40,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CD58",
+   "altered": 39,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "IRF4",
+   "altered": 39,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SGK1",
+   "altered": 39,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "GNA13",
+   "altered": 37,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H1-2",
+   "altered": 36,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CCND3",
+   "altered": 35,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FOXO1",
+   "altered": 34,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TET2",
+   "altered": 34,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PRDM1",
+   "altered": 33,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H1-5",
+   "altered": 32,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SPEN",
+   "altered": 32,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ACTG1",
+   "altered": 31,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MEF2B",
+   "altered": 31,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H2AC17",
+   "altered": 30,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MYC",
+   "altered": 29,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ETV6",
+   "altered": 27,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MPEG1",
+   "altered": 27,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ROBO1",
+   "altered": 27,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "STAT3",
+   "altered": 27,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NOTCH2",
+   "altered": 26,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ARID1B",
+   "altered": 25,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "LTB",
+   "altered": 25,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "P2RY8",
+   "altered": 24,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "STAT6",
+   "altered": 23,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BCL10",
+   "altered": 22,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BCL6",
+   "altered": 22,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BCR",
+   "altered": 21,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H1-3",
+   "altered": 21,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "IKZF3",
+   "altered": 21,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ARID5B",
+   "altered": 20,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SMARCA4",
+   "altered": 20,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CIITA",
+   "altered": 19,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H2BC4",
+   "altered": 19,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PTEN",
+   "altered": 19,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BRAF",
+   "altered": 18,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CDKN2A",
+   "altered": 18,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "EPHA5",
+   "altered": 18,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H2AC6",
+   "altered": 18,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PIK3C2G",
+   "altered": 18,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PLCG2",
+   "altered": 18,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RHOA",
+   "altered": 18,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "DDX3X",
+   "altered": 17,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "EGR1",
+   "altered": 17,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H3C2",
+   "altered": 17,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PAX5",
+   "altered": 17,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SRSF2",
+   "altered": 17,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BTK",
+   "altered": 16,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ERBB4",
+   "altered": 16,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "KMT2C",
+   "altered": 16,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "AR",
+   "altered": 15,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BCL11B",
+   "altered": 15,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MAP2K1",
+   "altered": 15,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "UBR5",
+   "altered": 15,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CD79A",
+   "altered": 14,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CXCR4",
+   "altered": 14,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "HGF",
+   "altered": 14,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "EGFR",
+   "altered": 13,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "EPHA7",
+   "altered": 13,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H2BC12",
+   "altered": 13,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H2BC5",
+   "altered": 13,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H3C8",
+   "altered": 13,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ID3",
+   "altered": 13,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NOTCH1",
+   "altered": 13,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RRAGC",
+   "altered": 13,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ATM",
+   "altered": 12,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BCOR",
+   "altered": 12,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "KMT2A",
+   "altered": 12,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PDS5B",
+   "altered": 12,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PIK3R1",
+   "altered": 12,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "POT1",
+   "altered": 12,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ROS1",
+   "altered": 12,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SETDB1",
+   "altered": 12,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FLT4",
+   "altered": 11,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H2BC11",
+   "altered": 11,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "IRS2",
+   "altered": 11,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "KMT2B",
+   "altered": 11,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MED12",
+   "altered": 11,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MTOR",
+   "altered": 11,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NTRK2",
+   "altered": 11,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PBRM1",
+   "altered": 11,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ATP6V1B2",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ATR",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "DNMT3A",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FBXO11",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "GRIN2A",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "INPP4B",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MCL1",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MGA",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NF1",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PHF6",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SETD2",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "XBP1",
+   "altered": 10,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ARHGEF28",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BRCA2",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FGFR2",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "GNAS",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "IGF1R",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "JAK1",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "KRAS",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MALT1",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NCOR1",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NOTCH3",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NOTCH4",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NSD2",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RB1",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SETD1A",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TBX3",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TSC2",
+   "altered": 9,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ABL1",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ARID2",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ATRX",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "EP400",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "EPHA3",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H2BC8",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NCOR2",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NSD1",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PCBP1",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SF3B1",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SYK",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TP63",
+   "altered": 8,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "APC",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ARID4B",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CASP8",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CDKN1B",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ERBB2",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FOXP1",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "JARID2",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "KSR2",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NKX2-1",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PDGFRA",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PDGFRB",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RICTOR",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TET3",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TGFBR2",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "XPO1",
+   "altered": 7,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ALK",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ASXL1",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BIRC3",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "DDR2",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "H2AC16",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "HDAC7",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "HNF1A",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "IKZF1",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "KDM6A",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MGAM",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MSH6",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PIK3C3",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RARA",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RPTOR",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SMAD4",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SMG1",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TERT",
+   "altered": 6,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BCORL1",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BLM",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CBL",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CDH1",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CTCF",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CUX1",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "DIS3",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FANCA",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FOXL2",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "GNAQ",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "HDAC4",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "IL7R",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "JAK3",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "KDM5A",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MAP2K4",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MET",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MITF",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NBN",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NTRK3",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PALB2",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PIK3R2",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PTCH1",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RAF1",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SMC3",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SP140",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SPOP",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TET1",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "VAV2",
+   "altered": 5,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ARID3A",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ARID4A",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ASXL2",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "AXIN1",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "AXL",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BACH2",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BRCA1",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "BRIP1",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CD274",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "DOT1L",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FANCD2",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FBXW7",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FLT1",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FLT3",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "HDAC1",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "JAK2",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MAP3K1",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MDM2",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "MYCN",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NFE2",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PARP1",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PIGA",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PIK3CA",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PLCG1",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PNRC1",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RET",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SDHC",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "STAG2",
+   "altered": 4,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "AKT1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "AMER1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ATP6AP1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ATXN2",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CALR",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CDC73",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CDK12",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CDK8",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CDKN2B",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CDKN2C",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "CIC",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "DAXX",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "EPHB1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ERBB3",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ERG",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "ETNK1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FGFR3",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FGFR4",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "FURIN",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "IRF1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "KDM5C",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "KDR",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "KIT",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NF2",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "NRAS",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PMS2",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PPP2R1A",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "PTPN1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RAD50",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RUNX1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "RUNX1T1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SETBP1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SETD5",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SETD6",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SOX2",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "STAG1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "SUZ12",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TOP1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TSC1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "TYK2",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "U2AF2",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "VAV1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  },
+  {
+   "gene": "WT1",
+   "altered": 3,
+   "profiled": 396,
+   "panels": [
+    "IMPACT-HEME-400"
+   ]
+  }
+ ],
+ "genes_with_any_mutation": [
+  "ABL1",
+  "ACTG1",
+  "AKT1",
+  "AKT2",
+  "AKT3",
+  "ALK",
+  "ALOX12B",
+  "AMER1",
+  "APC",
+  "AR",
+  "ARAF",
+  "ARHGEF28",
+  "ARID1A",
+  "ARID1B",
+  "ARID2",
+  "ARID3A",
+  "ARID4A",
+  "ARID4B",
+  "ARID5A",
+  "ARID5B",
+  "ASXL1",
+  "ASXL2",
+  "ATM",
+  "ATP6AP1",
+  "ATP6V1B2",
+  "ATR",
+  "ATRX",
+  "ATXN2",
+  "AURKA",
+  "AURKB",
+  "AXIN1",
+  "AXL",
+  "B2M",
+  "BACH2",
+  "BAP1",
+  "BARD1",
+  "BCL10",
+  "BCL11B",
+  "BCL2",
+  "BCL6",
+  "BCOR",
+  "BCORL1",
+  "BCR",
+  "BIRC3",
+  "BLM",
+  "BRAF",
+  "BRCA1",
+  "BRCA2",
+  "BRD4",
+  "BRIP1",
+  "BTG1",
+  "BTK",
+  "CALR",
+  "CARD11",
+  "CASP8",
+  "CBFB",
+  "CBL",
+  "CCND1",
+  "CCND2",
+  "CCND3",
+  "CCNE1",
+  "CD274",
+  "CD28",
+  "CD58",
+  "CD79A",
+  "CD79B",
+  "CDC73",
+  "CDH1",
+  "CDK12",
+  "CDK4",
+  "CDK8",
+  "CDKN1B",
+  "CDKN2A",
+  "CDKN2B",
+  "CDKN2C",
+  "CEBPA",
+  "CHEK1",
+  "CHEK2",
+  "CIC",
+  "CIITA",
+  "CREBBP",
+  "CRKL",
+  "CRLF2",
+  "CSF1R",
+  "CSF3R",
+  "CTCF",
+  "CTNNB1",
+  "CUX1",
+  "CXCR4",
+  "CYLD",
+  "DAXX",
+  "DDR2",
+  "DDX3X",
+  "DIS3",
+  "DNMT3A",
+  "DOT1L",
+  "DTX1",
+  "DUSP22",
+  "EED",
+  "EGFR",
+  "EGR1",
+  "EP300",
+  "EP400",
+  "EPHA3",
+  "EPHA5",
+  "EPHA7",
+  "EPHB1",
+  "ERBB2",
+  "ERBB3",
+  "ERBB4",
+  "ERG",
+  "ESCO2",
+  "ESR1",
+  "ETNK1",
+  "ETV6",
+  "EZH2",
+  "FANCA",
+  "FANCC",
+  "FANCD2",
+  "FAS",
+  "FAT1",
+  "FBXO11",
+  "FBXW7",
+  "FGF3",
+  "FGFR1",
+  "FGFR2",
+  "FGFR3",
+  "FGFR4",
+  "FLCN",
+  "FLT1",
+  "FLT3",
+  "FLT4",
+  "FOXL2",
+  "FOXO1",
+  "FOXP1",
+  "FURIN",
+  "FYN",
+  "GATA2",
+  "GNA11",
+  "GNA13",
+  "GNAQ",
+  "GNAS",
+  "GNB1",
+  "GRIN2A",
+  "GSK3B",
+  "H1-2",
+  "H1-3",
+  "H1-4",
+  "H1-5",
+  "H2AC16",
+  "H2AC17",
+  "H2AC6",
+  "H2BC11",
+  "H2BC12",
+  "H2BC4",
+  "H2BC5",
+  "H2BC8",
+  "H3C2",
+  "H3C8",
+  "HDAC1",
+  "HDAC4",
+  "HDAC7",
+  "HGF",
+  "HLA-A",
+  "HLA-B",
+  "HNF1A",
+  "ID3",
+  "IDH1",
+  "IDH2",
+  "IGF1",
+  "IGF1R",
+  "IGF2",
+  "IKBKE",
+  "IKZF1",
+  "IKZF3",
+  "IL7R",
+  "INPP4B",
+  "IRF1",
+  "IRF4",
+  "IRF8",
+  "IRS2",
+  "JAK1",
+  "JAK2",
+  "JAK3",
+  "JARID2",
+  "KDM5A",
+  "KDM5C",
+  "KDM6A",
+  "KDR",
+  "KEAP1",
+  "KIT",
+  "KMT2A",
+  "KMT2B",
+  "KMT2C",
+  "KMT2D",
+  "KRAS",
+  "KSR2",
+  "LTB",
+  "MALT1",
+  "MAP2K1",
+  "MAP2K2",
+  "MAP2K4",
+  "MAP3K1",
+  "MAP3K13",
+  "MAPK1",
+  "MCL1",
+  "MDM2",
+  "MDM4",
+  "MED12",
+  "MEF2B",
+  "MEN1",
+  "MET",
+  "MGA",
+  "MGAM",
+  "MITF",
+  "MLH1",
+  "MPEG1",
+  "MPL",
+  "MRE11",
+  "MSH2",
+  "MSH6",
+  "MTOR",
+  "MYC",
+  "MYCN",
+  "MYD88",
+  "NBN",
+  "NCOR1",
+  "NCOR2",
+  "NF1",
+  "NF2",
+  "NFE2",
+  "NKX2-1",
+  "NOTCH1",
+  "NOTCH2",
+  "NOTCH3",
+  "NOTCH4",
+  "NPM1",
+  "NRAS",
+  "NSD1",
+  "NSD2",
+  "NT5C2",
+  "NTRK1",
+  "NTRK2",
+  "NTRK3",
+  "P2RY8",
+  "PAK5",
+  "PALB2",
+  "PARP1",
+  "PAX5",
+  "PBRM1",
+  "PCBP1",
+  "PDGFRA",
+  "PDGFRB",
+  "PDPK1",
+  "PDS5B",
+  "PHF6",
+  "PIGA",
+  "PIK3C2G",
+  "PIK3C3",
+  "PIK3CA",
+  "PIK3CG",
+  "PIK3R1",
+  "PIK3R2",
+  "PIM1",
+  "PLCG1",
+  "PLCG2",
+  "PMS2",
+  "PNRC1",
+  "POT1",
+  "PPP2R1A",
+  "PRDM1",
+  "PRKAR1A",
+  "PTCH1",
+  "PTEN",
+  "PTPN1",
+  "PTPN11",
+  "PTPN2",
+  "RAD21",
+  "RAD50",
+  "RAD51",
+  "RAD51B",
+  "RAD51C",
+  "RAD51D",
+  "RAD52",
+  "RAF1",
+  "RARA",
+  "RB1",
+  "RET",
+  "RHOA",
+  "RICTOR",
+  "RNF43",
+  "ROBO1",
+  "ROS1",
+  "RPTOR",
+  "RRAGC",
+  "RTEL1",
+  "RUNX1",
+  "RUNX1T1",
+  "SAMHD1",
+  "SDHA",
+  "SDHB",
+  "SDHC",
+  "SETBP1",
+  "SETD1A",
+  "SETD1B",
+  "SETD2",
+  "SETD3",
+  "SETD5",
+  "SETD6",
+  "SETD7",
+  "SETDB1",
+  "SF3B1",
+  "SGK1",
+  "SH2B3",
+  "SMAD2",
+  "SMAD4",
+  "SMARCA4",
+  "SMARCB1",
+  "SMC1A",
+  "SMC3",
+  "SMG1",
+  "SOCS1",
+  "SOX2",
+  "SP140",
+  "SPEN",
+  "SPOP",
+  "SRSF2",
+  "STAG1",
+  "STAG2",
+  "STAT3",
+  "STAT5A",
+  "STAT6",
+  "SUZ12",
+  "SYK",
+  "TBL1XR1",
+  "TBX3",
+  "TERT",
+  "TET1",
+  "TET2",
+  "TET3",
+  "TGFBR2",
+  "TNFAIP3",
+  "TNFRSF14",
+  "TOP1",
+  "TP53",
+  "TP63",
+  "TRAF2",
+  "TRAF5",
+  "TSC1",
+  "TSC2",
+  "TSHR",
+  "TYK2",
+  "U2AF1",
+  "U2AF2",
+  "UBR5",
+  "VAV1",
+  "VAV2",
+  "VHL",
+  "WT1",
+  "XBP1",
+  "XPO1",
+  "ZRSR2"
+ ]
+}

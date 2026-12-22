@@ -1,0 +1,46 @@
+name: Propose an open question
+description: A real, open research question that public data could help answer.
+title: "Question: "
+labels: ["question-board"]
+body:
+  - type: textarea
+    id: plain
+    attributes:
+      label: The question in plain words
+      description: Write it as a question, never as a claim.
+    validations:
+      required: true
+  - type: textarea
+    id: field
+    attributes:
+      label: The question in the field's own terms
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why the answer matters
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence so far, with sources
+      description: PubMed ids or DOIs. Show that it is really open.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Public data that could test it
+      description: Exact ids, for example cBioPortal dlbcl_dfci_2018, GDC CGCI-BLGSP, GEO GSE58445.
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options:
+        - student
+        - researcher
+        - lab
+    validations:
+      required: true

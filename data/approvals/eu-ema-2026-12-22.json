@@ -1,0 +1,3149 @@
+{
+ "generated": "2026-12-22",
+ "source": "European Medicines Agency, medicines report (Excel), all centrally authorised human medicines",
+ "source_url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+ "columns_used": {
+  "category": "A",
+  "name": "B",
+  "inn": "G",
+  "status": "D",
+  "date": "AF",
+  "indication": "P",
+  "url": "AM"
+ },
+ "method": "Every human medicine in the report whose indication text names a lymphoma subtype, matched with the same phrases as the US file, plus every row for a medicine on the US list. Only medicines with status 'Authorised' are listed per page; first_eu_authorisation uses every row, including withdrawn ones.",
+ "caveats": [
+  "The marketing authorisation date is the first EU authorisation of that medicine for any indication, not the date a lymphoma indication was added.",
+  "Biosimilars and generics are separate medicines with their own dates.",
+  "Phrase matching can miss unusual wording. Every entry links the EMA page so a person can check it."
+ ],
+ "terms": "EMA content may be reused with acknowledgement of the source: https://www.ema.europa.eu/en/about-us/legal-notice",
+ "first_eu_authorisation": {
+  "acalabrutinib": {
+   "date": "2020-11-05",
+   "medicine": "Calquence",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/calquence",
+   "status": "Authorised"
+  },
+  "alemtuzumab": {
+   "date": "2001-07-06",
+   "medicine": "MabCampath",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mabcampath",
+   "status": "Withdrawn"
+  },
+  "asparaginase erwinia chrysanthemi": {
+   "date": "2023-09-15",
+   "medicine": "Enrylaze",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enrylaze",
+   "status": "Authorised"
+  },
+  "axicabtagene ciloleucel": {
+   "date": "2018-08-23",
+   "medicine": "Yescarta",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yescarta",
+   "status": "Authorised"
+  },
+  "bexarotene": {
+   "date": "2001-03-29",
+   "medicine": "Targretin",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/targretin",
+   "status": "Authorised"
+  },
+  "bortezomib": {
+   "date": "2004-04-26",
+   "medicine": "Velcade",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/velcade",
+   "status": "Authorised"
+  },
+  "brentuximab vedotin": {
+   "date": "2012-10-25",
+   "medicine": "Adcetris",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris",
+   "status": "Authorised"
+  },
+  "brexucabtagene autoleucel": {
+   "date": "2020-12-14",
+   "medicine": "Tecartus",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecartus",
+   "status": "Authorised"
+  },
+  "carmustine": {
+   "date": "2018-07-18",
+   "medicine": "Carmustine medac (previously Carmustine Obvius)",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/carmustine-medac",
+   "status": "Authorised"
+  },
+  "cladribine": {
+   "date": "2004-04-14",
+   "medicine": "Litak",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/litak",
+   "status": "Authorised"
+  },
+  "crizotinib": {
+   "date": "2012-10-23",
+   "medicine": "Xalkori",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xalkori",
+   "status": "Authorised"
+  },
+  "doxorubicin": {
+   "date": "1996-06-20",
+   "medicine": "Caelyx pegylated liposomal",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/caelyx-pegylated-liposomal",
+   "status": "Authorised"
+  },
+  "duvelisib": {
+   "date": "2021-05-19",
+   "medicine": "Copiktra",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/copiktra",
+   "status": "Withdrawn"
+  },
+  "epcoritamab": {
+   "date": "2023-09-22",
+   "medicine": "Tepkinly",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepkinly",
+   "status": "Authorised"
+  },
+  "glofitamab": {
+   "date": "2023-07-07",
+   "medicine": "Columvi",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/columvi",
+   "status": "Authorised"
+  },
+  "ibritumomab tiuxetan": {
+   "date": "2004-01-16",
+   "medicine": "Zevalin",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zevalin",
+   "status": "Lapsed"
+  },
+  "ibrutinib": {
+   "date": "2014-10-21",
+   "medicine": "Imbruvica",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imbruvica",
+   "status": "Authorised"
+  },
+  "idelalisib": {
+   "date": "2014-09-18",
+   "medicine": "Zydelig",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zydelig",
+   "status": "Authorised"
+  },
+  "interferon alfa-2b": {
+   "date": "2000-03-09",
+   "medicine": "IntronA",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/introna",
+   "status": "Withdrawn"
+  },
+  "lenalidomide": {
+   "date": "2007-06-14",
+   "medicine": "Revlimid",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/revlimid",
+   "status": "Authorised"
+  },
+  "lisocabtagene maraleucel": {
+   "date": "2022-04-04",
+   "medicine": "Breyanzi",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi",
+   "status": "Authorised"
+  },
+  "loncastuximab tesirine": {
+   "date": "2022-12-20",
+   "medicine": "Zynlonta",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynlonta",
+   "status": "Authorised"
+  },
+  "mechlorethamine": {
+   "date": "2017-03-03",
+   "medicine": "Ledaga",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ledaga",
+   "status": "Authorised"
+  },
+  "methotrexate": {
+   "date": "2016-08-18",
+   "medicine": "Nordimet",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nordimet",
+   "status": "Authorised"
+  },
+  "mogamulizumab": {
+   "date": "2018-11-22",
+   "medicine": "Poteligeo",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/poteligeo",
+   "status": "Authorised"
+  },
+  "mosunetuzumab": {
+   "date": "2022-06-03",
+   "medicine": "Lunsumio",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lunsumio",
+   "status": "Authorised"
+  },
+  "moxetumomab pasudotox": {
+   "date": "2021-02-08",
+   "medicine": "Lumoxiti",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lumoxiti",
+   "status": "Withdrawn"
+  },
+  "nelarabine": {
+   "date": "2007-08-22",
+   "medicine": "Atriance",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/atriance",
+   "status": "Authorised"
+  },
+  "nivolumab": {
+   "date": "2015-06-19",
+   "medicine": "Opdivo",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opdivo",
+   "status": "Authorised"
+  },
+  "obinutuzumab": {
+   "date": "2014-07-22",
+   "medicine": "Gazyvaro",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gazyvaro",
+   "status": "Authorised"
+  },
+  "odronextamab": {
+   "date": "2024-08-22",
+   "medicine": "Ordspono",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ordspono",
+   "status": "Authorised"
+  },
+  "ofatumumab": {
+   "date": "2010-04-19",
+   "medicine": "Arzerra",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/arzerra",
+   "status": "Withdrawn"
+  },
+  "pembrolizumab": {
+   "date": "2015-07-17",
+   "medicine": "Keytruda",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda",
+   "status": "Authorised"
+  },
+  "pirtobrutinib": {
+   "date": "2023-10-30",
+   "medicine": "Jaypirca",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jaypirca",
+   "status": "Authorised"
+  },
+  "polatuzumab vedotin": {
+   "date": "2020-01-16",
+   "medicine": "Polivy",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/polivy",
+   "status": "Authorised"
+  },
+  "rituximab": {
+   "date": "1998-06-02",
+   "medicine": "MabThera",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mabthera",
+   "status": "Authorised"
+  },
+  "selinexor": {
+   "date": "2021-03-26",
+   "medicine": "Nexpovio",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nexpovio",
+   "status": "Authorised"
+  },
+  "siltuximab": {
+   "date": "2014-05-22",
+   "medicine": "Sylvant",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sylvant",
+   "status": "Authorised"
+  },
+  "tabelecleucel": {
+   "date": "2022-12-16",
+   "medicine": "Ebvallo",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebvallo",
+   "status": "Authorised"
+  },
+  "tafasitamab": {
+   "date": "2021-08-26",
+   "medicine": "Minjuvi",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/minjuvi",
+   "status": "Authorised"
+  },
+  "temsirolimus": {
+   "date": "2007-11-19",
+   "medicine": "Torisel",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/torisel",
+   "status": "Authorised"
+  },
+  "thiotepa": {
+   "date": "2010-03-15",
+   "medicine": "Tepadina",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepadina",
+   "status": "Authorised"
+  },
+  "tisagenlecleucel": {
+   "date": "2018-08-23",
+   "medicine": "Kymriah",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kymriah",
+   "status": "Authorised"
+  },
+  "venetoclax": {
+   "date": "2016-12-04",
+   "medicine": "Venclyxto",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/venclyxto",
+   "status": "Authorised"
+  },
+  "zanubrutinib": {
+   "date": "2021-11-22",
+   "medicine": "Brukinsa",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/brukinsa",
+   "status": "Authorised"
+  }
+ },
+ "medicines": [
+  {
+   "ingredient": "thiotepa",
+   "class": "chemotherapy",
+   "medicine": "Tepadina",
+   "inn": "thiotepa",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2010-03-15",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepadina"
+  },
+  {
+   "ingredient": "tabelecleucel",
+   "class": "EBV-directed T-cell therapy",
+   "medicine": "Ebvallo",
+   "inn": "tabelecleucel",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2022-12-16",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "ptld-umbrella"
+   ],
+   "atlas_pages": [
+    "lymphomas-in-immune-deficiency",
+    "polymorphic-lpd-immune-deficiency"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebvallo"
+  },
+  {
+   "ingredient": "ibrutinib",
+   "class": "BTK inhibitor",
+   "medicine": "Imbruvica",
+   "inn": "ibrutinib",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2014-10-21",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "lymphoplasmacytic-lymphoma",
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "lymphoplasmacytic-lymphoma",
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imbruvica"
+  },
+  {
+   "ingredient": "sonrotoclax",
+   "class": "BCL2 inhibitor",
+   "medicine": "Beqalzi",
+   "inn": "sonrotoclax",
+   "status": "Opinion",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi"
+  },
+  {
+   "ingredient": "zanubrutinib",
+   "class": "BTK inhibitor",
+   "medicine": "Brukinsa",
+   "inn": "zanubrutinib",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2021-11-22",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "follicular-lymphoma",
+    "lymphoplasmacytic-lymphoma",
+    "marginal-zone-umbrella"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "follicular-lymphoma",
+    "lymphoplasmacytic-lymphoma",
+    "malt-lymphoma",
+    "nodal-marginal-zone-lymphoma",
+    "splenic-marginal-zone-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/brukinsa"
+  },
+  {
+   "ingredient": "nelarabine",
+   "class": "chemotherapy",
+   "medicine": "Atriance",
+   "inn": "nelarabine",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2007-08-22",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "t-lbl-umbrella"
+   ],
+   "atlas_pages": [
+    "t-all-nos"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/atriance"
+  },
+  {
+   "ingredient": "temsirolimus",
+   "class": "mTOR inhibitor",
+   "medicine": "Torisel",
+   "inn": "temsirolimus",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2007-11-19",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/torisel"
+  },
+  {
+   "ingredient": "crizotinib",
+   "class": "ALK inhibitor",
+   "medicine": "Xalkori",
+   "inn": "crizotinib",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2012-10-23",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "alcl-umbrella"
+   ],
+   "atlas_pages": [
+    "alcl-alk-positive"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xalkori"
+  },
+  {
+   "ingredient": "methotrexate",
+   "class": "antifolate",
+   "medicine": "Jylamvo",
+   "inn": "methotrexate",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2017-03-29",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jylamvo"
+  },
+  {
+   "ingredient": "pembrolizumab",
+   "class": "checkpoint inhibitor",
+   "medicine": "Keytruda",
+   "inn": "pembrolizumab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2015-07-17",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "classic-hodgkin-lymphoma"
+   ],
+   "atlas_pages": [
+    "classic-hodgkin-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda"
+  },
+  {
+   "ingredient": "rituximab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Riximyo",
+   "inn": "rituximab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2017-06-15",
+   "biosimilar": "Yes",
+   "generic": "No",
+   "subtype_terms_found": [
+    "burkitt-lymphoma",
+    "cll-sll",
+    "dlbcl-nos",
+    "follicular-lymphoma",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "burkitt-lymphoma",
+    "cll-sll",
+    "dlbcl-nos",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/riximyo"
+  },
+  {
+   "ingredient": "rituximab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Rixathon",
+   "inn": "rituximab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2017-06-15",
+   "biosimilar": "Yes",
+   "generic": "No",
+   "subtype_terms_found": [
+    "burkitt-lymphoma",
+    "cll-sll",
+    "dlbcl-nos",
+    "follicular-lymphoma",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "burkitt-lymphoma",
+    "cll-sll",
+    "dlbcl-nos",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rixathon"
+  },
+  {
+   "ingredient": "ofatumumab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Kesimpta",
+   "inn": "ofatumumab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2021-03-26",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kesimpta"
+  },
+  {
+   "ingredient": "alemtuzumab",
+   "class": "anti-CD52 antibody",
+   "medicine": "Lemtrada",
+   "inn": "alemtuzumab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2013-09-12",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lemtrada"
+  },
+  {
+   "ingredient": "nivolumab",
+   "class": "checkpoint inhibitor",
+   "medicine": "Opdivo",
+   "inn": "nivolumab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2015-06-19",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "classic-hodgkin-lymphoma"
+   ],
+   "atlas_pages": [
+    "classic-hodgkin-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opdivo"
+  },
+  {
+   "ingredient": "methotrexate",
+   "class": "antifolate",
+   "medicine": "Nordimet",
+   "inn": "methotrexate",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2016-08-18",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nordimet"
+  },
+  {
+   "ingredient": "polatuzumab vedotin",
+   "class": "antibody-drug conjugate",
+   "medicine": "Polivy",
+   "inn": "polatuzumab vedotin",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2020-01-16",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "dlbcl-nos"
+   ],
+   "atlas_pages": [
+    "dlbcl-nos"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/polivy"
+  },
+  {
+   "ingredient": "doxorubicin",
+   "class": "chemotherapy",
+   "medicine": "Zolsketil pegylated liposomal",
+   "inn": "doxorubicin",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2022-05-31",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zolsketil-pegylated-liposomal"
+  },
+  {
+   "ingredient": "mogamulizumab",
+   "class": "anti-CCR4 antibody",
+   "medicine": "Poteligeo",
+   "inn": "mogamulizumab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2018-11-22",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "mycosis-fungoides",
+    "sezary-syndrome"
+   ],
+   "atlas_pages": [
+    "mycosis-fungoides",
+    "sezary-syndrome"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/poteligeo"
+  },
+  {
+   "ingredient": "glofitamab",
+   "class": "bispecific antibody",
+   "medicine": "Columvi",
+   "inn": "glofitamab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2023-07-07",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "dlbcl-nos"
+   ],
+   "atlas_pages": [
+    "dlbcl-nos"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/columvi"
+  },
+  {
+   "ingredient": "mosunetuzumab",
+   "class": "bispecific antibody",
+   "medicine": "Lunsumio",
+   "inn": "mosunetuzumab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2022-06-03",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lunsumio"
+  },
+  {
+   "ingredient": "acalabrutinib",
+   "class": "BTK inhibitor",
+   "medicine": "Calquence",
+   "inn": "acalabrutinib",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2020-11-05",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/calquence"
+  },
+  {
+   "ingredient": "thiotepa",
+   "class": "chemotherapy",
+   "medicine": "Thiotepa Riemser",
+   "inn": "thiotepa",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2021-03-26",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/thiotepa-riemser"
+  },
+  {
+   "ingredient": "resminostat",
+   "class": null,
+   "medicine": "Kinselby",
+   "inn": "resminostat",
+   "status": "Refused",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "mycosis-fungoides",
+    "sezary-syndrome"
+   ],
+   "atlas_pages": [
+    "mycosis-fungoides",
+    "sezary-syndrome"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kinselby"
+  },
+  {
+   "ingredient": "rituximab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Ruxience",
+   "inn": "rituximab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2020-04-01",
+   "biosimilar": "Yes",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "follicular-lymphoma",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ruxience"
+  },
+  {
+   "ingredient": "nivolumab",
+   "class": "checkpoint inhibitor",
+   "medicine": "Opdualag",
+   "inn": "relatlimab;nivolumab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2022-09-15",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opdualag"
+  },
+  {
+   "ingredient": "odronextamab",
+   "class": "bispecific antibody",
+   "medicine": "Ordspono",
+   "inn": "odronextamab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2024-08-22",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "dlbcl-nos",
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "dlbcl-nos",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ordspono"
+  },
+  {
+   "ingredient": "pirtobrutinib",
+   "class": "BTK inhibitor",
+   "medicine": "Jaypirca",
+   "inn": "pirtobrutinib",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2023-10-30",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jaypirca"
+  },
+  {
+   "ingredient": "loncastuximab tesirine",
+   "class": "anti-CD19 antibody or conjugate",
+   "medicine": "Zynlonta",
+   "inn": "loncastuximab tesirine",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2022-12-20",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "dlbcl-nos",
+    "hgbl-umbrella"
+   ],
+   "atlas_pages": [
+    "dlbcl-hgbl-myc-bcl2",
+    "dlbcl-nos",
+    "hgbl-nos"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynlonta"
+  },
+  {
+   "ingredient": "tisagenlecleucel",
+   "class": "CAR T-cell therapy",
+   "medicine": "Kymriah",
+   "inn": "tisagenlecleucel",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2018-08-23",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "dlbcl-nos",
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "dlbcl-nos",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kymriah"
+  },
+  {
+   "ingredient": "rituximab",
+   "class": "anti-CD20 antibody",
+   "medicine": "MabThera",
+   "inn": "rituximab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "1998-06-02",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "burkitt-lymphoma",
+    "cll-sll",
+    "dlbcl-nos",
+    "follicular-lymphoma",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "burkitt-lymphoma",
+    "cll-sll",
+    "dlbcl-nos",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mabthera"
+  },
+  {
+   "ingredient": "lisocabtagene maraleucel",
+   "class": "CAR T-cell therapy",
+   "medicine": "Breyanzi",
+   "inn": "lisocabtagene maraleucel",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2022-04-04",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "dlbcl-nos",
+    "follicular-lymphoma",
+    "hgbl-umbrella",
+    "mantle-cell-lymphoma",
+    "pmbcl"
+   ],
+   "atlas_pages": [
+    "dlbcl-hgbl-myc-bcl2",
+    "dlbcl-nos",
+    "follicular-lymphoma",
+    "hgbl-nos",
+    "mantle-cell-lymphoma",
+    "pmbcl"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi"
+  },
+  {
+   "ingredient": "epcoritamab",
+   "class": "bispecific antibody",
+   "medicine": "Tepkinly",
+   "inn": "epcoritamab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2023-09-22",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "dlbcl-nos",
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "dlbcl-nos",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepkinly"
+  },
+  {
+   "ingredient": "selinexor",
+   "class": "nuclear export inhibitor",
+   "medicine": "Nexpovio",
+   "inn": "selinexor",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2021-03-26",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nexpovio"
+  },
+  {
+   "ingredient": "siltuximab",
+   "class": "anti-IL-6 antibody",
+   "medicine": "Sylvant",
+   "inn": "siltuximab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2014-05-22",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "castleman-umbrella"
+   ],
+   "atlas_pages": [
+    "idiopathic-multicentric-castleman-disease"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sylvant"
+  },
+  {
+   "ingredient": "venetoclax",
+   "class": "BCL2 inhibitor",
+   "medicine": "Venclyxto",
+   "inn": "venetoclax",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2016-12-04",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll"
+   ],
+   "atlas_pages": [
+    "cll-sll"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/venclyxto"
+  },
+  {
+   "ingredient": "lenalidomide",
+   "class": "immunomodulator",
+   "medicine": "Lenalidomide Mylan",
+   "inn": "lenalidomide",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2020-12-18",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-mylan"
+  },
+  {
+   "ingredient": "axicabtagene ciloleucel",
+   "class": "CAR T-cell therapy",
+   "medicine": "Yescarta",
+   "inn": "axicabtagene ciloleucel",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2018-08-23",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "dlbcl-nos",
+    "follicular-lymphoma",
+    "hgbl-umbrella",
+    "pmbcl"
+   ],
+   "atlas_pages": [
+    "dlbcl-hgbl-myc-bcl2",
+    "dlbcl-nos",
+    "follicular-lymphoma",
+    "hgbl-nos",
+    "pmbcl"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yescarta"
+  },
+  {
+   "ingredient": "brexucabtagene autoleucel",
+   "class": "CAR T-cell therapy",
+   "medicine": "Tecartus",
+   "inn": "brexucabtagene autoleucel",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2020-12-14",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecartus"
+  },
+  {
+   "ingredient": "doxorubicin",
+   "class": "chemotherapy",
+   "medicine": "Caelyx pegylated liposomal",
+   "inn": "doxorubicin",
+   "status": "Authorised",
+   "marketing_authorisation_date": "1996-06-20",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/caelyx-pegylated-liposomal"
+  },
+  {
+   "ingredient": "bortezomib",
+   "class": "proteasome inhibitor",
+   "medicine": "Bortezomib Hospira",
+   "inn": "bortezomib",
+   "status": "Withdrawn",
+   "marketing_authorisation_date": "2016-07-22",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bortezomib-hospira"
+  },
+  {
+   "ingredient": "duvelisib",
+   "class": "PI3K inhibitor",
+   "medicine": "Copiktra",
+   "inn": "duvelisib",
+   "status": "Withdrawn",
+   "marketing_authorisation_date": "2021-05-19",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/copiktra"
+  },
+  {
+   "ingredient": "bortezomib",
+   "class": "proteasome inhibitor",
+   "medicine": "Bortezomib Accord",
+   "inn": "bortezomib",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2015-07-20",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bortezomib-accord"
+  },
+  {
+   "ingredient": "brentuximab vedotin",
+   "class": "antibody-drug conjugate",
+   "medicine": "Adcetris",
+   "inn": "brentuximab vedotin",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2012-10-25",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "alcl-umbrella",
+    "classic-hodgkin-lymphoma",
+    "ctcl-umbrella"
+   ],
+   "atlas_pages": [
+    "alcl-alk-negative",
+    "alcl-alk-positive",
+    "classic-hodgkin-lymphoma",
+    "mycosis-fungoides",
+    "sezary-syndrome"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris"
+  },
+  {
+   "ingredient": "obinutuzumab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Gazyvaro",
+   "inn": "obinutuzumab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2014-07-22",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gazyvaro"
+  },
+  {
+   "ingredient": "lenalidomide",
+   "class": "immunomodulator",
+   "medicine": "Lenalidomide Krka (previously Lenalidomide Krka d.d. Novo mesto)",
+   "inn": "lenalidomide",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2021-02-11",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [
+    "follicular-lymphoma",
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "follicular-lymphoma",
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-krka"
+  },
+  {
+   "ingredient": "lenalidomide",
+   "class": "immunomodulator",
+   "medicine": "Lenalidomide Accord",
+   "inn": "lenalidomide",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2018-09-20",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-accord"
+  },
+  {
+   "ingredient": "asparaginase erwinia chrysanthemi",
+   "class": "enzyme",
+   "medicine": "Enrylaze",
+   "inn": "crisantaspase",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2023-09-15",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "lbl-umbrella"
+   ],
+   "atlas_pages": [
+    "b-all-nos",
+    "t-all-nos"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enrylaze"
+  },
+  {
+   "ingredient": "tafasitamab",
+   "class": "anti-CD19 antibody or conjugate",
+   "medicine": "Minjuvi",
+   "inn": "tafasitamab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2021-08-26",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "dlbcl-nos"
+   ],
+   "atlas_pages": [
+    "dlbcl-nos"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/minjuvi"
+  },
+  {
+   "ingredient": "cladribine",
+   "class": "chemotherapy",
+   "medicine": "Mavenclad",
+   "inn": "cladribine",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2017-08-22",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mavenclad"
+  },
+  {
+   "ingredient": "doxorubicin",
+   "class": "chemotherapy",
+   "medicine": "Celdoxome pegylated liposomal",
+   "inn": "doxorubicin hydrochloride",
+   "status": "Lapsed",
+   "marketing_authorisation_date": "2022-09-15",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/celdoxome-pegylated-liposomal"
+  },
+  {
+   "ingredient": "bortezomib",
+   "class": "proteasome inhibitor",
+   "medicine": "Bortezomib Sun",
+   "inn": "bortezomib",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2016-07-22",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bortezomib-sun"
+  },
+  {
+   "ingredient": "rituximab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Truxima",
+   "inn": "rituximab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2017-02-17",
+   "biosimilar": "Yes",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "follicular-lymphoma",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/truxima"
+  },
+  {
+   "ingredient": "rituximab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Blitzima",
+   "inn": "rituximab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2017-07-13",
+   "biosimilar": "Yes",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "follicular-lymphoma",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/blitzima"
+  },
+  {
+   "ingredient": "lenalidomide",
+   "class": "immunomodulator",
+   "medicine": "Revlimid",
+   "inn": "lenalidomide",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2007-06-14",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "follicular-lymphoma",
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "follicular-lymphoma",
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/revlimid"
+  },
+  {
+   "ingredient": "bexarotene",
+   "class": "retinoid",
+   "medicine": "Targretin",
+   "inn": "bexarotene",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2001-03-29",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "ctcl-umbrella"
+   ],
+   "atlas_pages": [
+    "mycosis-fungoides",
+    "sezary-syndrome"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/targretin"
+  },
+  {
+   "ingredient": "rituximab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Ituxredi",
+   "inn": "rituximab",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2024-09-19",
+   "biosimilar": "Yes",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "cll-sll"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ituxredi"
+  },
+  {
+   "ingredient": "cladribine",
+   "class": "chemotherapy",
+   "medicine": "Litak",
+   "inn": "cladribine",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2004-04-14",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/litak"
+  },
+  {
+   "ingredient": "bortezomib",
+   "class": "proteasome inhibitor",
+   "medicine": "Bortezomib Fresenius Kabi",
+   "inn": "bortezomib",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2019-11-14",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bortezomib-fresenius-kabi"
+  },
+  {
+   "ingredient": "mechlorethamine",
+   "class": "chemotherapy",
+   "medicine": "Ledaga",
+   "inn": "chlormethine",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2017-03-03",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "ctcl-umbrella",
+    "mycosis-fungoides"
+   ],
+   "atlas_pages": [
+    "mycosis-fungoides"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ledaga"
+  },
+  {
+   "ingredient": "idelalisib",
+   "class": "PI3K inhibitor",
+   "medicine": "Zydelig",
+   "inn": "idelalisib",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2014-09-18",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zydelig"
+  },
+  {
+   "ingredient": "bortezomib",
+   "class": "proteasome inhibitor",
+   "medicine": "Velcade",
+   "inn": "bortezomib",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2004-04-26",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "mantle-cell-lymphoma"
+   ],
+   "atlas_pages": [
+    "mantle-cell-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/velcade"
+  },
+  {
+   "ingredient": "carmustine",
+   "class": "chemotherapy",
+   "medicine": "Carmustine medac (previously Carmustine Obvius)",
+   "inn": "carmustine",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2018-07-18",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [
+    "classic-hodgkin-lymphoma",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "classic-hodgkin-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/carmustine-medac"
+  },
+  {
+   "ingredient": "ibritumomab tiuxetan",
+   "class": "anti-CD20 antibody",
+   "medicine": "Zevalin",
+   "inn": "ibritumomab tiuxetan",
+   "status": "Lapsed",
+   "marketing_authorisation_date": "2004-01-16",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "follicular-lymphoma",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zevalin"
+  },
+  {
+   "ingredient": "doxorubicin",
+   "class": "chemotherapy",
+   "medicine": "Myocet liposomal (previously Myocet)",
+   "inn": "doxorubicin",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2000-07-13",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/myocet-liposomal"
+  },
+  {
+   "ingredient": "lenalidomide",
+   "class": "immunomodulator",
+   "medicine": "Lenalidomide Krka d.d.",
+   "inn": "lenalidomide",
+   "status": "Withdrawn",
+   "marketing_authorisation_date": "2021-02-11",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-krka-dd"
+  },
+  {
+   "ingredient": "copanlisib",
+   "class": "PI3K inhibitor",
+   "medicine": "Aliqopa",
+   "inn": "copanlisib",
+   "status": "Application withdrawn",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "marginal-zone-umbrella"
+   ],
+   "atlas_pages": [
+    "malt-lymphoma",
+    "nodal-marginal-zone-lymphoma",
+    "splenic-marginal-zone-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aliqopa"
+  },
+  {
+   "ingredient": "interferon alfa-2b",
+   "class": null,
+   "medicine": "IntronA",
+   "inn": "interferon alfa-2b",
+   "status": "Withdrawn",
+   "marketing_authorisation_date": "2000-03-09",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "follicular-lymphoma",
+    "hairy-cell-leukaemia"
+   ],
+   "atlas_pages": [
+    "follicular-lymphoma",
+    "hairy-cell-leukaemia"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/introna"
+  },
+  {
+   "ingredient": "parsaclisib",
+   "class": null,
+   "medicine": "Parsaclisib Incyte Biosciences Distribution B.V.",
+   "inn": "parsaclisib",
+   "status": "Application withdrawn",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "marginal-zone-umbrella"
+   ],
+   "atlas_pages": [
+    "malt-lymphoma",
+    "nodal-marginal-zone-lymphoma",
+    "splenic-marginal-zone-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/parsaclisib-incyte-biosciences-distribution-bv"
+  },
+  {
+   "ingredient": "lenalidomide",
+   "class": "immunomodulator",
+   "medicine": "Lenalidomide Krka d.d. Novo mesto (previously Lenalidomide Krka)",
+   "inn": "lenalidomide",
+   "status": "Authorised",
+   "marketing_authorisation_date": "2021-02-11",
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [
+    "follicular-lymphoma"
+   ],
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-krka-dd-novo-mesto"
+  },
+  {
+   "ingredient": "rituximab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Ritemvia",
+   "inn": "rituximab",
+   "status": "Withdrawn",
+   "marketing_authorisation_date": "2017-07-13",
+   "biosimilar": "Yes",
+   "generic": "No",
+   "subtype_terms_found": [
+    "follicular-lymphoma",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ritemvia"
+  },
+  {
+   "ingredient": "moxetumomab pasudotox",
+   "class": null,
+   "medicine": "Lumoxiti",
+   "inn": "moxetumomab pasudotox",
+   "status": "Withdrawn",
+   "marketing_authorisation_date": "2021-02-08",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "hairy-cell-leukaemia"
+   ],
+   "atlas_pages": [
+    "hairy-cell-leukaemia"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lumoxiti"
+  },
+  {
+   "ingredient": "doxorubicin",
+   "class": "chemotherapy",
+   "medicine": "Doxorubicin Hydrochloride Tillomed",
+   "inn": "doxorubicin",
+   "status": "Application withdrawn",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "Yes",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/doxorubicin-hydrochloride-tillomed"
+  },
+  {
+   "ingredient": "rituximab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Rituximab Mabion",
+   "inn": "rituximab",
+   "status": "Application withdrawn",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "cll-sll"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rituximab-mabion"
+  },
+  {
+   "ingredient": "doxorubicin",
+   "class": "chemotherapy",
+   "medicine": "Doxolipad",
+   "inn": "doxorubicin",
+   "status": "Refused",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/doxolipad"
+  },
+  {
+   "ingredient": "rituximab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Rituzena (previously Tuxella)",
+   "inn": "rituximab",
+   "status": "Withdrawn",
+   "marketing_authorisation_date": "2017-07-13",
+   "biosimilar": "Yes",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll",
+    "follicular-lymphoma",
+    "nhl-general"
+   ],
+   "atlas_pages": [
+    "cll-sll",
+    "follicular-lymphoma"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rituzena"
+  },
+  {
+   "ingredient": "ofatumumab",
+   "class": "anti-CD20 antibody",
+   "medicine": "Arzerra",
+   "inn": "ofatumumab",
+   "status": "Withdrawn",
+   "marketing_authorisation_date": "2010-04-19",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll"
+   ],
+   "atlas_pages": [
+    "cll-sll"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/arzerra"
+  },
+  {
+   "ingredient": "nivolumab",
+   "class": "checkpoint inhibitor",
+   "medicine": "Nivolumab BMS",
+   "inn": "nivolumab",
+   "status": "Withdrawn",
+   "marketing_authorisation_date": "2015-07-20",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nivolumab-bms"
+  },
+  {
+   "ingredient": "romidepsin",
+   "class": "HDAC inhibitor",
+   "medicine": "Istodax",
+   "inn": "romidepsin",
+   "status": "Refused",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "ptcl-nos"
+   ],
+   "atlas_pages": [
+    "ptcl-nos"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/istodax"
+  },
+  {
+   "ingredient": "alemtuzumab",
+   "class": "anti-CD52 antibody",
+   "medicine": "MabCampath",
+   "inn": "alemtuzumab",
+   "status": "Withdrawn",
+   "marketing_authorisation_date": "2001-07-06",
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "cll-sll"
+   ],
+   "atlas_pages": [
+    "cll-sll"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mabcampath"
+  },
+  {
+   "ingredient": "pralatrexate",
+   "class": "antifolate",
+   "medicine": "Folotyn",
+   "inn": "pralatrexate",
+   "status": "Refused",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [
+    "ptcl-nos"
+   ],
+   "atlas_pages": [
+    "ptcl-nos"
+   ],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/folotyn"
+  },
+  {
+   "ingredient": "doxorubicin",
+   "class": "chemotherapy",
+   "medicine": "Doxorubicin SUN",
+   "inn": "doxorubicin",
+   "status": "Application withdrawn",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/doxorubicin-sun"
+  },
+  {
+   "ingredient": "cladribine",
+   "class": "chemotherapy",
+   "medicine": "Movectro",
+   "inn": "cladribine",
+   "status": "Application withdrawn",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/movectro"
+  },
+  {
+   "ingredient": "vorinostat",
+   "class": "HDAC inhibitor",
+   "medicine": "Vorinostat MSD",
+   "inn": "",
+   "status": "Application withdrawn",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vorinostat-msd"
+  },
+  {
+   "ingredient": "lenalidomide",
+   "class": "immunomodulator",
+   "medicine": "Lenalidomide Celgene Europe",
+   "inn": "lenalidomide",
+   "status": "Application withdrawn",
+   "marketing_authorisation_date": null,
+   "biosimilar": "No",
+   "generic": "No",
+   "subtype_terms_found": [],
+   "atlas_pages": [],
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-celgene-europe"
+  }
+ ],
+ "by_atlas_page": {
+  "alcl-alk-negative": [
+   {
+    "ingredient": "brentuximab vedotin",
+    "class": "antibody-drug conjugate",
+    "medicines": [
+     {
+      "medicine": "Adcetris",
+      "authorised": "2012-10-25",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris",
+      "terms": [
+       "alcl-umbrella",
+       "classic-hodgkin-lymphoma",
+       "ctcl-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "alcl-alk-positive": [
+   {
+    "ingredient": "brentuximab vedotin",
+    "class": "antibody-drug conjugate",
+    "medicines": [
+     {
+      "medicine": "Adcetris",
+      "authorised": "2012-10-25",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris",
+      "terms": [
+       "alcl-umbrella",
+       "classic-hodgkin-lymphoma",
+       "ctcl-umbrella"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "crizotinib",
+    "class": "ALK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Xalkori",
+      "authorised": "2012-10-23",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xalkori",
+      "terms": [
+       "alcl-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "b-all-nos": [
+   {
+    "ingredient": "asparaginase erwinia chrysanthemi",
+    "class": "enzyme",
+    "medicines": [
+     {
+      "medicine": "Enrylaze",
+      "authorised": "2023-09-15",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enrylaze",
+      "terms": [
+       "lbl-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "burkitt-lymphoma": [
+   {
+    "ingredient": "rituximab",
+    "class": "anti-CD20 antibody",
+    "medicines": [
+     {
+      "medicine": "Riximyo",
+      "authorised": "2017-06-15",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/riximyo",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Rixathon",
+      "authorised": "2017-06-15",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rixathon",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "MabThera",
+      "authorised": "1998-06-02",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mabthera",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     }
+    ]
+   }
+  ],
+  "classic-hodgkin-lymphoma": [
+   {
+    "ingredient": "brentuximab vedotin",
+    "class": "antibody-drug conjugate",
+    "medicines": [
+     {
+      "medicine": "Adcetris",
+      "authorised": "2012-10-25",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris",
+      "terms": [
+       "alcl-umbrella",
+       "classic-hodgkin-lymphoma",
+       "ctcl-umbrella"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "carmustine",
+    "class": "chemotherapy",
+    "medicines": [
+     {
+      "medicine": "Carmustine medac (previously Carmustine Obvius)",
+      "authorised": "2018-07-18",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/carmustine-medac",
+      "terms": [
+       "classic-hodgkin-lymphoma",
+       "nhl-general"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "nivolumab",
+    "class": "checkpoint inhibitor",
+    "medicines": [
+     {
+      "medicine": "Opdivo",
+      "authorised": "2015-06-19",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opdivo",
+      "terms": [
+       "classic-hodgkin-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "pembrolizumab",
+    "class": "checkpoint inhibitor",
+    "medicines": [
+     {
+      "medicine": "Keytruda",
+      "authorised": "2015-07-17",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda",
+      "terms": [
+       "classic-hodgkin-lymphoma"
+      ]
+     }
+    ]
+   }
+  ],
+  "cll-sll": [
+   {
+    "ingredient": "acalabrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Calquence",
+      "authorised": "2020-11-05",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/calquence",
+      "terms": [
+       "cll-sll",
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "ibrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Imbruvica",
+      "authorised": "2014-10-21",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imbruvica",
+      "terms": [
+       "cll-sll",
+       "lymphoplasmacytic-lymphoma",
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "idelalisib",
+    "class": "PI3K inhibitor",
+    "medicines": [
+     {
+      "medicine": "Zydelig",
+      "authorised": "2014-09-18",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zydelig",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "obinutuzumab",
+    "class": "anti-CD20 antibody",
+    "medicines": [
+     {
+      "medicine": "Gazyvaro",
+      "authorised": "2014-07-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gazyvaro",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "pirtobrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Jaypirca",
+      "authorised": "2023-10-30",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jaypirca",
+      "terms": [
+       "cll-sll",
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "rituximab",
+    "class": "anti-CD20 antibody",
+    "medicines": [
+     {
+      "medicine": "Riximyo",
+      "authorised": "2017-06-15",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/riximyo",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Rixathon",
+      "authorised": "2017-06-15",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rixathon",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Ruxience",
+      "authorised": "2020-04-01",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ruxience",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "MabThera",
+      "authorised": "1998-06-02",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mabthera",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Truxima",
+      "authorised": "2017-02-17",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/truxima",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Blitzima",
+      "authorised": "2017-07-13",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/blitzima",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Ituxredi",
+      "authorised": "2024-09-19",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ituxredi",
+      "terms": [
+       "cll-sll",
+       "nhl-general"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "venetoclax",
+    "class": "BCL2 inhibitor",
+    "medicines": [
+     {
+      "medicine": "Venclyxto",
+      "authorised": "2016-12-04",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/venclyxto",
+      "terms": [
+       "cll-sll"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "zanubrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Brukinsa",
+      "authorised": "2021-11-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/brukinsa",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "lymphoplasmacytic-lymphoma",
+       "marginal-zone-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "dlbcl-hgbl-myc-bcl2": [
+   {
+    "ingredient": "axicabtagene ciloleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Yescarta",
+      "authorised": "2018-08-23",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yescarta",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "pmbcl"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "lisocabtagene maraleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Breyanzi",
+      "authorised": "2022-04-04",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "mantle-cell-lymphoma",
+       "pmbcl"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "loncastuximab tesirine",
+    "class": "anti-CD19 antibody or conjugate",
+    "medicines": [
+     {
+      "medicine": "Zynlonta",
+      "authorised": "2022-12-20",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynlonta",
+      "terms": [
+       "dlbcl-nos",
+       "hgbl-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "dlbcl-nos": [
+   {
+    "ingredient": "axicabtagene ciloleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Yescarta",
+      "authorised": "2018-08-23",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yescarta",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "pmbcl"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "epcoritamab",
+    "class": "bispecific antibody",
+    "medicines": [
+     {
+      "medicine": "Tepkinly",
+      "authorised": "2023-09-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepkinly",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "glofitamab",
+    "class": "bispecific antibody",
+    "medicines": [
+     {
+      "medicine": "Columvi",
+      "authorised": "2023-07-07",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/columvi",
+      "terms": [
+       "dlbcl-nos"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "lisocabtagene maraleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Breyanzi",
+      "authorised": "2022-04-04",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "mantle-cell-lymphoma",
+       "pmbcl"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "loncastuximab tesirine",
+    "class": "anti-CD19 antibody or conjugate",
+    "medicines": [
+     {
+      "medicine": "Zynlonta",
+      "authorised": "2022-12-20",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynlonta",
+      "terms": [
+       "dlbcl-nos",
+       "hgbl-umbrella"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "odronextamab",
+    "class": "bispecific antibody",
+    "medicines": [
+     {
+      "medicine": "Ordspono",
+      "authorised": "2024-08-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ordspono",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "polatuzumab vedotin",
+    "class": "antibody-drug conjugate",
+    "medicines": [
+     {
+      "medicine": "Polivy",
+      "authorised": "2020-01-16",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/polivy",
+      "terms": [
+       "dlbcl-nos"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "rituximab",
+    "class": "anti-CD20 antibody",
+    "medicines": [
+     {
+      "medicine": "Riximyo",
+      "authorised": "2017-06-15",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/riximyo",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Rixathon",
+      "authorised": "2017-06-15",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rixathon",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "MabThera",
+      "authorised": "1998-06-02",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mabthera",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "tafasitamab",
+    "class": "anti-CD19 antibody or conjugate",
+    "medicines": [
+     {
+      "medicine": "Minjuvi",
+      "authorised": "2021-08-26",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/minjuvi",
+      "terms": [
+       "dlbcl-nos"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "tisagenlecleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Kymriah",
+      "authorised": "2018-08-23",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kymriah",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   }
+  ],
+  "follicular-lymphoma": [
+   {
+    "ingredient": "axicabtagene ciloleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Yescarta",
+      "authorised": "2018-08-23",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yescarta",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "pmbcl"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "epcoritamab",
+    "class": "bispecific antibody",
+    "medicines": [
+     {
+      "medicine": "Tepkinly",
+      "authorised": "2023-09-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepkinly",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "idelalisib",
+    "class": "PI3K inhibitor",
+    "medicines": [
+     {
+      "medicine": "Zydelig",
+      "authorised": "2014-09-18",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zydelig",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "lenalidomide",
+    "class": "immunomodulator",
+    "medicines": [
+     {
+      "medicine": "Lenalidomide Mylan",
+      "authorised": "2020-12-18",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-mylan",
+      "terms": [
+       "follicular-lymphoma"
+      ]
+     },
+     {
+      "medicine": "Lenalidomide Krka (previously Lenalidomide Krka d.d. Novo mesto)",
+      "authorised": "2021-02-11",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-krka",
+      "terms": [
+       "follicular-lymphoma",
+       "mantle-cell-lymphoma"
+      ]
+     },
+     {
+      "medicine": "Lenalidomide Accord",
+      "authorised": "2018-09-20",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-accord",
+      "terms": [
+       "follicular-lymphoma"
+      ]
+     },
+     {
+      "medicine": "Revlimid",
+      "authorised": "2007-06-14",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/revlimid",
+      "terms": [
+       "follicular-lymphoma",
+       "mantle-cell-lymphoma"
+      ]
+     },
+     {
+      "medicine": "Lenalidomide Krka d.d. Novo mesto (previously Lenalidomide Krka)",
+      "authorised": "2021-02-11",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-krka-dd-novo-mesto",
+      "terms": [
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "lisocabtagene maraleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Breyanzi",
+      "authorised": "2022-04-04",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "mantle-cell-lymphoma",
+       "pmbcl"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "mosunetuzumab",
+    "class": "bispecific antibody",
+    "medicines": [
+     {
+      "medicine": "Lunsumio",
+      "authorised": "2022-06-03",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lunsumio",
+      "terms": [
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "obinutuzumab",
+    "class": "anti-CD20 antibody",
+    "medicines": [
+     {
+      "medicine": "Gazyvaro",
+      "authorised": "2014-07-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gazyvaro",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "odronextamab",
+    "class": "bispecific antibody",
+    "medicines": [
+     {
+      "medicine": "Ordspono",
+      "authorised": "2024-08-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ordspono",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "rituximab",
+    "class": "anti-CD20 antibody",
+    "medicines": [
+     {
+      "medicine": "Riximyo",
+      "authorised": "2017-06-15",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/riximyo",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Rixathon",
+      "authorised": "2017-06-15",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rixathon",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Ruxience",
+      "authorised": "2020-04-01",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ruxience",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "MabThera",
+      "authorised": "1998-06-02",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mabthera",
+      "terms": [
+       "burkitt-lymphoma",
+       "cll-sll",
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Truxima",
+      "authorised": "2017-02-17",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/truxima",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     },
+     {
+      "medicine": "Blitzima",
+      "authorised": "2017-07-13",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/blitzima",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "nhl-general"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "tisagenlecleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Kymriah",
+      "authorised": "2018-08-23",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kymriah",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "zanubrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Brukinsa",
+      "authorised": "2021-11-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/brukinsa",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "lymphoplasmacytic-lymphoma",
+       "marginal-zone-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "hgbl-nos": [
+   {
+    "ingredient": "axicabtagene ciloleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Yescarta",
+      "authorised": "2018-08-23",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yescarta",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "pmbcl"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "lisocabtagene maraleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Breyanzi",
+      "authorised": "2022-04-04",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "mantle-cell-lymphoma",
+       "pmbcl"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "loncastuximab tesirine",
+    "class": "anti-CD19 antibody or conjugate",
+    "medicines": [
+     {
+      "medicine": "Zynlonta",
+      "authorised": "2022-12-20",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynlonta",
+      "terms": [
+       "dlbcl-nos",
+       "hgbl-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "idiopathic-multicentric-castleman-disease": [
+   {
+    "ingredient": "siltuximab",
+    "class": "anti-IL-6 antibody",
+    "medicines": [
+     {
+      "medicine": "Sylvant",
+      "authorised": "2014-05-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sylvant",
+      "terms": [
+       "castleman-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "lymphomas-in-immune-deficiency": [
+   {
+    "ingredient": "tabelecleucel",
+    "class": "EBV-directed T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Ebvallo",
+      "authorised": "2022-12-16",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebvallo",
+      "terms": [
+       "ptld-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "lymphoplasmacytic-lymphoma": [
+   {
+    "ingredient": "ibrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Imbruvica",
+      "authorised": "2014-10-21",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imbruvica",
+      "terms": [
+       "cll-sll",
+       "lymphoplasmacytic-lymphoma",
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "zanubrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Brukinsa",
+      "authorised": "2021-11-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/brukinsa",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "lymphoplasmacytic-lymphoma",
+       "marginal-zone-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "malt-lymphoma": [
+   {
+    "ingredient": "zanubrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Brukinsa",
+      "authorised": "2021-11-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/brukinsa",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "lymphoplasmacytic-lymphoma",
+       "marginal-zone-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "mantle-cell-lymphoma": [
+   {
+    "ingredient": "acalabrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Calquence",
+      "authorised": "2020-11-05",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/calquence",
+      "terms": [
+       "cll-sll",
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "bortezomib",
+    "class": "proteasome inhibitor",
+    "medicines": [
+     {
+      "medicine": "Bortezomib Accord",
+      "authorised": "2015-07-20",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bortezomib-accord",
+      "terms": [
+       "mantle-cell-lymphoma"
+      ]
+     },
+     {
+      "medicine": "Bortezomib Sun",
+      "authorised": "2016-07-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bortezomib-sun",
+      "terms": [
+       "mantle-cell-lymphoma"
+      ]
+     },
+     {
+      "medicine": "Bortezomib Fresenius Kabi",
+      "authorised": "2019-11-14",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bortezomib-fresenius-kabi",
+      "terms": [
+       "mantle-cell-lymphoma"
+      ]
+     },
+     {
+      "medicine": "Velcade",
+      "authorised": "2004-04-26",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/velcade",
+      "terms": [
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "brexucabtagene autoleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Tecartus",
+      "authorised": "2020-12-14",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecartus",
+      "terms": [
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "ibrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Imbruvica",
+      "authorised": "2014-10-21",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imbruvica",
+      "terms": [
+       "cll-sll",
+       "lymphoplasmacytic-lymphoma",
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "lenalidomide",
+    "class": "immunomodulator",
+    "medicines": [
+     {
+      "medicine": "Lenalidomide Krka (previously Lenalidomide Krka d.d. Novo mesto)",
+      "authorised": "2021-02-11",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-krka",
+      "terms": [
+       "follicular-lymphoma",
+       "mantle-cell-lymphoma"
+      ]
+     },
+     {
+      "medicine": "Revlimid",
+      "authorised": "2007-06-14",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/revlimid",
+      "terms": [
+       "follicular-lymphoma",
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "lisocabtagene maraleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Breyanzi",
+      "authorised": "2022-04-04",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "mantle-cell-lymphoma",
+       "pmbcl"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "pirtobrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Jaypirca",
+      "authorised": "2023-10-30",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jaypirca",
+      "terms": [
+       "cll-sll",
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "temsirolimus",
+    "class": "mTOR inhibitor",
+    "medicines": [
+     {
+      "medicine": "Torisel",
+      "authorised": "2007-11-19",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/torisel",
+      "terms": [
+       "mantle-cell-lymphoma"
+      ]
+     }
+    ]
+   }
+  ],
+  "mycosis-fungoides": [
+   {
+    "ingredient": "bexarotene",
+    "class": "retinoid",
+    "medicines": [
+     {
+      "medicine": "Targretin",
+      "authorised": "2001-03-29",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/targretin",
+      "terms": [
+       "ctcl-umbrella"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "brentuximab vedotin",
+    "class": "antibody-drug conjugate",
+    "medicines": [
+     {
+      "medicine": "Adcetris",
+      "authorised": "2012-10-25",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris",
+      "terms": [
+       "alcl-umbrella",
+       "classic-hodgkin-lymphoma",
+       "ctcl-umbrella"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "mechlorethamine",
+    "class": "chemotherapy",
+    "medicines": [
+     {
+      "medicine": "Ledaga",
+      "authorised": "2017-03-03",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ledaga",
+      "terms": [
+       "ctcl-umbrella",
+       "mycosis-fungoides"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "mogamulizumab",
+    "class": "anti-CCR4 antibody",
+    "medicines": [
+     {
+      "medicine": "Poteligeo",
+      "authorised": "2018-11-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/poteligeo",
+      "terms": [
+       "mycosis-fungoides",
+       "sezary-syndrome"
+      ]
+     }
+    ]
+   }
+  ],
+  "nodal-marginal-zone-lymphoma": [
+   {
+    "ingredient": "zanubrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Brukinsa",
+      "authorised": "2021-11-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/brukinsa",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "lymphoplasmacytic-lymphoma",
+       "marginal-zone-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "pmbcl": [
+   {
+    "ingredient": "axicabtagene ciloleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Yescarta",
+      "authorised": "2018-08-23",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yescarta",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "pmbcl"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "lisocabtagene maraleucel",
+    "class": "CAR T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Breyanzi",
+      "authorised": "2022-04-04",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi",
+      "terms": [
+       "dlbcl-nos",
+       "follicular-lymphoma",
+       "hgbl-umbrella",
+       "mantle-cell-lymphoma",
+       "pmbcl"
+      ]
+     }
+    ]
+   }
+  ],
+  "polymorphic-lpd-immune-deficiency": [
+   {
+    "ingredient": "tabelecleucel",
+    "class": "EBV-directed T-cell therapy",
+    "medicines": [
+     {
+      "medicine": "Ebvallo",
+      "authorised": "2022-12-16",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebvallo",
+      "terms": [
+       "ptld-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "sezary-syndrome": [
+   {
+    "ingredient": "bexarotene",
+    "class": "retinoid",
+    "medicines": [
+     {
+      "medicine": "Targretin",
+      "authorised": "2001-03-29",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/targretin",
+      "terms": [
+       "ctcl-umbrella"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "brentuximab vedotin",
+    "class": "antibody-drug conjugate",
+    "medicines": [
+     {
+      "medicine": "Adcetris",
+      "authorised": "2012-10-25",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris",
+      "terms": [
+       "alcl-umbrella",
+       "classic-hodgkin-lymphoma",
+       "ctcl-umbrella"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "mogamulizumab",
+    "class": "anti-CCR4 antibody",
+    "medicines": [
+     {
+      "medicine": "Poteligeo",
+      "authorised": "2018-11-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/poteligeo",
+      "terms": [
+       "mycosis-fungoides",
+       "sezary-syndrome"
+      ]
+     }
+    ]
+   }
+  ],
+  "splenic-marginal-zone-lymphoma": [
+   {
+    "ingredient": "zanubrutinib",
+    "class": "BTK inhibitor",
+    "medicines": [
+     {
+      "medicine": "Brukinsa",
+      "authorised": "2021-11-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/brukinsa",
+      "terms": [
+       "cll-sll",
+       "follicular-lymphoma",
+       "lymphoplasmacytic-lymphoma",
+       "marginal-zone-umbrella"
+      ]
+     }
+    ]
+   }
+  ],
+  "t-all-nos": [
+   {
+    "ingredient": "asparaginase erwinia chrysanthemi",
+    "class": "enzyme",
+    "medicines": [
+     {
+      "medicine": "Enrylaze",
+      "authorised": "2023-09-15",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enrylaze",
+      "terms": [
+       "lbl-umbrella"
+      ]
+     }
+    ]
+   },
+   {
+    "ingredient": "nelarabine",
+    "class": "chemotherapy",
+    "medicines": [
+     {
+      "medicine": "Atriance",
+      "authorised": "2007-08-22",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/atriance",
+      "terms": [
+       "t-lbl-umbrella"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "input": "research/raw/fda-approvals-2026-12-22.json"
+}

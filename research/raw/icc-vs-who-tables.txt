@@ -1,0 +1,185 @@
+########## cmp-PMC10532420.xml
+====== Table 1 | Comparison of WHO-HEM5, ICC, and WHO-HEM4.
+WHO-HEAM5 || WHO-HEAM4R || ICC
+Mature T-cell and NK-cell neoplasms
+Mature T-cell and NK-cell leukemia
+T-prolymphocytic leukemia || T-prolymphocytic leukemia || T-cell prolymphocytic leukemia
+T-large granular lymphocytic leukemia || T-cell large granular lymphocytic leukemia || T-cell large granular lymphocytic leukemia
+NK large granular lymphocytic leukemia || Chronic lymphoproliferative disorder of NK cells || Chronic lymphoproliferative disorder of NK cells
+Adult T-cell leukemia/lymphoma || Adult T-cell leukemia/lymphoma || Adult T-cell leukemia/lymphoma
+Sezary syndrome || Sezary syndrome || Sezary syndrome
+Aggressive NK-cell leukaemia || Aggressive NK-cell leukaemia || Aggressive NK-cell leukemia
+Primary cutaneous T-cell lymphomas || Primary cutaneous T-cell lymphomas
+Primary cutaneous CD4-positive small or medium T-cell lymphoproliferative disorder || Primary cutaneous CD4-positive small or medium T-cell lymphoproliferative disorder || Primary cutaneous small/medium CD4 T-cell lymphoproliferative disorder
+Primary cutaneous acral CD8-positive lymphoproliferative disorder || Primary cutaneous acral CD8-positive T-cell lymphoma || Primary cutaneous acral CD8 T-cell lymphoproliferativedisorder
+Mycosis fungoides || Mycosis fungoides || Mycosis fungoides
+Primary cutaneous CD30-positive T-cell lymphoproliferative disorder: lymphomatoid papulosis || Primary cutaneous CD30-positive T-cell lymphoproliferative disorder: lymphomatoid papulosis || Primary cutaneous CD30-positive T-cell lymphoproliferative disorder: lymphomatoid papulosis
+Primary cutaneous CD30-positive T-cell lymphoproliferative disorder: primary cutaneous anaplastic large-cell lymphoma || Primary cutaneous CD30-positive T-cell lymphoproliferative disorder: primary cutaneous anaplastic large-cell lymphoma || Primary cutaneous anaplastic large-cell lymphoma
+Subcutaneous panniculitis-like T-cell lymphoma || Subcutaneous panniculitis-like T-cell lymphoma || Subcutaneous panniculitis-like T-cell lymphoma
+Primary cutaneous gamma/delta T-cell lymphoma || Primary cutaneous gamma/delta T-cell lymphoma || Primary cutaneous gamma-delta T-cell lymphoma
+Primary cutaneous CD8-positive aggressive epidermotropic cytotoxic T-cell lymphoma || Primary cutaneous CD8-positive aggressive epidermotropic cytotoxic T-cell lymphoma || Primary cutaneous CD8 aggressive epidermotropic cytotoxic T-cell lymphoma
+Primary cutaneous peripheral T-cell lymphoma, NOS || Not previously included
+Intestinal T-cell and NK-cell lymphoid proliferations and lymphomas
+Indolent T-cell lymphoma of the gastrointestinal tract || Indolent T-cell lymphoproliferative disorder of the gastrointestinal tract || Indolent T-cell lymphoma of the gastrointestinal tract
+Indolent NK-cell lymphoproliferative disorder of the gastrointestinal tract || Not previously included || Indolent clonal T-cell lymphoproliferative disorder of the gastrointestinal tract
+Enteropathy-associated T-cell lymphoma || Enteropathy-associated T-cell lymphoma || Enteropathy-associated T-cell lymphomaType II refractory celiac disease
+Monomorphic epitheliotropic intestinal T-cell lymphoma || Monomorphic epitheliotropic intestinal T-cell lymphoma || Monomorphic epitheliotropic intestinal T-cell lymphoma
+Intestinal T-cell lymphoma, NOS || Intestinal T-cell lymphoma, NOS || Intestinal T-cell lymphoma, NOS
+Hepatosplenic T-cell lymphoma
+Hepatosplenic T-cell lymphoma || Hepatosplenic T-cell lymphoma || Hepatosplenic T-cell lymphoma
+Anaplastic large cell lymphomas
+ALK-positive anaplastic large-cell lymphoma || Anaplastic large-cell lymphoma, ALK-positive || Anaplastic large-cell lymphoma, ALK positive
+ALK-negative anaplastic large-cell lymphoma || Anaplastic large-cell lymphoma, ALK-negative || Anaplastic large-cell lymphoma, ALK negative
+Breast-implant-associated anaplastic large-cell lymphoma || Breast-implant-associated anaplastic large-cell lymphoma || Breast-implant-associated anaplastic large-cell lymphoma
+Nodal T-follicular helper (TFH)-cell lymphoma || Follicular helper T-cell lymphoma
+Nodal TFH-cell lymphoma, angioimmunoblastic-type || Angioimmunoblastic T-cell lymphoma || TFH lymphoma, angioimmunoblastic type(angioimmunoblastic T-cell lymphoma)
+Nodal TFH cell lymphoma, follicular-type || Follicular T-cell lymphoma || Follicular helper T-cell lymphoma, follicular type
+Nodal TFH cell lymphoma, NOS || Nodal peripheral T-cell lymphoma with TFH phenotype || Follicular helper T-cell lymphoma, NOS
+Other peripheral T-cell lymphomas
+Peripheral T-cell lymphoma, not otherwise specified || Peripheral T-cell lymphoma, not otherwise specified || Peripheral T-cell lymphoma, NOS
+EBV-positive NK-/T-cell lymphomas
+EBV-positive nodal T- and NK-cell lymphoma || Not previously included
+Extranodal NK-/T-cell lymphoma || Extranodal NK-/T-cell lymphoma, nasal-type
+EBV-positive T- and NK-cell lymphoid proliferations and lymphomas of childhood
+Severe mosquito bite allergy || Severe mosquito bite allergy || Severe mosquito bite allergy
+Hydroa vacciniforme lymphoproliferative disorder || Hydroa vacciniforme-like lymphoproliferative disorder || Hydroa vacciniforme lymphoproliferative disorderClassic Systemic
+Systemic chronic active EBV disease || Chronic active EBV infection of T- and NK-cell type, systemic form || Chronic active Epstein–Barr virus disease, systemic (T-cell and NK-cell phenotype)
+Systemic EBV-positive T-cell lymphoma of childhood || Systemic EBV-positive T-cell lymphoma of childhood || Systemic Epstein–Barr-virus-positive T-cell lymphoma of childhood
+
+====== Table 2 | Highlights of the main differences between the two classifications.
+1 || The WHO-HAEM5 groups mature T-cell malignancies into nine categories, while the ICC puts all entities into one group of mature T-cell and NK-cell neoplasms.
+2 || The WHO-HAEM5 changed the nomenclature of T-cell large granular lymphocytic leukemia, chronic lymphoproliferative disorder of NK cells, anaplastic large-cell lymphoma, and ALK-positive and -negative anaplastic large-cell lymphoma, but ICC retained the old nomenclature from the WHO-HAEM4R.
+3 || The WHO-HAEM5 included primary cutaneous peripheral T-cell lymphoma NOS and EBV-positive nodal T- and NK-cell lymphoma as new entities, while the ICC did not include them.
+4 || Regarding intestinal T-cell and NK-cell lymphoid proliferations and lymphomas, both the WHO-HAEM5 and the ICC revised the name of indolent T-cell lymphoproliferative disorder of the gastrointestinal tract, now included as indolent T-cell lymphoma of the gastrointestinal tract, and both classifications added indolent NK-cell lymphoproliferative disorder as a new entity.
+5 || WHO-HAEM5 groups primary cutaneous T-cell lymphoid proliferations and lymphomas (CTCL) into nine different entities, while in the ICC, the sole observed change was to the nomenclature of primary cutaneous acral CD8+ T-cell lymphoma, as it is now classified as a primary cutaneous acral CD8+ T-cell LPD.
+
+########## cmp-PMC9883170.xml
+====== Table 1 | Comparison of the WHO and ICC 2022 classifications of mature B-cell neoplasms.
+WHO Classification, revised 4th edition || WHO Classification, 5th edition || ICC 2022
+Pre-neoplastic and neoplastic small lymphocytic proliferations
+Monoclonal B-cell lymphocytosis || Monoclonal B-cell lymphocytosis || Monoclonal B-cell lymphocytosis
+CLL-type (low and high count) || Low-count or clonal B-cell expansion || CLL-type (low and high count)
+CLL/SLL-type
+- Non-CLL-type || Non-CLL/SLL-type || - Non-CLL-type
+- Atypical CLL-type || - Atypical CLL-type
+Chronic lymphocytic leukemia /small lymphocytic lymphoma || Chronic lymphocytic leukemia/small lymphocytic lymphoma || Chronic lymphocytic leukemia /small lymphocytic lymphoma
+B-cell prolymphocytic leukemia || Entity deleted (renamed Splenic B-cell lymphoma/leukemia with prominent nucleoli) || B-cell prolymphocytic leukemia
+Splenic B-cell lymphoma and leukemias
+Splenic marginal zone lymphoma || Splenic marginal zone lymphoma || Splenic marginal zone lymphoma
+Hairy cell leukemia || Hairy cell leukemia || Hairy cell leukemia
+Splenic B-cell lymphoma/leukemia, unclassifiable || Splenic diffuse red pulp small B-cell lymphoma || Splenic B-cell lymphoma/leukemia, unclassifiable
+- Splenic diffuse red pulp small B-cell lymphoma (provisional) || Splenic B-cell lymphoma/leukemia with prominent nucleoli (also includes hairy cell leukemia-variant and cases of B-cell prolymphocytic leukemia) || - Splenic diffuse red pulp small B-cell lymphoma (provisional)
+- Hairy cell leukemia-variant (provisional) || - Hairy cell leukemia-variant (provisional)
+Lymphoplasmacytic lymphoma and IgM MGUS
+Lymphoplasmacytic lymphoma || Lymphoplasmacytic lymphoma || Lymphoplasmacytic lymphoma
+- IgM-LPL/Waldenstrom macroglobulinemia
+- non-IgM-LPL/Waldenstrom macroglobulinemia
+IgM MGUS || IgM MGUS (see plasma cell neoplasms) || IgM MGUS
+- Plasma cell type
+- Not otherwise specified (NOS)
+Not considered as an entity || Cold agglutinin disease (new entity, not included in this category; see plasma cell neoplasms) || Cold agglutinin disease (new entity)
+Marginal zone lymphoma
+Extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue (MALT lymphoma) || Extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue (MALT lymphoma) || Extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue (MALT lymphoma)
+Not considered as an entity || Primary cutaneous marginal zone lymphoma (new entity) || Primary cutaneous marginal zone lymphoproliferative disorder (distinct entity)
+Nodal marginal zone lymphoma || Nodal marginal zone lymphoma || Nodal marginal zone lymphoma
+Pediatric nodal marginal zone lymphoma (provisional) || Pediatric marginal zone lymphoma (distinct entity) || Pediatric nodal marginal zone lymphoma (provisional)
+Follicular lymphoma
+Follicular lymphoma || Follicular lymphoma || Follicular lymphoma
+- In situ follicular neoplasia || - In situ follicular B-cell neoplasm || - In situ follicular neoplasia
+- Duodenal-type follicular lymphoma || - Duodenal-type follicular lymphoma || - Duodenal-type follicular lymphoma
+Diffuse follicular lymphoma variant (not considered an entity) || FL with predominantly diffuse pattern (not considered an entity) || BCL2-R-negative, CD23-positive follicle center lymphoma (provisional entity)
+Primary cutaneous follicle center lymphoma || Primary cutaneous follicle center lymphoma || Primary cutaneous follicle center lymphoma
+Pediatric-type follicular lymphoma || Pediatric-type follicular lymphoma || Pediatric-type follicular lymphoma
+Testicular follicular lymphoma || Not considered an entity || Testicular follicular lymphoma (distinct entity)
+Mantle cell lymphoma
+In situ mantle cell neoplasia || In situ mantle cell neoplasm || In situ mantle cell neoplasia
+Mantle cell lymphoma || Mantle cell lymphoma || Mantle cell lymphoma
+Leukemic non-nodal mantle cell lymphoma || Leukemic non-nodal mantle cell lymphoma || Leukemic non-nodal mantle cell lymphoma
+Transformations of indolent B-cell lymphomas
+Not included as an entity || Transformations of indolent B-cell lymphomas || Not included as an entity
+Large B-cell lymphomas
+Diffuse large B-cell lymphoma, NOS || Diffuse large B-cell lymphoma, NOS || Diffuse Large B-cell lymphoma, NOS
+- Germinal Center B-cell subtype || - Recommended || - Germinal Center B-cell subtype
+- Activated B-cell subtype || - Recommended || - Activated B-cell subtype
+Burkitt-like lymphoma with 11q aberration (provisional entity) || High grade B-cell lymphoma with 11q aberrations || Large B-cell lymphoma with 11q aberration (provisional entity)
+Large B-cell lymphoma with IRF4 rearrangement (provisional entity) || Large B-cell lymphoma with IRF4 rearrangement (upgraded to distinct entity) || Large B-cell lymphoma with IRF4 rearrangement (upgraded to a distinct entity)
+Nodular lymphocyte predominant Hodgkin lymphoma (not included in this category; see Hodgkin lymphoma) || Nodular lymphocyte predominant Hodgkin lymphoma (not included in this category; see Hodgkin lymphoma) || Nodular lymphocyte predominant B-cell lymphoma
+T cell/histiocyte-rich large B-cell lymphoma || T-cell/histiocyte-rich large B-cell lymphoma || T cell/histiocyte-rich large B-cell lymphoma
+Primary large B-cell lymphoma of immune-privileged sites
+- Primary diffuse large B-cell lymphoma of CNS || - Primary large B-cell lymphoma of CNS || - Primary diffuse large B-cell lymphoma of CNS
+- Not considered as an entity || - Primary large B-cell lymphoma of testis (new entity) || - Primary diffuse large B-cell lymphoma of testis (new entity)
+- Reported in primary diffuse large B-cell lymphoma of CNS || - Primary large B-cell lymphoma of vitreoretina || - Included in primary diffuse large B-cell lymphoma of CNS
+Primary cutaneous diffuse large B-cell lymphoma, leg type || Primary cutaneous diffuse large B-cell lymphoma, leg type || Primary cutaneous diffuse large B-cell lymphoma, leg type
+Intravascular large B-cell lymphoma || Intravascular large B-cell lymphoma || Intravascular large B-cell lymphoma
+Not included as an entity || Fluid overload-associated large B-cell lymphoma (new entity) || HHV8 and EBV-negative primary effusion-based lymphoma (provisional entity)
+Epstein-Barr virus-positive mucocutaneous ulcer (provisional entity) || Epstein-Barr virus-positive mucocutaneous ulcer (not included in this category; see lymphoid proliferations and lymphomas associated with immune deficiency and dysregulation) || Epstein-Barr virus-positive mucocutaneous ulcer (upgraded to distinct entity)
+EBV-positive diffuse large B-cell lymphoma, NOS || EBV-positive diffuse large B-cell lymphoma || EBV-positive diffuse large B-cell lymphoma, NOS
+Diffuse large B-cell lymphoma associated with chronic inflammation || Diffuse large B-cell lymphoma associated with chronic inflammation || Diffuse large B-cell lymphoma associated with chronic inflammation
+Fibrin-associated large B-cell lymphoma (subtype of DLBCL associated with chronic inflammation) || Fibrin-associated large B-cell lymphoma (new entity) || Fibrin-associated large B-cell lymphoma (subtype of DLBCL associated with chronic inflammation)
+Lymphomatoid granulomatosis || Lymphomatoid granulomatosis || Lymphomatoid granulomatosis
+Not included as an entity || Described in Lymphoid proliferations/lymphomas associated with immune deficiency and dysregulation (not considered as an entity) || EBV positive polymohrphic B cell lymphoproliferative disorder, NOS (provisional entity)
+ALK-positive large B-cell lymphoma || ALK-positive large B-cell lymphoma || ALK-positive large B-cell lymphoma
+Plasmablastic lymphoma || Plasmablastic lymphoma || Plasmablastic lymphoma
+High grade B-cell lymphoma, with MYC and BCL2 and/or BCL6 rearrangements || Diffuse large B-cell lymphoma/High grade B-cell lymphoma with MYC and BCL2 rearrangements || High grade B-cell lymphoma with MYC and BCL2 rearrangements
+Not included as an entity || Not included as an entity || High grade B-cell lymphoma with MYC and BCL6 rearrangements (provisional entity)
+High-grade B-cell lymphoma, NOS || High-grade B-cell lymphoma, NOS || High-grade B-cell lymphoma, NOS
+Primary mediastinal B-cell lymphoma || Primary mediastinal B-cell lymphoma || Primary mediastinal B-cell lymphoma
+B-cell lymphoma, unclassifiable, with features intermediate between DLBCL and Classic Hodgkin lymphoma || Mediastinal gray zone lymphoma || Mediastinal gray zone lymphoma
+KSHV/HHV8-associated B-cell lymphoid proliferations and lymphomas
+Multicentric Castleman disease || KSHV/HHV8 Multicentric Castleman disease (Not included in this category; see lymphoid proliferations and lymphomas associated with immune deficiency and dysregulation) || Multicentric Castleman disease
+HHV8-positive germinotropic lymphoproliferative disorder || KSHV/HHV8-positive germinotropic lymphoproliferative disorder || HHV8-positive germinotropic lymphoproliferative disorder
+HHV8-positive diffuse large B-cell lymphoma, NOS || KSHV/HHV8-positive diffuse large B-cell lymphoma || HHV8-positive diffuse large B-cell lymphoma, NOS
+Primary effusion lymphoma || Primary effusion lymphoma || Primary effusion lymphoma
+Burkitt lymphoma
+Burkitt lymphoma || Burkitt lymphoma (emphasis is given in distinguishing EBV+ and EBV- cases) || Burkitt lymphoma
+Hodgkin lymphoma
+Classic Hodgkin lymphoma || Classic Hodgkin lymphoma (subtypes maintained as in 4th WHO edition) || Classic Hodgkin lymphoma (subtypes maintained as in 4th WHO edition)
+Nodular lymphocyte predominant Hodgkin lymphoma || Nodular lymphocyte predominant Hodgkin lymphoma || Nodular lymphocyte predominant B-cell lymphoma (not included in this category; see large B-cell lymphomas)
+Lymphoid proliferations and lymphomas associated with immune deficiency and dysregulation
+Post-transplant || Post-transplant, HIV, Iatrogenic/autoimmune, inborn errors of immunity || Post-transplant
+Non-destructive forms distincted in: || Hyperplasia arising in immune deficiency/dysregulation distincted in: || Non-destructive forms distincted in:
+- Plasmacytic hyperplasia || - Plasma-cell hyperplasia || - Plasmacytic hyperplasia
+- Infectious mononucleosis || - Mononucleosis-like hyperplasia || - Infectious mononucleosis
+- Florid follicular hyperplasia || - Follicular hyperplasia || - Florid follicular hyperplasia
+Multicentric Castleman disease (not included in this category; see HHV8-associated-lymphoproliferative disorders) || KSHV/HHV8 Multicentric Castleman disease (also included in tumor-like lesion with B cell predominance) || Multicentric Castleman disease (not included in this category; see HHV8-associated-lymphoproliferative disorders)
+Polymorphic || Polymorphic LPD arising in immune deficiency/dysregulation || Polymorphic
+Epstein-Barr virus-positive mucocutaneous ulcer (not included in this category; see large B-cell lymphoma) || Epstein-Barr virus-positive mucocutaneous ulcer || Epstein-Barr virus-positive mucocutaneous ulcer (not included in this category; see large B-cell lymphoma)
+Monomorphic B and T cell neoplasms, cHL || Lymphomas arising in immune deficiency/dysregulation || Monomorphic B and T cell neoplasms, cHL
+Lymphomas associated with HIV infection
+Other iatrogenic immunodeficiency-associated LPDs || Other iatrogenic immunodeficiency-associated LPDs
+Lymphoproliferative disease associated with primary immune disorders || In born error of immunity-associated lymphoid proliferations and lymphomas
+Plasma cell neoplasms and other diseases with paraproteins
+Monoclonal gammopathies
+IgM MGUS (Not included in this category; see lymphoplasmacytic lymphoma and IgM MGUS) || IgM MGUS || IgM MGUS (Not included in this category; see lymphoplasmacytic lymphoma and IgM MGUS)
+Non-IgM MGUS || Non-IgM MGUS || Non-IgM MGUS
+Not considered as an entity || Cold agglutinin disease (see lymphoplasmacytic lymphoma) || Cold agglutinin disease (Not included in this category; see lymphoplasmacytic lymphoma)
+Not considered as an entity || Monoclonal gammopathy of renal significant || Not considered as an entity
+Heavy chain disease || Heavy chain disease || Heavy chain disease
+- Mu heavy chain disease || - Mu heavy chain disease || - Mu heavy chain disease
+- Gamma heavy chain disease || - Gamma heavy chain disease || - Gamma heavy chain disease
+- Alpha heavy chain disease || - Alpha heavy chain disease || - Alpha heavy chain disease
+Plasma cell myeloma || Plasma cell myeloma/Multiple myeloma || Multiple myeloma (plasma cell myeloma)
+- Not considered as an entity || - Not considered as an entity || - Multiple myeloma, NOS
+- Not considered as an entity || - Not considered as an entity || - Multiple Myeloma with recurrent cytogenetic abnormality
+- Not considered as an entity || - Not considered as an entity || - Multiple myeloma with CCND family translocation
+- Not considered as an entity || - Not considered as an entity || - Multiple myeloma with MAF family translocation
+- Not considered as an entity || - Not considered as an entity || - Multiple myeloma with NSD2 translocation
+- Not considered as an entity || - Not considered as an entity || - Multiple myeloma with hyperdiploidy
+Solitary plasmacytoma of bone || Plasmacytoma (solitary plasmacytoma of bone, extraosseous plasmacytoma) || Solitary plasmacytoma of bone
+Extraosseous plasmacytoma || Extraosseous plasmacytoma
+Monoclonal immunoglobulin deposition disease || Disease with monoclonal immunoglobulin deposition || Monoclonal immunoglobulin deposition disease
+- Primary amyloidosis || - Immunoglobulin-related (AL) amyloidosis || - Ig light chain amyloidosis (AL)
+- Not considered || - Not considered || - Localized AL amyloidosis
+- Light chain and heavy chain deposition disease || - Monoclonal immunoglobulin deposition disease || - Light chain and heavy chain deposition disease
+Plasma cell neoplasms with associated paraneoplastic syndrome || Plasma cell neoplasm with associated paraneoplastic syndrome || Plasma cell neoplasms with associated paraneoplastic syndrome
+- POEMS syndrome || - POEMS syndrome || - POEMS syndrome
+- TEMPI syndrome (provisional entity) || - TEMPI syndrome (upgraded to distinct entity) || - TEMPI syndrome
+- Not considered as an entity || - AESOP syndrome (new entity) || - Not considered as an entity
+
+====== Table 2 | Features of mediastinal gray zone lymphoma compared to cHL and primary mediastinal large B-cell lymphoma.
+Classical Hodgkin lymphoma (cHL) || Primary mediastinal large B-cell lymphoma (PMLBCL) || Mediastinal gray zone lymphoma (MGZL)
+Clinical features || • Bimodal age distribution• Slight female predominance in nodular sclerosis• Frequent mediastinal involvement in nodular sclerosis• Most cases in stage I/II, in nodular sclerosis || • Young adults with female predominance (2:1)• Bulky mediastinal presentation (about 50%)• Rare involvement at unusual sites (kidneys, adrenals, CNS) || • Young adults with slight male predominance• Frequent mediastinal involvement with bulky disease• Primary extra-mediastinal presentation is better classified as DLBCL, NOS
+Morphology || • Infrequent H-RS cells embedded in the typical cellular background (lymphocytes, eosinophils, histiocytes, plasma cells)• Collagen bands delimiting cellular nodules in nodular sclerosis• Syncytial variant of nodular sclerosis (rich in H-RS cells) || • Medium to large tumor cells with clear cytoplasm• Increase of reticular fibrosis leading to “compartmental” growth of tumor cells• Occasional H-RS like cells || • About 70% of cases shows a “cHL like morphology” resembling nodular sclerosis• About 30% mimic PMLBCL (monomorphic proliferation of medium-large neoplastic cells, pauci-cellular inflammatory infiltrate)
+Immunophenotype || CD20− (rarely positive in a percentage or in most tumor cells), CD19−, CD79a−, CD79b−, PAX5+ (weak), CD30+ (strong), CD15+/−, MUM1/IRF4+, BCL6−, EBV −/+ || CD20+, CD19+, CD79a+, CD79b+, PAX5+, BCL6+/−, CD30+ (weak/partial expression), CD23+ (>50%), MUM1/IRF4+/−, EBV− || Uniform and strong expression of >1 B-cell marker (CD20, CD19, CD79a, CD79b), PAX5+ (strong), CD30+, MUM1/IRF4+, BCL6+, EBV− (rarely positive)
+Genetics and molecular features || • JAK/STAT and NF-kB activation• Mutations in NF-kB inhibitors (TNFAIP3, NFKBIE, NFKB1A)• CN gains of REL, JAK2 and PD-L1/2 (9p24 amplification)• Mutations of JAK1/3, STAT3/5B/6, SOCS1• CIITA translocation || • JAK/STAT, NF-kB activation• CN gains of REL, PD-L1/2 and JAK2 (amplifications of 2p16 and 9p24)• Loss of TNFAIP3, NFKBIE, EZH2, IL4R, GNA13• STAT6 mutations || • JAK/STAT and NF-kB activation• CN gains of REL, PD-L1/2 and JAK2• Mutations in SOCS1, TNFAIP3, NFKBIE, GNA13, XPO1 and B2M with loss of MHC-1 and MHC-2 expression• Lack of BCL2 and BCL6 translocations
+

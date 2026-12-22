@@ -1,0 +1,32 @@
+# Open Lymphoma open question OQ-008. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-008
+slug: mcl-tp53-chemo-free
+status: open
+lineage: B
+subtypes:
+  - mantle-cell-lymphoma
+question: Do people whose mantle cell lymphoma carries a broken TP53 gene do better without chemotherapy?
+field_terms: Whether chemotherapy-free targeted combinations improve outcomes over chemoimmunotherapy in
+  TP53-mutated mantle cell lymphoma.
+why_it_matters: Mantle cell lymphoma with a TP53 mutation is linked to poor survival after standard chemotherapy
+  with an antibody. Whether combinations of targeted medicines do better is not settled.
+evidence_so_far:
+  summary: A 2025 study reported a chemotherapy-free combination of zanubrutinib, obinutuzumab and venetoclax in
+    TP53-mutated mantle cell lymphoma, and separate 2025 work described outcomes for TP53-mutated disease.
+    Comparative evidence across strategies is still thin.
+  sources:
+    - mcl-tp53-zanu-2025
+    - mcl-tp53-outcomes-2025
+    - mcl-ctdna-2025
+testable_with:
+  clinicaltrials: ClinicalTrials.gov API v2, interventional mantle cell lymphoma trials, split by whether the
+    regimen contains cytotoxic chemotherapy and whether TP53 status is in eligibility
+  cbioportal_studies:
+    - mcl_idibips_2013
+  how: Build a current map of which mantle cell trials stratify by TP53, then track how that share changes year
+    on year.
+difficulty: student
+needs:
+  - a browser
+  - a spreadsheet

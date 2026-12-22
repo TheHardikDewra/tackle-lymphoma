@@ -1,0 +1,96 @@
+# Open Lymphoma atlas: Diffuse large B-cell lymphoma/high grade B-cell lymphoma with MYC and BCL2 rearrangements
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: dlbcl-hgbl-myc-bcl2
+depth: full
+names:
+  who_haem5: Diffuse large B-cell lymphoma/high grade B-cell lymphoma with MYC and BCL2 rearrangements
+  icc_2022: High grade B-cell lymphoma with MYC and BCL2 rearrangements
+  short: DLBCL/HGBL-MYC/BCL2
+  also_called:
+    - double-hit lymphoma
+classification:
+  lineage: B
+  family: Large B-cell lymphomas
+  new_in_haem5: false
+  who_vs_icc:
+    text: WHO-HAEM5 leaves out cases with MYC and BCL6 rearrangements and files them as DLBCL NOS or HGBL NOS by
+      how they look. The ICC keeps MYC plus BCL6 cases as a provisional entity.
+    sources:
+      - who-haem5
+      - cmp-bcell-who-icc
+summary:
+  text: Large B-cell lymphoma carrying both MYC and BCL2 rearrangements. WHO-HAEM5 treats these cases as one
+    uniform entity with a germinal-centre expression profile and a close link to follicular lymphoma.
+  sources:
+    - who-haem5
+genetics:
+  - alteration: MYC and BCL2 rearrangements
+    kind: fusion
+    genes:
+      - MYC
+      - BCL2
+    text: Both rearrangements are required. Large, intermediate or blastoid cells all qualify, and the cell-shape
+      label is kept next to the genetic one.
+    sources:
+      - who-haem5
+  - alteration: MHG and DHITsig expression signatures
+    kind: signature
+    text: Expression signatures called MHG and DHITsig mark these cases and overlap with Burkitt lymphoma.
+    sources:
+      - who-haem5
+diagnosis:
+  facts:
+    - text: MYC and BCL2 rearrangements point to a poorer prognosis in large B-cell lymphoma.
+      sources:
+        - eha-lbcl-2025
+treatment:
+  guidelines:
+    - body: EHA
+      title: "Large B-cell lymphoma (LBCL): EHA Clinical Practice Guidelines"
+      year: 2025
+      sources:
+        - eha-lbcl-2025
+    - body: BSH
+      title: The management of newly diagnosed large B-cell lymphoma
+      year: 2024
+      sources:
+        - bsh-lbcl-newly-2024
+    - body: NCCN
+      title: B-Cell Lymphomas, Version 4.2026
+      year: 2026
+      sources:
+        - nccn-bcell-2026
+trials:
+  registry_key: high-grade-bcl-myc-bcl2
+  note: No MeSH term exists. The phrase search for high-grade B-cell lymphoma also catches HGBL NOS.
+datasets:
+  cbioportal:
+    - mbn_sfu_2023
+    - mbn_mdacc_2013
+  geo:
+    - GSE117556
+  civic:
+    - 3472
+open_questions:
+  - OQ-003
+  - OQ-009
+patient_resources:
+  - name: "Lymphoma Action (UK charity): double-hit and triple-hit lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/grey-zone-lymphoma-double-hit-lymphoma-triple-hit-lymphoma-and
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence for this entity alone
+    how: Use the published subtype tables, or a population registry paper from 2022 or later that applies the
+      WHO-HAEM5 definition.
+    issue: GFI-001
+  - what: How often published series report the MYC plus BCL6 group separately
+    how: Survey series from 2023 to 2026 and count which ones report MYC plus BCL6 cases on their own. Cite each
+      paper.
+review:
+  status: draft
+  last_checked: 2026-12-21

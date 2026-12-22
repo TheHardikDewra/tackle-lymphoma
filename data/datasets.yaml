@@ -1,0 +1,508 @@
+# Open Lymphoma dataset registry. One entry per public dataset id used anywhere in this repo.
+# Add an id here first, then use it in a subtype or question file. Licence of this file: CC BY 4.0.
+about: Every public dataset id this repo points to, with its size on the day it was checked. scripts/validate.mjs
+  --links re-checks each id against its own API (cBioPortal, GDC, GEO). Sizes change; the date says when they were true.
+verified: 2026-12-22
+cbioportal:
+  - id: dlbcl_duke_2017
+    size: 1001
+    unit: samples
+    what: "Diffuse large B-cell lymphoma, Duke (Cell 2017): exome sequencing, 150 driver genes reported"
+    paper: reddy-2017
+    subtypes:
+      - dlbcl-nos
+    url: https://www.cbioportal.org/study/summary?id=dlbcl_duke_2017
+  - id: cll_broad_2022
+    size: 1154
+    unit: samples
+    what: Chronic lymphocytic leukaemia, Broad (Nature Genetics 2022)
+    subtypes:
+      - cll-sll
+    url: https://www.cbioportal.org/study/summary?id=cll_broad_2022
+  - id: bll_target_gdc
+    size: 989
+    unit: samples
+    what: B-lymphoblastic leukaemia/lymphoma, TARGET (GDC 2025)
+    subtypes:
+      - b-all-nos
+    url: https://www.cbioportal.org/study/summary?id=bll_target_gdc
+  - id: mbn_mdacc_2013
+    size: 760
+    unit: samples
+    what: "Mature B-cell malignancies, MD Anderson: 380-gene panel across DLBCL, FL, MCL, Burkitt, CLL/SLL and MZL"
+    paper: mdacc-mbn-preprint
+    subtypes:
+      - dlbcl-nos
+      - follicular-lymphoma
+      - mantle-cell-lymphoma
+      - burkitt-lymphoma
+      - cll-sll
+      - malt-lymphoma
+      - nodal-marginal-zone-lymphoma
+      - splenic-marginal-zone-lymphoma
+      - dlbcl-hgbl-myc-bcl2
+      - hgbl-nos
+    url: https://www.cbioportal.org/study/summary?id=mbn_mdacc_2013
+  - id: cll_iuopa_2015
+    size: 506
+    unit: samples
+    what: Chronic lymphocytic leukaemia, IUOPA (Nature 2015)
+    subtypes:
+      - cll-sll
+    url: https://www.cbioportal.org/study/summary?id=cll_iuopa_2015
+  - id: cll_broad_2015
+    size: 537
+    unit: samples
+    what: "Chronic lymphocytic leukaemia, Broad (Nature 2015): mutations and their evolution in progression and relapse"
+    subtypes:
+      - cll-sll
+    url: https://www.cbioportal.org/study/summary?id=cll_broad_2015
+  - id: mbn_msk_2024
+    size: 396
+    unit: samples
+    what: "Diffuse large B-cell lymphoma, MSK (Haematologica 2024): 400-gene clinical panel, LymphGen validation"
+    paper: lymphgen-validation-2024
+    subtypes:
+      - dlbcl-nos
+    url: https://www.cbioportal.org/study/summary?id=mbn_msk_2024
+  - id: mbn_sfu_2023
+    size: 297
+    unit: samples
+    what: Burkitt lymphoma and DLBCL whole genomes, Simon Fraser University (Blood 2023)
+    paper: burkitt-subgroups-2023
+    subtypes:
+      - burkitt-lymphoma
+      - dlbcl-nos
+    url: https://www.cbioportal.org/study/summary?id=mbn_sfu_2023
+  - id: lcll_broad_2013
+    size: 160
+    unit: samples
+    what: Chronic lymphocytic leukaemia, Broad (Cell 2013)
+    subtypes:
+      - cll-sll
+    url: https://www.cbioportal.org/study/summary?id=lcll_broad_2013
+  - id: dlbcl_dfci_2018
+    size: 135
+    unit: samples
+    what: "Diffuse large B-cell lymphoma, DFCI (Nature Medicine 2018): exome, genetic clusters C1 to C5"
+    paper: chapuy-2018
+    subtypes:
+      - dlbcl-nos
+    url: https://www.cbioportal.org/study/summary?id=dlbcl_dfci_2018
+  - id: cllsll_icgc_2011
+    size: 105
+    unit: samples
+    what: CLL/SLL, ICGC (Nature Genetics 2011)
+    subtypes:
+      - cll-sll
+    url: https://www.cbioportal.org/study/summary?id=cllsll_icgc_2011
+  - id: pcnsl_msk_2024
+    size: 86
+    unit: samples
+    what: "Primary CNS lymphoma, MSK (Clinical Cancer Research 2024): targeted sequencing from an ibrutinib study"
+    paper: pcnsl-ibrutinib-2024
+    subtypes:
+      - primary-large-b-cell-lymphoma-immune-privileged-sites
+    url: https://www.cbioportal.org/study/summary?id=pcnsl_msk_2024
+  - id: chl_sccc_2023
+    size: 61
+    unit: samples
+    what: Classic Hodgkin lymphoma, 36 exomes and 25 genomes (Blood 2023)
+    paper: chl-wgs-2023
+    subtypes:
+      - classic-hodgkin-lymphoma
+    url: https://www.cbioportal.org/study/summary?id=chl_sccc_2023
+  - id: nhl_bcgsc_2013
+    size: 53
+    unit: samples
+    what: Non-Hodgkin lymphoma (DLBCL, ABC and GCB), BCGSC (Blood 2013)
+    subtypes:
+      - dlbcl-nos
+      - follicular-lymphoma
+    url: https://www.cbioportal.org/study/summary?id=nhl_bcgsc_2013
+  - id: dlbc_tcga_pan_can_atlas_2018
+    size: 48
+    unit: samples
+    what: Diffuse large B-cell lymphoma, TCGA PanCancer Atlas
+    subtypes:
+      - dlbcl-nos
+    url: https://www.cbioportal.org/study/summary?id=dlbc_tcga_pan_can_atlas_2018
+  - id: dlbclnos_tcga_gdc
+    size: 48
+    unit: samples
+    what: Diffuse large B-cell lymphoma NOS, TCGA (GDC 2025)
+    subtypes:
+      - dlbcl-nos
+    url: https://www.cbioportal.org/study/summary?id=dlbclnos_tcga_gdc
+  - id: ctcl_columbia_2015
+    size: 43
+    unit: samples
+    what: "Cutaneous T-cell lymphoma, Columbia (Nature Genetics 2015). The paper describes 42 people (25 Sezary syndrome, 17
+      other types); cBioPortal lists 43 samples"
+    paper: ctcl-mutations-2015
+    subtypes:
+      - mycosis-fungoides
+      - sezary-syndrome
+    url: https://www.cbioportal.org/study/summary?id=ctcl_columbia_2015
+  - id: lymphoma_cellline_msk_2020
+    size: 34
+    unit: samples
+    what: Lymphoma cell lines, MSK (Blood 2020)
+    subtypes:
+      - dlbcl-nos
+    url: https://www.cbioportal.org/study/summary?id=lymphoma_cellline_msk_2020
+  - id: mcl_idibips_2013
+    size: 29
+    unit: samples
+    what: Mantle cell lymphoma exomes, IDIBIPS (PNAS 2013)
+    subtypes:
+      - mantle-cell-lymphoma
+    url: https://www.cbioportal.org/study/summary?id=mcl_idibips_2013
+  - id: cllsll_msk_2026
+    size: 21
+    unit: samples
+    what: CLL/SLL, MSK (2026)
+    subtypes:
+      - cll-sll
+    url: https://www.cbioportal.org/study/summary?id=cllsll_msk_2026
+  - id: pcnsl_mayo_2015
+    size: 19
+    unit: samples
+    what: Primary CNS lymphoma, Mayo (Clinical Cancer Research 2015)
+    subtypes:
+      - primary-large-b-cell-lymphoma-immune-privileged-sites
+    url: https://www.cbioportal.org/study/summary?id=pcnsl_mayo_2015
+gdc:
+  - id: NCICCR-DLBCL
+    size: 489
+    unit: cases
+    what: Genomic variation in diffuse large B-cell lymphomas (NCI, the Schmitz 2018 cohort). Mutation calls are controlled
+      access.
+    subtypes:
+      - dlbcl-nos
+    url: https://portal.gdc.cancer.gov/projects/NCICCR-DLBCL
+  - id: CGCI-BLGSP
+    size: 324
+    unit: cases
+    what: Burkitt Lymphoma Genome Sequencing Project
+    subtypes:
+      - burkitt-lymphoma
+    url: https://portal.gdc.cancer.gov/projects/CGCI-BLGSP
+  - id: CGCI-HTMCP-DLBCL
+    size: 70
+    unit: cases
+    what: HIV-positive diffuse large B-cell lymphoma, molecular characterisation
+    subtypes:
+      - dlbcl-nos
+    url: https://portal.gdc.cancer.gov/projects/CGCI-HTMCP-DLBCL
+  - id: RC-PTCL
+    size: 58
+    unit: cases
+    what: Refractory peripheral T-cell lymphoma
+    subtypes:
+      - ptcl-nos
+    url: https://portal.gdc.cancer.gov/projects/RC-PTCL
+  - id: TCGA-DLBC
+    size: 58
+    unit: cases
+    what: TCGA diffuse large B-cell lymphoma
+    subtypes:
+      - dlbcl-nos
+    url: https://portal.gdc.cancer.gov/projects/TCGA-DLBC
+  - id: CTSP-DLBCL1
+    size: 45
+    unit: cases
+    what: CALGB 50303 diffuse large B-cell lymphoma
+    subtypes:
+      - dlbcl-nos
+    url: https://portal.gdc.cancer.gov/projects/CTSP-DLBCL1
+geo:
+  - id: GSE181063
+    size: 1310
+    unit: samples
+    what: "Large DLBCL expression cohort on paraffin tissue (PMIDs 32187361, 30408148)"
+    paper: lacy-2020-hmrn
+    subtypes:
+      - dlbcl-nos
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181063
+  - id: GSE117556
+    size: 928
+    unit: samples
+    what: "Molecular definition of high-grade B-cell lymphoma, expression"
+    subtypes:
+      - dlbcl-nos
+      - dlbcl-hgbl-myc-bcl2
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117556
+  - id: GSE31312
+    size: 498
+    unit: samples
+    what: "DLBCL immunophenotypic algorithm cohort, expression"
+    subtypes:
+      - dlbcl-nos
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31312
+  - id: GSE10846
+    size: 420
+    unit: samples
+    what: "DLBCL survival prediction after CHOP and R-CHOP, expression"
+    subtypes:
+      - dlbcl-nos
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10846
+  - id: GSE132929
+    size: 290
+    unit: samples
+    what: "B-cell lymphoma expression, matched to 380-gene sequencing: 95 DLBCL, 65 follicular, 59 Burkitt, 43
+      mantle cell, 23 marginal zone (site not recorded) and 5 other high-grade"
+    paper: mdacc-mbn-preprint
+    subtypes:
+      - dlbcl-nos
+      - follicular-lymphoma
+      - burkitt-lymphoma
+      - mantle-cell-lymphoma
+      - malt-lymphoma
+      - nodal-marginal-zone-lymphoma
+      - splenic-marginal-zone-lymphoma
+      - hgbl-nos
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132929
+  - id: GSE61578
+    size: 260
+    unit: samples
+    what: "Expression and copy number for lymphoma of the brain (38 samples), testis (13) and mediastinum (20),
+      with DLBCL samples for comparison"
+    paper: geo-privileged-2016
+    subtypes:
+      - primary-large-b-cell-lymphoma-immune-privileged-sites
+      - pmbcl
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61578
+  - id: GSE87371
+    size: 223
+    unit: samples
+    what: "DLBCL expression from LYSA trials with outcome, IPI and cell of origin: 85 GCB, 83 ABC, 20 primary
+      mediastinal, 35 other"
+    subtypes:
+      - dlbcl-nos
+      - pmbcl
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87371
+  - id: GSE58445
+    size: 193
+    unit: samples
+    what: "Peripheral T-cell lymphoma prognostic subgroups, expression with follow-up. The GEO record does not
+      split the types"
+    paper: iqbal-2014-ptcl-gep
+    subtypes:
+      - ptcl-nos
+      - ntfhl-angioimmunoblastic
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58445
+  - id: GSE19069
+    size: 147
+    unit: samples
+    what: "T-cell lymphoma signatures, expression: PTCL NOS, angioimmunoblastic, ALK-positive and ALK-negative
+      ALCL and adult T-cell leukaemia/lymphoma, with normal T cells and cell lines"
+    subtypes:
+      - ptcl-nos
+      - ntfhl-angioimmunoblastic
+      - alcl-alk-positive
+      - alcl-alk-negative
+      - atll
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19069
+  - id: GSE98588
+    size: 137
+    unit: samples
+    what: "DLBCL, the expression data matching the DFCI 2018 cohort"
+    paper: chapuy-2018
+    subtypes:
+      - dlbcl-nos
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98588
+  - id: GSE119214
+    size: 137
+    unit: samples
+    what: "Follicular lymphoma expression with outcome, m7-FLIPI and a gene score for 137 people. It does not
+      record grade"
+    paper: fl-gep-risk-2019
+    subtypes:
+      - follicular-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119214
+  - id: GSE32018
+    size: 127
+    unit: samples
+    what: "B-cell lymphoma expression: 24 mantle cell, 23 follicular, 22 DLBCL, 17 CLL, 15 MALT and 13 nodal
+      marginal zone, with 13 normal samples"
+    subtypes:
+      - mantle-cell-lymphoma
+      - follicular-lymphoma
+      - dlbcl-nos
+      - cll-sll
+      - malt-lymphoma
+      - nodal-marginal-zone-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32018
+  - id: GSE134511
+    size: 120
+    unit: samples
+    what: "Primary mediastinal large B-cell lymphoma, expression of 120 tumours, studied with their mutations"
+    paper: geo-pmbcl-2019
+    subtypes:
+      - pmbcl
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134511
+  - id: GSE171739
+    size: 105
+    unit: samples
+    what: "Waldenstrom macroglobulinaemia and IgM MGUS, expression of sorted B cells and plasma cells from bone
+      marrow"
+    paper: geo-wm-mgus-2021
+    subtypes:
+      - lymphoplasmacytic-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171739
+  - id: GSE325315
+    size: 91
+    unit: samples
+    what: "Large B-cell lymphoma, cell-free RNA in blood plasma around CAR T-cell therapy, labelled by response
+      (64 responders, 27 not)"
+    subtypes:
+      - dlbcl-nos
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325315
+  - id: GSE328647
+    size: 88
+    unit: samples
+    what: "DNA methylation of extranodal NK/T-cell lymphoma (43 samples) and nodal EBV-positive T/NK-cell
+      lymphoma (12), with controls"
+    paper: geo-enktl-methyl-2026
+    subtypes:
+      - enktl
+      - ebv-positive-nodal-t-nk-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE328647
+  - id: GSE275677
+    size: 68
+    unit: samples
+    what: "Early mycosis fungoides, expression of tissue layers from people whose disease did or did not
+      progress"
+    paper: geo-mf-runx2-2024
+    subtypes:
+      - mycosis-fungoides
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275677
+  - id: GSE12453
+    size: 67
+    unit: samples
+    what: "Hodgkin cells cut out under the microscope: NLPHL and classic Hodgkin lymphoma against other B-cell
+      lymphomas and normal B cells, expression"
+    paper: geo-nlphl-2008
+    subtypes:
+      - nlphl
+      - classic-hodgkin-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE12453
+  - id: GSE146814
+    size: 65
+    unit: samples
+    what: "Mantle cell (43) and marginal zone lymphoma (15 nodal, 6 extranodal, 1 splenic), expression"
+    paper: geo-mcl-mzl-2020
+    subtypes:
+      - mantle-cell-lymphoma
+      - nodal-marginal-zone-lymphoma
+      - malt-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146814
+  - id: GSE267097
+    size: 49
+    unit: samples
+    what: "Single-cell RNA of blood taken before CAR T-cell therapy for DLBCL"
+    paper: geo-cart-blood-2025
+    subtypes:
+      - dlbcl-nos
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267097
+  - id: GSE272226
+    size: 48
+    unit: samples
+    what: "Mycosis fungoides skin samples at diagnosis and follow-up, RNA sequencing"
+    paper: geo-mf-clusters-2025
+    subtypes:
+      - mycosis-fungoides
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272226
+  - id: GSE19067
+    size: 44
+    unit: samples
+    what: "Extranodal NK/T-cell lymphoma (21 tumours), with other T-cell tumours and cell lines, expression"
+    paper: geo-enktl-2011
+    subtypes:
+      - enktl
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19067
+  - id: GSE81183
+    size: 42
+    unit: samples
+    what: "Transformed follicular lymphoma, expression of 42 tumours"
+    paper: geo-tfl-copy-number-2017
+    subtypes:
+      - transformation-of-indolent-b-cell-lymphoma
+      - follicular-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81183
+  - id: GSE302772
+    size: 40
+    unit: samples
+    what: "Sezary cells from blood over time, RNA sequencing, with 3 healthy controls"
+    paper: geo-sezary-rna-2025
+    subtypes:
+      - sezary-syndrome
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE302772
+  - id: GSE303548
+    size: 36
+    unit: samples
+    what: "Lymph nodes with follicular lymphoma (7), transformed follicular lymphoma (12) and DLBCL (17), RNA
+      sequencing"
+    paper: geo-fl-transform-2026
+    subtypes:
+      - transformation-of-indolent-b-cell-lymphoma
+      - follicular-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE303548
+  - id: GSE47044
+    size: 35
+    unit: samples
+    what: "NLPHL (19 samples) against T-cell/histiocyte-rich large B-cell lymphoma (11), tumour cells cut out
+      under the microscope, expression"
+    paper: geo-nlphl-thrlbcl-2013
+    subtypes:
+      - nlphl
+      - thrlbcl
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE47044
+  - id: GSE65135
+    size: 28
+    unit: samples
+    what: "A test set for estimating cell types from bulk tissue: 14 follicular lymphoma biopsies with cell
+      counts, blood from 3 patients and normal tonsil cells"
+    subtypes:
+      - follicular-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65135
+  - id: GSE35426
+    size: 24
+    unit: samples
+    what: "Splenic marginal zone lymphoma (14), with follicular (5) and mantle cell lymphoma (5), expression"
+    paper: geo-smzl-7q-2012
+    subtypes:
+      - splenic-marginal-zone-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE35426
+  - id: GSE57944
+    size: 24
+    unit: samples
+    what: "Hepatosplenic T-cell lymphoma, expression and copy number, with normal spleen"
+    paper: geo-hstcl-2014
+    subtypes:
+      - hstcl
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57944
+  - id: GSE110081
+    size: 23
+    unit: samples
+    what: "DNA methylation of hepatosplenic T-cell lymphoma (11 malignant, 12 benign samples)"
+    paper: geo-hstcl-methyl-2019
+    subtypes:
+      - hstcl
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110081
+  - id: GSE142334
+    size: 12
+    unit: samples
+    what: "Six people with follicular lymphoma, each sampled before and after transformation, RNA sequencing"
+    paper: geo-fl-tfl-pairs-2020
+    subtypes:
+      - transformation-of-indolent-b-cell-lymphoma
+      - follicular-lymphoma
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE142334
+  - id: GSE136249
+    size: 12
+    unit: samples
+    what: "Normal tonsil centroblasts and centrocytes from healthy people. A reference, with no lymphoma in it"
+    subtypes: []
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136249

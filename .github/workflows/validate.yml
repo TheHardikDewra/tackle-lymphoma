@@ -1,0 +1,28 @@
+# Runs the Open Lymphoma validator on every pull request and on pushes to main.
+# It only runs in a public repository, so a private copy or fork spends no Actions minutes.
+# The link checker (npm run validate:links) is not here: some patient-charity sites block automated
+# requests and would fail it for no real reason. Run it by hand before a release.
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --omit=dev
+      - run: npm run validate
+      - run: npm run build

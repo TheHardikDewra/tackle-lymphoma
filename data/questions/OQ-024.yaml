@@ -1,0 +1,37 @@
+# Open Lymphoma open question OQ-024. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-024
+slug: trial-access-gap
+status: open
+lineage: all
+subtypes:
+  - classic-hodgkin-lymphoma
+  - dlbcl-nos
+  - burkitt-lymphoma
+  - enktl
+  - atll
+question: Are lymphoma trials running where lymphoma patients actually are?
+field_terms: Geographic mismatch between trial sites and disease burden for lymphoma subtypes.
+why_it_matters: If the trials sit where the disease does not, the evidence that gets made does not fit the
+  people who need it. This also decides who can ever get a new drug early.
+evidence_so_far:
+  summary: Global NHL burden estimates for 2022 show the highest case numbers in East Asia and the highest rates
+    in Northern America, with the steepest projected rises in low-HDI regions. Hodgkin treatment patterns and
+    outcome disparities in low- and middle-income countries were reported in 2025, and access problems for CAR
+    T were described in 2025.
+  sources:
+    - globocan-nhl-2022
+    - hl-lmic-2025
+    - cart-access-2025
+    - bray-2024-globocan
+testable_with:
+  clinicaltrials: ClinicalTrials.gov API v2 location fields per subtype
+  globocan: regional case numbers from globocan-nhl-2022
+  how: Compute trials per 1,000 annual cases by region and subtype, and plot the gap. Every number carries its
+    pull date.
+difficulty: researcher
+needs:
+  - python
+  - care with region definitions
+analyses:
+  - analyses/02-trial-landscape

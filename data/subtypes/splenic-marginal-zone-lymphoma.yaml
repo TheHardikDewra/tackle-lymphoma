@@ -1,0 +1,90 @@
+# Open Lymphoma atlas: Splenic marginal zone lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: splenic-marginal-zone-lymphoma
+depth: full
+names:
+  who_haem5: Splenic marginal zone lymphoma
+  icc_2022: null
+  short: Splenic MZL
+classification:
+  lineage: B
+  family: Splenic B-cell lymphomas and leukaemias
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name.
+    sources:
+      - cmp-bcell-who-icc
+summary:
+  text: A marginal zone lymphoma of the spleen. WHO-HAEM5 places it in a splenic family with hairy cell
+    leukaemia, splenic B-cell lymphoma/leukaemia with prominent nucleoli (SBLPN) and splenic diffuse red pulp
+    small B-cell lymphoma.
+  sources:
+    - who-haem5
+diagnosis:
+  facts:
+    - text: Hairy cell leukaemia carries BRAF p.V600E in at least 95% of cases, while the other splenic small B-cell
+        lymphomas usually lack BRAF mutations.
+      sources:
+        - who-haem5
+    - text: A CD200/CD180 flow cytometry intensity ratio below 0.5 favours splenic diffuse red pulp lymphoma over
+        the other splenic lymphomas.
+      sources:
+        - who-haem5
+    - text: Without a spleen specimen the bone marrow pattern helps, but WHO-HAEM5 says the distinction is often not
+        possible.
+      sources:
+        - who-haem5
+  markers:
+    - name: BRAF p.V600E
+      role: Usually absent, which helps separate it from hairy cell leukaemia
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: BSH
+      title: Guideline for the diagnosis and management of marginal zone lymphomas
+      year: 2024
+      sources:
+        - bsh-mzl-2024
+    - body: ESMO
+      title: "Marginal zone lymphomas: ESMO Clinical Practice Guidelines"
+      year: 2020
+      sources:
+        - esmo-mzl-2020
+    - body: NCCN
+      title: B-Cell Lymphomas, Version 4.2026
+      year: 2026
+      sources:
+        - nccn-bcell-2026
+trials:
+  registry_key: splenic-marginal-zone-lymphoma
+  note: No MeSH term. Phrase search.
+datasets:
+  cbioportal:
+    - mbn_mdacc_2013
+  geo:
+    - GSE132929
+    - GSE35426
+  civic:
+    - 55
+open_questions:
+  - OQ-028
+patient_resources:
+  - name: "Lymphoma Action (UK charity): splenic marginal zone lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/splenic-marginal-zone-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: US and UK incidence
+    how: Transcribe the splenic marginal zone rows from the published subtype tables.
+    issue: GFI-004
+  - what: A dedicated public dataset
+    how: Search cBioPortal, GDC and GEO for splenic marginal zone cohorts.
+    issue: GFI-037
+review:
+  status: draft
+  last_checked: 2026-12-22

@@ -1,0 +1,29 @@
+# Open Lymphoma open question OQ-026. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-026
+slug: ai-pathology-generalisation
+status: open
+lineage: all
+subtypes:
+  - dlbcl-nos
+  - follicular-lymphoma
+  - classic-hodgkin-lymphoma
+question: Do machine-learning models that read lymphoma biopsies still work on slides from a different hospital?
+field_terms: External validity of deep learning models for lymphoma histopathology and PET interpretation
+  across scanners, stains and populations.
+why_it_matters: Models that only work on the slides they were trained on are a research result, not a tool.
+  External validation is the whole difference.
+evidence_so_far:
+  summary: A 2025 systematic review covered artificial intelligence in lymphoma histopathology, and a 2024 study
+    reported deep learning for FDG-PET-CT classification in lymphoma.
+  sources:
+    - ai-histopath-review-2025
+    - pet-deep-learning-2024
+testable_with:
+  how: Audit published lymphoma AI studies for whether they report external validation, which cohorts they used
+    and whether code and weights are public. The audit itself is the contribution.
+  note: No new model needed. The gap is reporting, and that can be measured from the papers.
+difficulty: student
+needs:
+  - careful reading
+  - a spreadsheet

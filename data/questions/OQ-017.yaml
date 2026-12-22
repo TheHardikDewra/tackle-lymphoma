@@ -1,0 +1,33 @@
+# Open Lymphoma open question OQ-017. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-017
+slug: tfh-lymphoma-clonal-haematopoiesis
+status: open
+lineage: T-NK
+subtypes:
+  - ntfhl-angioimmunoblastic
+question: If the first mutations of angioimmunoblastic-type lymphoma happen in blood stem cells, can the
+  disease be caught before it starts?
+field_terms: Whether TET2 and DNMT3A mutations in haematopoietic stem cells that precede nodal TFH cell
+  lymphoma offer a window for early detection or interception.
+why_it_matters: WHO-HAEM5 describes a stepwise model where TET2 and DNMT3A mutations arise early in stem cells
+  and RHOA and IDH2 mutations arrive later in the tumour cells. Early events that sit in the blood are, in
+  principle, findable.
+evidence_so_far:
+  summary: WHO-HAEM5 sets out the stepwise acquisition model for nTFHL-AI. Clonal haematopoiesis has also been
+    studied in diffuse large B-cell lymphoma, where its clinical impact and genetic relatedness were reported
+    in 2023.
+  sources:
+    - who-haem5
+    - chip-dlbcl-2023
+testable_with:
+  geo_series:
+    - GSE58445
+  gdc_projects:
+    - RC-PTCL
+  how: Count how often published nTFHL series report paired blood and tumour sequencing at all, which measures
+    whether the question can currently be answered from existing data.
+  caveat: This one leans on controlled-access or new sampling, so the public-data step is scoping, not proof.
+difficulty: lab
+needs:
+  - access to paired samples

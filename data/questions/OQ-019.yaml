@@ -1,0 +1,29 @@
+# Open Lymphoma open question OQ-019. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-019
+slug: enktl-after-asparaginase
+status: open
+lineage: T-NK
+subtypes:
+  - enktl
+question: What should come after asparaginase-based treatment for extranodal NK/T-cell lymphoma?
+field_terms: Optimal therapy for relapsed or refractory extranodal NK/T-cell lymphoma after
+  L-asparaginase-containing regimens, and the place of PD-1 blockade.
+why_it_matters: Asparaginase-based regimens with radiotherapy improved outcomes a lot, but relapse still
+  happens and the next step is not standardised. Most of the disease burden sits in East Asia and Latin
+  America, where trial access differs.
+evidence_so_far:
+  summary: WHO-HAEM5 notes that asparaginase-based chemotherapy with radiotherapy markedly improved outcomes and
+    that checkpoint inhibition has shown promise in relapsed or refractory disease, consistent with immune
+    evasion being central to survival of the tumour cells. A 2023 review covers treatment from past to future.
+  sources:
+    - who-haem5
+    - enktl-treatment-2023
+testable_with:
+  clinicaltrials: open ENKTL trials by country and by whether they test checkpoint blockade (24 interventional
+    studies were open under the MeSH term on 21 Dec 2026)
+  how: Map the open trials against where the disease actually occurs, to show the access gap in numbers.
+difficulty: student
+needs:
+  - a browser
+  - a spreadsheet

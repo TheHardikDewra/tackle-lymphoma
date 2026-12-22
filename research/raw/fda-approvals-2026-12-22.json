@@ -1,0 +1,698 @@
+{
+ "generated": "2026-12-22",
+ "source": "openFDA Drugs@FDA API (api.fda.gov/drug/drugsfda.json)",
+ "source_url": "https://open.fda.gov/apis/drug/drugsfda/",
+ "means": "first_us_approval is the earliest approved original (NDA/BLA) submission for the active ingredient in Drugs@FDA, NOT the date the lymphoma indication was added",
+ "not_in_drugsfda": {
+  "products": [
+   "axicabtagene ciloleucel",
+   "tisagenlecleucel",
+   "lisocabtagene maraleucel",
+   "brexucabtagene autoleucel"
+  ],
+  "why": "CAR T-cell products are licensed by CBER and are listed on the FDA's Approved Cellular and Gene Therapy Products page, not in Drugs@FDA",
+  "page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products"
+ },
+ "drugs": {
+  "rituximab": {
+   "class": "anti-CD20 antibody",
+   "first_us_approval": {
+    "date": "1997-11-26",
+    "application_number": "BLA103705",
+    "sponsor": "GENENTECH",
+    "submission": "ORIG1"
+   },
+   "records_found": 6,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22rituximab%22&limit=100"
+  },
+  "obinutuzumab": {
+   "class": "anti-CD20 antibody",
+   "first_us_approval": {
+    "date": "2013-11-01",
+    "application_number": "BLA125486",
+    "sponsor": "GENENTECH",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22obinutuzumab%22&limit=100"
+  },
+  "ofatumumab": {
+   "class": "anti-CD20 antibody",
+   "first_us_approval": {
+    "date": "2009-10-26",
+    "application_number": "BLA125326",
+    "sponsor": "NOVARTIS",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22ofatumumab%22&limit=100"
+  },
+  "ibritumomab tiuxetan": {
+   "class": "anti-CD20 antibody",
+   "first_us_approval": {
+    "date": "2002-02-19",
+    "application_number": "BLA125019",
+    "sponsor": "SPECTRUM PHARMS",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22ibritumomab+tiuxetan%22&limit=100"
+  },
+  "tafasitamab": {
+   "class": "anti-CD19 antibody or conjugate",
+   "first_us_approval": {
+    "date": "2020-07-31",
+    "application_number": "BLA761163",
+    "sponsor": "MORPHOSYS US INC",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22tafasitamab%22&limit=100"
+  },
+  "loncastuximab tesirine": {
+   "class": "anti-CD19 antibody or conjugate",
+   "first_us_approval": {
+    "date": "2021-04-23",
+    "application_number": "BLA761196",
+    "sponsor": "ADC Therapeutics SA",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22loncastuximab+tesirine%22&limit=100"
+  },
+  "alemtuzumab": {
+   "class": "anti-CD52 antibody",
+   "first_us_approval": {
+    "date": "2001-05-07",
+    "application_number": "BLA103948",
+    "sponsor": "GENZYME",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22alemtuzumab%22&limit=100"
+  },
+  "siltuximab": {
+   "class": "anti-IL-6 antibody",
+   "first_us_approval": {
+    "date": "2014-04-23",
+    "application_number": "BLA125496",
+    "sponsor": "RECORDATI RARE DISEASES, INC.",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22siltuximab%22&limit=100"
+  },
+  "brentuximab vedotin": {
+   "class": "antibody-drug conjugate",
+   "first_us_approval": {
+    "date": "2011-08-19",
+    "application_number": "BLA125388",
+    "sponsor": "SEATTLE GENETICS",
+    "submission": "SUPPL6"
+   },
+   "records_found": 2,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22brentuximab+vedotin%22&limit=100"
+  },
+  "polatuzumab vedotin": {
+   "class": "antibody-drug conjugate",
+   "first_us_approval": {
+    "date": "2019-06-10",
+    "application_number": "BLA761121",
+    "sponsor": "GENENTECH",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22polatuzumab+vedotin%22&limit=100"
+  },
+  "glofitamab": {
+   "class": "bispecific antibody",
+   "first_us_approval": {
+    "date": "2023-06-15",
+    "application_number": "BLA761309",
+    "sponsor": "GENENTECH INC",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22glofitamab%22&limit=100"
+  },
+  "epcoritamab": {
+   "class": "bispecific antibody",
+   "first_us_approval": {
+    "date": "2023-05-19",
+    "application_number": "BLA761324",
+    "sponsor": "GENMAB US, INC.",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22epcoritamab%22&limit=100"
+  },
+  "mosunetuzumab": {
+   "class": "bispecific antibody",
+   "first_us_approval": {
+    "date": "2022-12-22",
+    "application_number": "BLA761263",
+    "sponsor": "GENENTECH INC",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22mosunetuzumab%22&limit=100"
+  },
+  "odronextamab": {
+   "class": "bispecific antibody",
+   "first_us_approval": null,
+   "records_found": 0,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22odronextamab%22&limit=100"
+  },
+  "axicabtagene ciloleucel": {
+   "class": "CAR T-cell therapy",
+   "first_us_approval": null,
+   "records_found": 0,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22axicabtagene+ciloleucel%22&limit=100"
+  },
+  "tisagenlecleucel": {
+   "class": "CAR T-cell therapy",
+   "first_us_approval": null,
+   "records_found": 0,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22tisagenlecleucel%22&limit=100"
+  },
+  "lisocabtagene maraleucel": {
+   "class": "CAR T-cell therapy",
+   "first_us_approval": null,
+   "records_found": 0,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22lisocabtagene+maraleucel%22&limit=100"
+  },
+  "brexucabtagene autoleucel": {
+   "class": "CAR T-cell therapy",
+   "first_us_approval": null,
+   "records_found": 0,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22brexucabtagene+autoleucel%22&limit=100"
+  },
+  "tabelecleucel": {
+   "class": "EBV-directed T-cell therapy",
+   "first_us_approval": null,
+   "records_found": 0,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22tabelecleucel%22&limit=100"
+  },
+  "ibrutinib": {
+   "class": "BTK inhibitor",
+   "first_us_approval": {
+    "date": "2013-11-13",
+    "application_number": "NDA205552",
+    "sponsor": "PHARMACYCLICS LLC",
+    "submission": "ORIG1"
+   },
+   "records_found": 11,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22ibrutinib%22&limit=100"
+  },
+  "acalabrutinib": {
+   "class": "BTK inhibitor",
+   "first_us_approval": {
+    "date": "2017-10-31",
+    "application_number": "NDA210259",
+    "sponsor": "ASTRAZENECA",
+    "submission": "ORIG1"
+   },
+   "records_found": 4,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22acalabrutinib%22&limit=100"
+  },
+  "zanubrutinib": {
+   "class": "BTK inhibitor",
+   "first_us_approval": {
+    "date": "2019-11-14",
+    "application_number": "NDA213217",
+    "sponsor": "BEONE MEDICINES USA",
+    "submission": "ORIG1"
+   },
+   "records_found": 2,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22zanubrutinib%22&limit=100"
+  },
+  "pirtobrutinib": {
+   "class": "BTK inhibitor",
+   "first_us_approval": {
+    "date": "2023-01-27",
+    "application_number": "NDA216059",
+    "sponsor": "LOXO ONCOL",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22pirtobrutinib%22&limit=100"
+  },
+  "tirabrutinib": {
+   "class": "BTK inhibitor",
+   "first_us_approval": {
+    "date": "2026-12-03",
+    "application_number": "NDA219758",
+    "sponsor": "DECIPHERA PHARMS",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22tirabrutinib%22&limit=100"
+  },
+  "venetoclax": {
+   "class": "BCL2 inhibitor",
+   "first_us_approval": {
+    "date": "2016-04-11",
+    "application_number": "NDA208573",
+    "sponsor": "ABBVIE",
+    "submission": "ORIG1"
+   },
+   "records_found": 3,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22venetoclax%22&limit=100"
+  },
+  "sonrotoclax": {
+   "class": "BCL2 inhibitor",
+   "first_us_approval": {
+    "date": "2026-05-13",
+    "application_number": "NDA220711",
+    "sponsor": "BEONE MEDICINES USA",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22sonrotoclax%22&limit=100"
+  },
+  "idelalisib": {
+   "class": "PI3K inhibitor",
+   "first_us_approval": {
+    "date": "2014-07-23",
+    "application_number": "NDA205858",
+    "sponsor": "GILEAD SCIENCES INC",
+    "submission": "ORIG1"
+   },
+   "records_found": 3,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22idelalisib%22&limit=100"
+  },
+  "duvelisib": {
+   "class": "PI3K inhibitor",
+   "first_us_approval": {
+    "date": "2018-09-24",
+    "application_number": "NDA211155",
+    "sponsor": "SECURA",
+    "submission": "ORIG2"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22duvelisib%22&limit=100"
+  },
+  "copanlisib": {
+   "class": "PI3K inhibitor",
+   "first_us_approval": {
+    "date": "2017-09-14",
+    "application_number": "NDA209936",
+    "sponsor": "BAYER HEALTHCARE",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22copanlisib%22&limit=100"
+  },
+  "umbralisib": {
+   "class": "PI3K inhibitor",
+   "first_us_approval": {
+    "date": "2021-02-05",
+    "application_number": "NDA213176",
+    "sponsor": "TG THERAPS",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22umbralisib%22&limit=100"
+  },
+  "crizotinib": {
+   "class": "ALK inhibitor",
+   "first_us_approval": {
+    "date": "2011-08-26",
+    "application_number": "NDA202570",
+    "sponsor": "PF PRISM CV",
+    "submission": "ORIG1"
+   },
+   "records_found": 2,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22crizotinib%22&limit=100"
+  },
+  "temsirolimus": {
+   "class": "mTOR inhibitor",
+   "first_us_approval": {
+    "date": "2007-05-30",
+    "application_number": "NDA022088",
+    "sponsor": "PF PRISM CV",
+    "submission": "ORIG1"
+   },
+   "records_found": 3,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22temsirolimus%22&limit=100"
+  },
+  "tazemetostat": {
+   "class": "EZH2 inhibitor",
+   "first_us_approval": {
+    "date": "2020-01-23",
+    "application_number": "NDA211723",
+    "sponsor": "EPIZYME INC",
+    "submission": "ORIG1"
+   },
+   "records_found": 2,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22tazemetostat%22&limit=100"
+  },
+  "valemetostat": {
+   "class": "EZH1/2 inhibitor",
+   "first_us_approval": null,
+   "records_found": 0,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22valemetostat%22&limit=100"
+  },
+  "pembrolizumab": {
+   "class": "checkpoint inhibitor",
+   "first_us_approval": {
+    "date": "2014-09-04",
+    "application_number": "BLA125514",
+    "sponsor": "MERCK SHARP DOHME",
+    "submission": "ORIG1"
+   },
+   "records_found": 2,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22pembrolizumab%22&limit=100"
+  },
+  "nivolumab": {
+   "class": "checkpoint inhibitor",
+   "first_us_approval": {
+    "date": "2014-12-22",
+    "application_number": "BLA125554",
+    "sponsor": "BRISTOL MYERS SQUIBB",
+    "submission": "ORIG1"
+   },
+   "records_found": 5,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22nivolumab%22&limit=100"
+  },
+  "mogamulizumab": {
+   "class": "anti-CCR4 antibody",
+   "first_us_approval": {
+    "date": "2018-08-08",
+    "application_number": "BLA761051",
+    "sponsor": "KYOWA KIRIN",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22mogamulizumab%22&limit=100"
+  },
+  "romidepsin": {
+   "class": "HDAC inhibitor",
+   "first_us_approval": {
+    "date": "2009-11-05",
+    "application_number": "NDA022393",
+    "sponsor": "BRISTOL-MYERS",
+    "submission": "ORIG1"
+   },
+   "records_found": 5,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22romidepsin%22&limit=100"
+  },
+  "belinostat": {
+   "class": "HDAC inhibitor",
+   "first_us_approval": {
+    "date": "2014-07-03",
+    "application_number": "NDA206256",
+    "sponsor": "ACROTECH BIOPHARMA",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22belinostat%22&limit=100"
+  },
+  "vorinostat": {
+   "class": "HDAC inhibitor",
+   "first_us_approval": {
+    "date": "2006-10-06",
+    "application_number": "NDA021991",
+    "sponsor": "MSD SUB MERCK",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22vorinostat%22&limit=100"
+  },
+  "bexarotene": {
+   "class": "retinoid",
+   "first_us_approval": {
+    "date": "1999-12-29",
+    "application_number": "NDA021055",
+    "sponsor": "BAUSCH",
+    "submission": "ORIG1"
+   },
+   "records_found": 11,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22bexarotene%22&limit=100"
+  },
+  "lenalidomide": {
+   "class": "immunomodulator",
+   "first_us_approval": {
+    "date": "2005-12-27",
+    "application_number": "NDA021880",
+    "sponsor": "BRISTOL MYERS SQUIBB",
+    "submission": "ORIG1"
+   },
+   "records_found": 21,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22lenalidomide%22&limit=100"
+  },
+  "selinexor": {
+   "class": "nuclear export inhibitor",
+   "first_us_approval": {
+    "date": "2019-07-03",
+    "application_number": "NDA212306",
+    "sponsor": "KARYOPHARM THERAPS",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22selinexor%22&limit=100"
+  },
+  "denileukin diftitox": {
+   "class": "IL-2 fusion toxin",
+   "first_us_approval": {
+    "date": "1999-02-05",
+    "application_number": "BLA103767",
+    "sponsor": "EISAI INC",
+    "submission": "ORIG1"
+   },
+   "records_found": 2,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22denileukin+diftitox%22&limit=100"
+  },
+  "bortezomib": {
+   "class": "proteasome inhibitor",
+   "first_us_approval": {
+    "date": "2003-05-13",
+    "application_number": "NDA021602",
+    "sponsor": "TAKEDA PHARMS USA",
+    "submission": "ORIG1"
+   },
+   "records_found": 30,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22bortezomib%22&limit=100"
+  },
+  "pralatrexate": {
+   "class": "antifolate",
+   "first_us_approval": {
+    "date": "2009-09-24",
+    "application_number": "NDA022468",
+    "sponsor": "ACROTECH BIOPHARMA",
+    "submission": "ORIG1"
+   },
+   "records_found": 3,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22pralatrexate%22&limit=100"
+  },
+  "methotrexate": {
+   "class": "antifolate",
+   "first_us_approval": {
+    "date": "1953-12-07",
+    "application_number": "NDA008085",
+    "sponsor": "STRIDES PHARMA INTL",
+    "submission": "ORIG1"
+   },
+   "records_found": 66,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22methotrexate%22&limit=100"
+  },
+  "asparaginase erwinia chrysanthemi": {
+   "class": "enzyme",
+   "first_us_approval": {
+    "date": "2021-06-30",
+    "application_number": "BLA761179",
+    "sponsor": "JAZZ PHARMS",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22asparaginase+erwinia+chrysanthemi%22&limit=100"
+  },
+  "bendamustine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "2008-03-20",
+    "application_number": "NDA022249",
+    "sponsor": "CEPHALON",
+    "submission": "ORIG1"
+   },
+   "records_found": 21,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22bendamustine%22&limit=100"
+  },
+  "bleomycin": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1973-07-31",
+    "application_number": "NDA050443",
+    "sponsor": "BRISTOL MYERS SQUIBB",
+    "submission": "ORIG1"
+   },
+   "records_found": 9,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22bleomycin%22&limit=100"
+  },
+  "carmustine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1977-03-07",
+    "application_number": "NDA017422",
+    "sponsor": "AVET LIFESCIENCES",
+    "submission": "ORIG1"
+   },
+   "records_found": 14,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22carmustine%22&limit=100"
+  },
+  "chlorambucil": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1957-03-18",
+    "application_number": "NDA010669",
+    "sponsor": "WAYLIS THERAP",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22chlorambucil%22&limit=100"
+  },
+  "cladribine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1993-02-26",
+    "application_number": "NDA020229",
+    "sponsor": "JANSSEN PHARMS",
+    "submission": "ORIG1"
+   },
+   "records_found": 8,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22cladribine%22&limit=100"
+  },
+  "cyclophosphamide": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1959-11-16",
+    "application_number": "NDA012141",
+    "sponsor": "BAXTER HLTHCARE",
+    "submission": "ORIG1"
+   },
+   "records_found": 33,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22cyclophosphamide%22&limit=100"
+  },
+  "dacarbazine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1975-05-27",
+    "application_number": "NDA017575",
+    "sponsor": "BAYER HLTHCARE",
+    "submission": "ORIG1"
+   },
+   "records_found": 10,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22dacarbazine%22&limit=100"
+  },
+  "doxorubicin": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1974-08-07",
+    "application_number": "NDA050467",
+    "sponsor": "PFIZER",
+    "submission": "ORIG1"
+   },
+   "records_found": 31,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22doxorubicin%22&limit=100"
+  },
+  "fludarabine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1991-04-18",
+    "application_number": "NDA020038",
+    "sponsor": "GENZYME CORP",
+    "submission": "ORIG1"
+   },
+   "records_found": 14,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22fludarabine%22&limit=100"
+  },
+  "lomustine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1976-08-04",
+    "application_number": "NDA017588",
+    "sponsor": "AZURITY",
+    "submission": "ORIG1"
+   },
+   "records_found": 2,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22lomustine%22&limit=100"
+  },
+  "mechlorethamine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1949-03-15",
+    "application_number": "NDA006695",
+    "sponsor": "RECORDATI RARE",
+    "submission": "ORIG1"
+   },
+   "records_found": 2,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22mechlorethamine%22&limit=100"
+  },
+  "nelarabine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "2005-10-28",
+    "application_number": "NDA021877",
+    "sponsor": "SANDOZ",
+    "submission": "ORIG1"
+   },
+   "records_found": 11,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22nelarabine%22&limit=100"
+  },
+  "pentostatin": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1991-10-11",
+    "application_number": "NDA020122",
+    "sponsor": "HOSPIRA INC",
+    "submission": "ORIG1"
+   },
+   "records_found": 3,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22pentostatin%22&limit=100"
+  },
+  "procarbazine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1969-07-22",
+    "application_number": "NDA016785",
+    "sponsor": "LEADIANT BIOSCI INC",
+    "submission": "ORIG1"
+   },
+   "records_found": 1,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22procarbazine%22&limit=100"
+  },
+  "thiotepa": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1959-03-09",
+    "application_number": "NDA011683",
+    "sponsor": "IMMUNEX",
+    "submission": "ORIG1"
+   },
+   "records_found": 16,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22thiotepa%22&limit=100"
+  },
+  "vinblastine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1965-11-25",
+    "application_number": "NDA012665",
+    "sponsor": "LILLY",
+    "submission": "ORIG1"
+   },
+   "records_found": 7,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22vinblastine%22&limit=100"
+  },
+  "vincristine": {
+   "class": "chemotherapy",
+   "first_us_approval": {
+    "date": "1963-07-10",
+    "application_number": "NDA014103",
+    "sponsor": "LILLY",
+    "submission": "ORIG1"
+   },
+   "records_found": 18,
+   "api_call": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name%3A%22vincristine%22&limit=100"
+  }
+ }
+}

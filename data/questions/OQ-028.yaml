@@ -1,0 +1,34 @@
+# Open Lymphoma open question OQ-028. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-028
+slug: mzl-site-specific-biology
+status: open
+lineage: B
+subtypes:
+  - malt-lymphoma
+  - nodal-marginal-zone-lymphoma
+  - splenic-marginal-zone-lymphoma
+question: Should marginal zone lymphoma of the stomach, the eye socket and the salivary gland be treated as
+  one disease or several?
+field_terms: Whether site-specific genetic differences in extranodal marginal zone lymphoma justify
+  site-specific management.
+why_it_matters: WHO-HAEM5 reports that the genetics differ markedly by anatomical site, yet treatment is largely
+  shared. If the biology is different, the best treatment may be different too.
+evidence_so_far:
+  summary: WHO-HAEM5 describes TNFAIP3 mutation or deletion in ocular adnexal disease, recurrent GPR34 mutation
+    in salivary gland disease, CD274, TNFRSF14 and TET2 mutations in most thyroid disease, and BIRC3::MALT1
+    fusion in gastric and pulmonary disease, where it marks tumours that do not respond to Helicobacter pylori
+    eradication.
+  sources:
+    - who-haem5
+    - cmp-bcell-who-icc
+testable_with:
+  cbioportal_studies:
+    - mbn_mdacc_2013
+  clinicaltrials: marginal zone lymphoma trials, split by whether eligibility names a site
+  how: Count how many trials treat marginal zone lymphoma as one disease, then compare that against the
+    site-specific genetics WHO-HAEM5 lists.
+difficulty: student
+needs:
+  - a browser
+  - a spreadsheet

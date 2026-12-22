@@ -1,0 +1,33 @@
+# Open Lymphoma open question OQ-012. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-012
+slug: burkitt-ebv-two-diseases
+status: open
+lineage: B
+subtypes:
+  - burkitt-lymphoma
+question: Are EBV-positive and EBV-negative Burkitt lymphoma different enough to need different treatment?
+field_terms: Whether the molecular separation of EBV-positive and EBV-negative Burkitt lymphoma has treatment
+  consequences.
+why_it_matters: WHO-HAEM5 now recommends splitting Burkitt lymphoma by EBV status rather than by geography. If
+  the two groups need different treatment, that reclassification has to reach the clinic, including in the
+  countries where endemic disease is common.
+evidence_so_far:
+  summary: WHO-HAEM5 replaced the endemic, sporadic and immunodeficiency groups with EBV-positive and
+    EBV-negative subtypes, citing molecular differences including somatic hypermutation load and TCF3/ID3
+    mutation frequency. Genetic subgroups in adult and paediatric Burkitt lymphoma were described in 2023, and
+    genome-wide work on endemic and sporadic disease in 2019.
+  sources:
+    - who-haem5
+    - burkitt-subgroups-2023
+    - burkitt-endemic-2019
+testable_with:
+  cbioportal_studies:
+    - mbn_sfu_2023
+  gdc_projects:
+    - CGCI-BLGSP
+  how: Compare driver mutation frequencies by EBV status within the same cohort, which avoids the confounding of
+    comparing across countries.
+difficulty: researcher
+needs:
+  - python or R

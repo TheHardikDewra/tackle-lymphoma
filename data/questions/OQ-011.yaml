@@ -1,0 +1,29 @@
+# Open Lymphoma open question OQ-011. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-011
+slug: bispecific-infection-risk
+status: open
+lineage: B
+subtypes:
+  - dlbcl-nos
+  - follicular-lymphoma
+question: How much does a bispecific antibody raise the risk of serious infection, and can that risk be lowered?
+field_terms: Incidence of grade 3 or higher infection with CD20xCD3 bispecific antibodies in lymphoma and the
+  effect of prophylaxis strategies.
+why_it_matters: Infections are a known side effect of these drugs. A clear number per drug and per schedule would
+  help clinics plan support for the people who take them.
+evidence_so_far:
+  summary: A 2024 systematic review and meta-analysis reported infection rates in patients treated with
+    bispecific antibodies. Prophylaxis practice varies between centres.
+  sources:
+    - bispec-infections-2024
+testable_with:
+  openfda: openFDA FAERS (api.fda.gov/drug/event.json) counts of infection events reported for glofitamab,
+    epcoritamab, mosunetuzumab
+  how: Compare reported-event patterns across the bispecifics, with the strong caveat that spontaneous reporting
+    cannot give a rate, only a signal.
+  caveat: FAERS has no denominator. Any output must say so in the figure caption.
+difficulty: researcher
+needs:
+  - python
+  - pharmacovigilance caution

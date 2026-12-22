@@ -1,0 +1,12 @@
+{
+ "generated": "2026-12-21",
+ "source": "FDA product pages under fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/",
+ "why_separate": "CAR T-cell products are licensed by CBER and do not appear in the Drugs@FDA API, so refresh_fda.py cannot date them. These dates were read off the FDA product pages by hand on 21 Dec 2026.",
+ "caveat": "The date below is the EARLIEST approval letter on the product page. The FDA pages do not say which indication each later letter added, so no claim is made here about which lymphoma indication came when. Reading the dated approval letters is an open task (see issues/GOOD-FIRST-ISSUES.md).",
+ "products": [
+  {"brand": "YESCARTA", "generic": "axicabtagene ciloleucel", "stn": "BL 125643", "earliest_approval_letter": "2017-10-18", "manufacturer": "Kite Pharma, Incorporated", "page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/yescarta-axicabtagene-ciloleucel"},
+  {"brand": "KYMRIAH", "generic": "tisagenlecleucel", "stn": "125646", "earliest_approval_letter": "2017-08-30", "manufacturer": "Novartis Pharmaceuticals Corporation", "page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/kymriah-tisagenlecleucel"},
+  {"brand": "TECARTUS", "generic": "brexucabtagene autoleucel", "stn": "BL 125703", "earliest_approval_letter": "2020-07-24", "manufacturer": "Kite Pharma, Inc.", "page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecartus-brexucabtagene-autoleucel"},
+  {"brand": "BREYANZI", "generic": "lisocabtagene maraleucel", "stn": "BLA 125714", "earliest_approval_letter": "2021-02-05", "manufacturer": "Juno Therapeutics, Inc., a Bristol-Myers Squibb Company", "page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/breyanzi-lisocabtagene-maraleucel"}
+ ]
+}

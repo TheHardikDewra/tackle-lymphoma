@@ -1,0 +1,95 @@
+# Open Lymphoma atlas: Primary mediastinal large B-cell lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: pmbcl
+depth: full
+names:
+  who_haem5: Primary mediastinal large B-cell lymphoma
+  icc_2022: null
+  short: PMBCL
+classification:
+  lineage: B
+  family: Large B-cell lymphomas
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name and treat it as its own entity.
+    sources:
+      - cmp-bcell-who-icc
+summary:
+  text: A large B-cell lymphoma of the mediastinum, the space in the chest between the lungs. It sits on a
+    spectrum with classic Hodgkin lymphoma, especially the nodular sclerosis subtype, with mediastinal grey
+    zone lymphoma between them.
+  sources:
+    - who-haem5
+diagnosis:
+  facts:
+    - text: A distinct entity among the aggressive B-cell lymphomas, with its own clinical, marker and molecular
+        features.
+      sources:
+        - bsh-pmbcl-2026
+    - text: WHO-HAEM5 limits mediastinal grey zone lymphoma to the mediastinum. Cases with the same look elsewhere
+        have different expression and DNA changes and are better called DLBCL NOS.
+      sources:
+        - who-haem5
+treatment:
+  facts:
+    - text: Advances since 2019 named by the 2026 BSH guideline include better imaging, new radiotherapy
+        approaches, CAR T-cell therapy and immune checkpoint inhibition.
+      sources:
+        - bsh-pmbcl-2026
+  guidelines:
+    - body: EHA
+      title: "Large B-cell lymphoma (LBCL): EHA Clinical Practice Guidelines"
+      year: 2025
+      names_first_line: For PMBCL the abstract favours R-CHOP every 14 days or DA-EPOCH-R, leaving out radiotherapy
+        for people in complete response.
+      sources:
+        - eha-lbcl-2025
+    - body: BSH
+      title: The diagnosis and management of primary mediastinal B-cell lymphoma
+      year: 2026
+      names_first_line: The abstract names PET-adapted decisions on radiotherapy after first-line
+        chemoimmunotherapy, leaving out consolidation radiotherapy after a complete metabolic response, and
+        stresses dose-intensive chemoimmunotherapy.
+      sources:
+        - bsh-pmbcl-2026
+    - body: ESMO
+      title: "Extranodal DLBCL and primary mediastinal B-cell lymphoma: ESMO Clinical Practice Guidelines"
+      year: 2016
+      sources:
+        - esmo-extranodal-pmbcl-2016
+    - body: NCCN
+      title: B-Cell Lymphomas, Version 4.2026
+      year: 2026
+      sources:
+        - nccn-bcell-2026
+trials:
+  registry_key: pmbcl
+  note: No MeSH term. Phrase search.
+datasets:
+  geo:
+    - GSE134511
+    - GSE61578
+    - GSE87371
+  civic:
+    - 3169
+patient_resources:
+  - name: "Lymphoma Action (UK charity): non-Hodgkin lymphoma types"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence for this entity alone
+    how: Use the published subtype tables, one subtype per pull request.
+    issue: GFI-001
+  - what: Genetic changes and cell of origin, each with a citation
+    how: Add the changes the WHO-HAEM5 PMBCL section names, one fact per line with its source key.
+  - what: Public datasets specific to PMBCL
+    how: Search cBioPortal, GDC and GEO for PMBCL cohorts and add each verified id to data/datasets.yaml.
+    issue: GFI-037
+review:
+  status: draft
+  last_checked: 2026-12-22

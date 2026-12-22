@@ -1,0 +1,107 @@
+{
+ "generated": "2026-12-21",
+ "raw": "analyses/02-trial-landscape/raw/open-studies-2026-12-21.json",
+ "queries_from": "research/raw/trials-2026-12-21.json",
+ "registry": {
+  "apiVersion": "2.0.5",
+  "dataTimestamp": "2026-12-18T10:00:05"
+ },
+ "subtypes": 24,
+ "unique_open_studies_across_all_queries": 1030,
+ "sum_of_subtype_counts": 1514,
+ "studies_without_a_listed_country": 88,
+ "top_countries": [
+  [
+   "United States",
+   456
+  ],
+  [
+   "China",
+   338
+  ],
+  [
+   "France",
+   86
+  ],
+  [
+   "Italy",
+   81
+  ],
+  [
+   "Australia",
+   72
+  ],
+  [
+   "Spain",
+   72
+  ],
+  [
+   "Germany",
+   59
+  ],
+  [
+   "United Kingdom",
+   59
+  ],
+  [
+   "Canada",
+   58
+  ],
+  [
+   "South Korea",
+   46
+  ],
+  [
+   "Poland",
+   42
+  ],
+  [
+   "Japan",
+   30
+  ],
+  [
+   "Brazil",
+   29
+  ],
+  [
+   "Belgium",
+   27
+  ],
+  [
+   "Israel",
+   27
+  ]
+ ],
+ "phase3_open": {
+  "Diffuse large B-cell": 18,
+  "Follicular": 16,
+  "CLL / SLL": 22,
+  "Burkitt": 7,
+  "Mantle cell": 6,
+  "Nodal marginal zone": 5,
+  "Hodgkin (MeSH: all)": 5,
+  "Marginal zone (MeSH: all)": 5,
+  "Primary CNS": 2,
+  "Peripheral T-cell": 8,
+  "High-grade B-cell": 0,
+  "Waldenstrom / LPL": 1,
+  "Primary mediastinal": 0,
+  "Mycosis fungoides": 1,
+  "Extranodal NK/T-cell": 4,
+  "Anaplastic large cell": 2,
+  "Sezary syndrome": 0,
+  "Plasmablastic": 0,
+  "Angioimmunoblastic (nTFHL-AI)": 3,
+  "Splenic marginal zone": 0,
+  "Primary effusion": 0,
+  "Nodular lymphocyte predominant HL": 0,
+  "Adult T-cell leukaemia/lymphoma": 0,
+  "Hepatosplenic T-cell": 0
+ },
+ "largest_to_smallest": [
+  "Diffuse large B-cell",
+  247,
+  "Hepatosplenic T-cell",
+  2
+ ]
+}

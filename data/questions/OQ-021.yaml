@@ -1,0 +1,30 @@
+# Open Lymphoma open question OQ-021. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-021
+slug: mf-early-stage-progression
+status: open
+lineage: T-NK
+subtypes:
+  - mycosis-fungoides
+  - sezary-syndrome
+question: Which early mycosis fungoides will progress, and which will stay as patches for decades?
+field_terms: Biomarkers that separate indolent early-stage mycosis fungoides from cases that progress to
+  tumour stage or to Sezary syndrome.
+why_it_matters: In some people early mycosis fungoides stays in the skin for years, and in others it progresses.
+  Telling the two apart early could help match treatment to risk.
+evidence_so_far:
+  summary: The mutational landscape of cutaneous T-cell lymphoma and Sezary syndrome was described in 2015, and
+    a 2024 single-cell atlas reported malignant TH2 cells supported by the microenvironment. Progression
+    prediction remains unresolved.
+  sources:
+    - ctcl-mutations-2015
+    - ctcl-atlas-2024
+    - who-haem5
+testable_with:
+  cbioportal_studies:
+    - ctcl_columbia_2015
+  how: Test whether reported mutation or expression markers separate early-stage from advanced cases in the
+    public cohort, and report the sample size honestly (42 people, 43 cBioPortal samples).
+difficulty: researcher
+needs:
+  - python or R

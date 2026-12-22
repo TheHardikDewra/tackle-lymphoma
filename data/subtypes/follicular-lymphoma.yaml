@@ -1,0 +1,152 @@
+# Open Lymphoma atlas: Follicular lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: follicular-lymphoma
+depth: full
+names:
+  who_haem5: Follicular lymphoma
+  icc_2022: null
+  short: FL
+classification:
+  lineage: B
+  family: Follicular lymphoma
+  new_in_haem5: false
+  who_vs_icc:
+    text: Both use the name follicular lymphoma. WHO-HAEM5 splits it into classic FL, follicular large B-cell
+      lymphoma and FL with uncommon features. The ICC lists testicular follicular lymphoma and a
+      BCL2-R-negative, CD23-positive follicle centre lymphoma as their own entries.
+    sources:
+      - who-haem5
+      - cmp-bcell-who-icc
+summary:
+  text: "An indolent lymphoma of germinal-centre B cells. Classic FL is the vast majority, about 85%: at least
+    partly follicular, made of centrocytes and centroblasts, and carrying the IGH::BCL2 fusion."
+  sources:
+    - who-haem5
+genetics:
+  - alteration: IGH::BCL2 fusion, t(14;18)(q32;q21)
+    kind: fusion
+    genes:
+      - IGH
+      - BCL2
+    text: Carried by classic FL.
+    sources:
+      - who-haem5
+  - alteration: STAT6 mutation with 1p36 deletion or TNFRSF14 mutation
+    kind: mutation
+    genes:
+      - STAT6
+      - TNFRSF14
+    text: The diffuse-pattern subset of FL with uncommon features often lacks IGH::BCL2, expresses CD23, presents
+      as a large groin mass, and often carries STAT6 mutations and 1p36 deletion or TNFRSF14 mutation.
+    sources:
+      - who-haem5
+  - alteration: Most often mutated genes in one public cohort
+    kind: mutation
+    genes:
+      - KMT2D
+      - CREBBP
+      - BCL2
+      - TNFRSF14
+      - EZH2
+    frequency: KMT2D 73.9% (147 of 199)
+    text: In the MD Anderson cohort (199 FL samples, 380-gene panel), KMT2D was mutated in 73.9% (147 of 199),
+      CREBBP in 58.8%, BCL2 in 55.8%, TNFRSF14 in 23.6% and EZH2 in 17.1%. Measured by this repo's analysis 01
+      (analyses/01-mutation-frequencies) from cBioPortal on 21 Dec 2026.
+    sources:
+      - mdacc-mbn-preprint
+      - cbioportal-api
+diagnosis:
+  facts:
+    - text: "WHO-HAEM5 makes grading optional, and it only ever applied to classic FL. The reasons given: the
+        microscope field behind per high-power field counts has changed over the years, experts do not agree
+        on what counts as a centroblast, and grades 1, 2 and 3A do not seem to differ in outcome with modern
+        treatment. The ICC disagrees and keeps grades 1-2, 3A and 3B."
+      sources:
+        - who-haem5
+        - icc-2022
+    - text: Follicular large B-cell lymphoma is largely the old grade 3B.
+      sources:
+        - who-haem5
+    - text: The blastoid or large-centrocyte subset of FL with uncommon features more often has an unusual phenotype
+        and genotype and may have poorer survival.
+      sources:
+        - who-haem5
+treatment:
+  facts:
+    - text: Models that combine gene mutations with clinical risk were built to predict failure of first-line
+        immunochemotherapy.
+      sources:
+        - pastore-2015-m7flipi
+        - jurinovic-2016-pod24
+    - text: Disease that progresses within 24 months of starting treatment (POD24) remains the practical marker of a
+        poor course.
+      sources:
+        - pod24-leo-2025
+    - text: Circulating tumour DNA monitoring was studied as a predictor of response and early progression.
+      sources:
+        - fl-ctdna-2023
+    - text: Proteomic markers that may predict transformation to an aggressive lymphoma have been reported.
+      sources:
+        - fl-transformation-2023
+  guidelines:
+    - body: EHA
+      title: "Newly diagnosed and relapsed follicular lymphoma: EHA Clinical Practice Guidelines"
+      year: 2026
+      sources:
+        - eha-fl-2026
+    - body: ESMO
+      title: "Newly diagnosed and relapsed follicular lymphoma: ESMO Clinical Practice Guidelines"
+      year: 2021
+      sources:
+        - esmo-fl-2021
+    - body: NCCN
+      title: B-Cell Lymphomas, Version 4.2026
+      year: 2026
+      sources:
+        - nccn-bcell-2026
+trials:
+  registry_key: follicular-lymphoma
+datasets:
+  cbioportal:
+    - mbn_mdacc_2013
+    - nhl_bcgsc_2013
+  geo:
+    - GSE119214
+    - GSE32018
+    - GSE132929
+    - GSE65135
+    - GSE142334
+    - GSE303548
+    - GSE81183
+  civic:
+    - 51
+open_questions:
+  - OQ-005
+  - OQ-006
+  - OQ-011
+  - OQ-026
+  - OQ-027
+  - OQ-030
+  - OQ-032
+patient_resources:
+  - name: "Lymphoma Action (UK charity): follicular lymphoma"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/follicular-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence outside the US and the UK
+    how: Find a registry paper from another country and add its rate with the years it covers.
+    issue: GFI-002
+  - what: A public FL cohort with mutations and outcome together
+    how: Search cBioPortal, GDC and GEO. GSE119214 has expression and outcome but no mutations.
+    issue: GFI-037
+  - what: Analysis 01 repeated for follicular lymphoma
+    how: Copy analyses/01-mutation-frequencies and point it at FL cohorts.
+    issue: GFI-041
+review:
+  status: draft
+  last_checked: 2026-12-22

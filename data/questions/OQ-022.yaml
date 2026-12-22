@@ -1,0 +1,31 @@
+# Open Lymphoma open question OQ-022. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-022
+slug: hstcl-rarity-and-risk
+status: open
+lineage: T-NK
+subtypes:
+  - hstcl
+question: Is hepatosplenic T-cell lymphoma really linked to the drugs used for inflammatory bowel disease, and
+  how big is the risk?
+field_terms: Magnitude of any association between thiopurine or anti-TNF exposure and hepatosplenic T-cell
+  lymphoma, given its extreme rarity.
+why_it_matters: This is one of the rarest lymphomas, and worry about it can shape how inflammatory bowel disease
+  is treated. A risk this small is easy to get wrong in both directions.
+evidence_so_far:
+  summary: A 2020 systematic review found 62 reported cases in people with inflammatory bowel disease who had taken
+    a biologic drug. Almost all had also taken azathioprine or mercaptopurine. Reported cases have no denominator,
+    so they cannot show how big the risk is. WHO-HAEM5 notes that this lymphoma is not confined to young people (49%
+    of patients were under 60 in a recent series) and that most cases express TCR gamma-delta (about 75%).
+  sources:
+    - who-haem5
+    - hstcl-ibd-2020
+testable_with:
+  openfda: openFDA FAERS event counts naming hepatosplenic T-cell lymphoma with thiopurines and anti-TNF agents
+  clinicaltrials: 2 interventional studies open under this phrase on 21 Dec 2026
+  how: Summarise what the spontaneous reports do and do not show, with the no-denominator caveat on the face of
+    the chart.
+  caveat: FAERS cannot give risk. A chart here that looks like a rate would be wrong.
+difficulty: researcher
+needs:
+  - pharmacovigilance caution

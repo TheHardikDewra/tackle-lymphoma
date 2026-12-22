@@ -1,0 +1,76 @@
+# Open Lymphoma atlas: Transformations of indolent B-cell lymphomas
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: transformation-of-indolent-b-cell-lymphoma
+depth: full
+names:
+  who_haem5: Transformations of indolent B-cell lymphomas
+  icc_2022: (not an entity in the ICC)
+  short: Transformation
+  also_called:
+    - Richter transformation (from CLL/SLL)
+classification:
+  lineage: B
+  family: Transformations of indolent B-cell lymphomas
+  new_in_haem5: true
+  who_vs_icc:
+    text: The ICC does not treat transformation as an entity.
+    sources:
+      - cmp-bcell-who-icc
+summary:
+  text: "The change of an indolent B-cell lymphoma into an aggressive one. WHO-HAEM5 gives it its own section
+    for the first time, with incidence and the driver genes involved. It crosses entities: follicular
+    lymphoma, marginal zone lymphoma, CLL/SLL (where it is called Richter transformation) and
+    lymphoplasmacytic lymphoma."
+  sources:
+    - who-haem5
+treatment:
+  facts:
+    - text: About 80% of Richter transformations are clonally related to the original CLL. These CLL-derived
+        cases are usually chemotherapy-resistant and do poorly, with a median survival near one year. The rest
+        arise as a clonally unrelated new DLBCL, which behaves like an ordinary DLBCL and responds better.
+      sources:
+        - richter-molecular-2023
+    - text: Proteomic markers that may predict transformation of follicular lymphoma have been reported.
+      sources:
+        - fl-transformation-2023
+    - text: A phase 2 trial combined tislelizumab with zanubrutinib for Richter transformation.
+      sources:
+        - richter-rt1-2024
+  guidelines:
+    - body: BSH
+      title: "Richter transformation of chronic lymphocytic leukaemia: a BSH Good Practice Paper"
+      year: 2022
+      sources:
+        - bsh-richter-2022
+    - body: EHA
+      title: EHA Guidelines on management of chronic lymphocytic leukemia and Richter transformation
+      year: 2026
+      sources:
+        - eha-cll-guidelines-2026
+datasets:
+  geo:
+    - GSE142334
+    - GSE303548
+    - GSE81183
+open_questions:
+  - OQ-006
+  - OQ-007
+patient_resources:
+  - name: "Lymphoma Action (UK charity): transformation"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/transformation-lymphoma
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Transformation rates per entity
+    how: Add one rate per entity (FL, MZL, CLL/SLL, LPL), each with its source and follow-up time.
+    issue: GFI-010
+  - what: A trial count for transformed lymphoma
+    how: Add a query for transformed lymphoma to research/scripts/refresh_trials.py.
+    issue: GFI-036
+review:
+  status: draft
+  last_checked: 2026-12-22

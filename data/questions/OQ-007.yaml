@@ -1,0 +1,38 @@
+# Open Lymphoma open question OQ-007. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-007
+slug: richter-origin
+status: open
+lineage: B
+subtypes:
+  - cll-sll
+  - transformation-of-indolent-b-cell-lymphoma
+question: When chronic lymphocytic leukaemia turns aggressive, is it always the same disease that changed, or
+  sometimes a new one?
+field_terms: Clonal relationship of Richter transformation to the preceding CLL clone, and whether clonally
+  unrelated cases behave as de novo DLBCL.
+why_it_matters: If the aggressive tumour is clonally unrelated, it may respond like an ordinary DLBCL. If it grew
+  out of the leukaemia, it usually does not. Knowing which one a person has could matter for the choice of
+  treatment.
+evidence_so_far:
+  summary: Molecular characterisation of Richter syndrome identified cases that look like de novo DLBCL, and
+    trials of checkpoint blockade with BTK inhibition have reported responses in Richter transformation.
+    European guidance published in 2026 covers CLL and Richter transformation together.
+  sources:
+    - richter-molecular-2023
+    - richter-rt1-2024
+    - eha-cll-guidelines-2026
+testable_with:
+  cbioportal_studies:
+    - cll_broad_2022
+    - cll_iuopa_2015
+    - lcll_broad_2013
+    - cllsll_icgc_2011
+  how: Look for shared immunoglobulin rearrangements and shared drivers between paired samples where public data
+    allows, and count how often published series report clonally unrelated cases.
+  caveat: Most paired CLL-to-Richter sequencing is not public. The public-data version is a systematic count
+    across published series.
+difficulty: researcher
+needs:
+  - literature screening discipline
+  - python optional

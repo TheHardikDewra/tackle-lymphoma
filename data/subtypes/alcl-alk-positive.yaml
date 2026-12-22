@@ -1,0 +1,88 @@
+# Open Lymphoma atlas: ALK-positive anaplastic large cell lymphoma
+# Schema: schema/subtype.schema.json. Check with: npm run validate
+# One claim, one citation: every fact names its source keys from research/sources.json.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
+slug: alcl-alk-positive
+depth: full
+names:
+  who_haem5: ALK-positive anaplastic large cell lymphoma
+  icc_2022: Anaplastic large-cell lymphoma, ALK positive
+  short: ALK+ ALCL
+classification:
+  lineage: T-NK
+  family: Anaplastic large cell lymphoma
+  new_in_haem5: false
+  who_vs_icc:
+    text: The ICC calls it anaplastic large-cell lymphoma, ALK positive.
+    sources:
+      - cmp-tcell-who-icc
+summary:
+  text: A mature T-cell lymphoma of large, varied cells that strongly express CD30 and are positive for ALK.
+  sources:
+    - who-haem5
+diagnosis:
+  facts:
+    - text: "WHO-HAEM5 recognises three ALCL entities: ALK-positive, ALK-negative and breast implant-associated. All
+        show uniform strong CD30 and often lose T-cell markers."
+      sources:
+        - who-haem5
+    - text: ALK-positive and ALK-negative disease have been separate since WHO-HAEM4, because their causes and
+        clinical course differ.
+      sources:
+        - who-haem5
+    - text: Primary cutaneous ALCL is placed with the skin lymphomas because of its link to them and its very good
+        outcome.
+      sources:
+        - who-haem5
+  markers:
+    - name: CD30
+      role: Uniform strong expression
+      sources:
+        - who-haem5
+    - name: ALK
+      role: Positive
+      sources:
+        - who-haem5
+treatment:
+  guidelines:
+    - body: ESMO-EHA
+      title: "Peripheral T- and natural killer-cell lymphomas: ESMO-EHA Clinical Practice Guideline"
+      year: 2025
+      sources:
+        - esmo-eha-ptcl-2025
+    - body: BSH
+      title: Guidelines for the management of mature T- and natural killer-cell lymphomas (excluding cutaneous
+        T-cell lymphoma)
+      year: 2022
+      sources:
+        - bsh-tcell-2022
+    - body: NCCN
+      title: T-Cell Lymphomas, Version 2.2022
+      year: 2022
+      sources:
+        - nccn-tcell-2022
+trials:
+  registry_key: alcl
+  note: The MeSH term covers both ALK states.
+datasets:
+  geo:
+    - GSE19069
+  civic:
+    - 348
+patient_resources:
+  - name: "Lymphoma Action (UK charity): T-cell lymphomas"
+    url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/non-hodgkin-lymphoma/t-cell-lymphomas
+  - name: Lymphoma Research Foundation (US)
+    url: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/
+  - name: Blood Cancer United (US)
+    url: https://bloodcancerunited.org/blood-cancer/lymphoma
+needs_contributor:
+  - what: Incidence outside the UK, and child versus adult figures
+    how: Find registry papers that split ALCL by ALK status and age.
+    issue: GFI-007
+  - what: Public datasets
+    how: Search for ALCL cohorts with mutation or expression data.
+    issue: GFI-038
+review:
+  status: draft
+  last_checked: 2026-12-21

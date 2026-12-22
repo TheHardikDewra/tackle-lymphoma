@@ -1,0 +1,29 @@
+# Open Lymphoma open question OQ-020. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-020
+slug: atll-outside-japan
+status: open
+lineage: T-NK
+subtypes:
+  - atll
+question: Why do people with adult T-cell leukaemia/lymphoma do differently in Japan, the Caribbean and West Africa?
+field_terms: Contribution of host genetics, HTLV-1 strain, age at infection and treatment access to geographic
+  differences in ATLL outcome.
+why_it_matters: ATLL is caused by a virus that is common in specific regions. Separating biology from access
+  is the only way to know what can be fixed with care and what needs new science.
+evidence_so_far:
+  summary: Genomic features of HTLV-1-related ATLL were described in 2024, and WHO-HAEM5 reports that the
+    frequency and pattern of somatic alterations correlate with clinical behaviour, with STAT3 mutations more
+    common in indolent subtypes. Epigenetic treatment approaches were reviewed in 2025.
+  sources:
+    - atll-genomic-2024
+    - who-haem5
+testable_with:
+  clinicaltrials: ATLL trials by country; on 21 Dec 2026 only 2 interventional studies carried the exact MeSH
+    term as open, against 43 for a looser phrase search, which is itself a finding about registry coding
+  how: Compare trial location against published regional prevalence, and document the registry coding problem
+    that makes ATLL trials hard to count.
+difficulty: student
+needs:
+  - a browser
+  - patience with registry quirks

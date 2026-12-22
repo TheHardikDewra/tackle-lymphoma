@@ -1,0 +1,426 @@
+{
+ "generated": "2026-12-21",
+ "source": "ClinicalTrials.gov API v2",
+ "source_url": "https://clinicaltrials.gov/data-api/api",
+ "api_version": "2.0.5",
+ "registry_data_timestamp": "2026-12-18T10:00:05",
+ "method": {
+  "mesh": "interventional studies tagged with AREA[ConditionMeshTerm]\"<term>\" (precise, under-counts new subtypes)",
+  "phrase": "interventional studies from the registry condition search query.cond=\"<phrase>\" (over-counts, the search expands synonyms)",
+  "open": "status recruiting, not yet recruiting, enrolling by invitation or available",
+  "warning": "a trial can match several subtypes, so the counts do not add up to a total"
+ },
+ "subtypes": {
+  "dlbcl-nos": {
+   "mesh_term": "Lymphoma, Large B-Cell, Diffuse",
+   "phrase": "diffuse large B-cell lymphoma",
+   "counts": {
+    "mesh_open": 247,
+    "mesh_open_phase3": 24,
+    "mesh_all": 1640,
+    "phrase_open": 311,
+    "phrase_all": 1822
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Large+B-Cell%2C+Diffuse%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Large+B-Cell%2C+Diffuse%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Large+B-Cell%2C+Diffuse%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22diffuse+large+B-cell+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22diffuse+large+B-cell+lymphoma%22"
+   }
+  },
+  "follicular-lymphoma": {
+   "mesh_term": "Lymphoma, Follicular",
+   "phrase": "follicular lymphoma",
+   "counts": {
+    "mesh_open": 203,
+    "mesh_open_phase3": 18,
+    "mesh_all": 1677,
+    "phrase_open": 233,
+    "phrase_all": 1831
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Follicular%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Follicular%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Follicular%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22follicular+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22follicular+lymphoma%22"
+   }
+  },
+  "mantle-cell-lymphoma": {
+   "mesh_term": "Lymphoma, Mantle-Cell",
+   "phrase": "mantle cell lymphoma",
+   "counts": {
+    "mesh_open": 123,
+    "mesh_open_phase3": 6,
+    "mesh_all": 1132,
+    "phrase_open": 128,
+    "phrase_all": 1161
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Mantle-Cell%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Mantle-Cell%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Mantle-Cell%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22mantle+cell+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22mantle+cell+lymphoma%22"
+   }
+  },
+  "malt-lymphoma": {
+   "mesh_term": "Lymphoma, B-Cell, Marginal Zone",
+   "phrase": "MALT lymphoma",
+   "counts": {
+    "mesh_open": 78,
+    "mesh_open_phase3": 5,
+    "mesh_all": 801,
+    "phrase_open": 84,
+    "phrase_all": 812
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+B-Cell%2C+Marginal+Zone%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+B-Cell%2C+Marginal+Zone%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+B-Cell%2C+Marginal+Zone%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22MALT+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22MALT+lymphoma%22"
+   }
+  },
+  "nodal-marginal-zone-lymphoma": {
+   "mesh_term": null,
+   "phrase": "nodal marginal zone lymphoma",
+   "counts": {
+    "mesh_open": null,
+    "mesh_open_phase3": null,
+    "mesh_all": null,
+    "phrase_open": 83,
+    "phrase_all": 810
+   },
+   "api_calls": {
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22nodal+marginal+zone+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22nodal+marginal+zone+lymphoma%22"
+   }
+  },
+  "splenic-marginal-zone-lymphoma": {
+   "mesh_term": null,
+   "phrase": "splenic marginal zone lymphoma",
+   "counts": {
+    "mesh_open": null,
+    "mesh_open_phase3": null,
+    "mesh_all": null,
+    "phrase_open": 6,
+    "phrase_all": 461
+   },
+   "api_calls": {
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22splenic+marginal+zone+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22splenic+marginal+zone+lymphoma%22"
+   }
+  },
+  "cll-sll": {
+   "mesh_term": "Leukemia, Lymphocytic, Chronic, B-Cell",
+   "phrase": "small lymphocytic lymphoma",
+   "counts": {
+    "mesh_open": 179,
+    "mesh_open_phase3": 22,
+    "mesh_all": 1908,
+    "phrase_open": 204,
+    "phrase_all": 2010
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Leukemia%2C+Lymphocytic%2C+Chronic%2C+B-Cell%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Leukemia%2C+Lymphocytic%2C+Chronic%2C+B-Cell%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Leukemia%2C+Lymphocytic%2C+Chronic%2C+B-Cell%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22small+lymphocytic+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22small+lymphocytic+lymphoma%22"
+   }
+  },
+  "burkitt-lymphoma": {
+   "mesh_term": "Burkitt Lymphoma",
+   "phrase": "Burkitt lymphoma",
+   "counts": {
+    "mesh_open": 126,
+    "mesh_open_phase3": 13,
+    "mesh_all": 908,
+    "phrase_open": 126,
+    "phrase_all": 911
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Burkitt+Lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Burkitt+Lymphoma%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Burkitt+Lymphoma%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22Burkitt+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22Burkitt+lymphoma%22"
+   }
+  },
+  "classic-hodgkin-lymphoma": {
+   "mesh_term": "Hodgkin Disease",
+   "phrase": "classical Hodgkin lymphoma",
+   "counts": {
+    "mesh_open": 81,
+    "mesh_open_phase3": 6,
+    "mesh_all": 1137,
+    "phrase_open": 39,
+    "phrase_all": 187
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Hodgkin+Disease%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Hodgkin+Disease%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Hodgkin+Disease%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22classical+Hodgkin+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22classical+Hodgkin+lymphoma%22"
+   }
+  },
+  "nlphl": {
+   "mesh_term": null,
+   "phrase": "nodular lymphocyte predominant Hodgkin lymphoma",
+   "counts": {
+    "mesh_open": null,
+    "mesh_open_phase3": null,
+    "mesh_all": null,
+    "phrase_open": 2,
+    "phrase_all": 15
+   },
+   "api_calls": {
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22nodular+lymphocyte+predominant+Hodgkin+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22nodular+lymphocyte+predominant+Hodgkin+lymphoma%22"
+   }
+  },
+  "primary-cns-lymphoma": {
+   "mesh_term": null,
+   "phrase": "primary central nervous system lymphoma",
+   "counts": {
+    "mesh_open": null,
+    "mesh_open_phase3": null,
+    "mesh_all": null,
+    "phrase_open": 76,
+    "phrase_all": 297
+   },
+   "api_calls": {
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22primary+central+nervous+system+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22primary+central+nervous+system+lymphoma%22"
+   }
+  },
+  "pmbcl": {
+   "mesh_term": null,
+   "phrase": "primary mediastinal large B-cell lymphoma",
+   "counts": {
+    "mesh_open": null,
+    "mesh_open_phase3": null,
+    "mesh_all": null,
+    "phrase_open": 36,
+    "phrase_all": 110
+   },
+   "api_calls": {
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22primary+mediastinal+large+B-cell+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22primary+mediastinal+large+B-cell+lymphoma%22"
+   }
+  },
+  "lpl-waldenstrom": {
+   "mesh_term": "Waldenstrom Macroglobulinemia",
+   "phrase": "lymphoplasmacytic lymphoma",
+   "counts": {
+    "mesh_open": 41,
+    "mesh_open_phase3": 2,
+    "mesh_all": 476,
+    "phrase_open": 46,
+    "phrase_all": 522
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Waldenstrom+Macroglobulinemia%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Waldenstrom+Macroglobulinemia%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Waldenstrom+Macroglobulinemia%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22lymphoplasmacytic+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22lymphoplasmacytic+lymphoma%22"
+   }
+  },
+  "ptcl-nos": {
+   "mesh_term": "Lymphoma, T-Cell, Peripheral",
+   "phrase": "peripheral T-cell lymphoma",
+   "counts": {
+    "mesh_open": 73,
+    "mesh_open_phase3": 10,
+    "mesh_all": 350,
+    "phrase_open": 180,
+    "phrase_all": 993
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+T-Cell%2C+Peripheral%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+T-Cell%2C+Peripheral%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+T-Cell%2C+Peripheral%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22peripheral+T-cell+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22peripheral+T-cell+lymphoma%22"
+   }
+  },
+  "alcl": {
+   "mesh_term": "Lymphoma, Large-Cell, Anaplastic",
+   "phrase": "anaplastic large cell lymphoma",
+   "counts": {
+    "mesh_open": 16,
+    "mesh_open_phase3": 3,
+    "mesh_all": 364,
+    "phrase_open": 18,
+    "phrase_all": 371
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Large-Cell%2C+Anaplastic%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Large-Cell%2C+Anaplastic%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Large-Cell%2C+Anaplastic%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22anaplastic+large+cell+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22anaplastic+large+cell+lymphoma%22"
+   }
+  },
+  "nodal-tfh-aitl": {
+   "mesh_term": "Immunoblastic Lymphadenopathy",
+   "phrase": "angioimmunoblastic T-cell lymphoma",
+   "counts": {
+    "mesh_open": 8,
+    "mesh_open_phase3": 3,
+    "mesh_all": 254,
+    "phrase_open": 10,
+    "phrase_all": 265
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Immunoblastic+Lymphadenopathy%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Immunoblastic+Lymphadenopathy%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Immunoblastic+Lymphadenopathy%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22angioimmunoblastic+T-cell+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22angioimmunoblastic+T-cell+lymphoma%22"
+   }
+  },
+  "mycosis-fungoides": {
+   "mesh_term": "Mycosis Fungoides",
+   "phrase": "mycosis fungoides",
+   "counts": {
+    "mesh_open": 25,
+    "mesh_open_phase3": 1,
+    "mesh_all": 392,
+    "phrase_open": 27,
+    "phrase_all": 408
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Mycosis+Fungoides%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Mycosis+Fungoides%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Mycosis+Fungoides%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22mycosis+fungoides%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22mycosis+fungoides%22"
+   }
+  },
+  "sezary-syndrome": {
+   "mesh_term": "Sezary Syndrome",
+   "phrase": "Sezary syndrome",
+   "counts": {
+    "mesh_open": 11,
+    "mesh_open_phase3": 0,
+    "mesh_all": 324,
+    "phrase_open": 12,
+    "phrase_all": 327
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Sezary+Syndrome%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Sezary+Syndrome%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Sezary+Syndrome%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22Sezary+syndrome%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22Sezary+syndrome%22"
+   }
+  },
+  "enktl": {
+   "mesh_term": "Lymphoma, Extranodal NK-T-Cell",
+   "phrase": "extranodal NK/T-cell lymphoma",
+   "counts": {
+    "mesh_open": 24,
+    "mesh_open_phase3": 4,
+    "mesh_all": 241,
+    "phrase_open": 16,
+    "phrase_all": 200
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Extranodal+NK-T-Cell%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Extranodal+NK-T-Cell%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Extranodal+NK-T-Cell%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22extranodal+NK%2FT-cell+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22extranodal+NK%2FT-cell+lymphoma%22"
+   }
+  },
+  "atll": {
+   "mesh_term": "Leukemia-Lymphoma, Adult T-Cell",
+   "phrase": "adult T-cell leukemia/lymphoma",
+   "counts": {
+    "mesh_open": 2,
+    "mesh_open_phase3": 0,
+    "mesh_all": 26,
+    "phrase_open": 43,
+    "phrase_all": 359
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Leukemia-Lymphoma%2C+Adult+T-Cell%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Leukemia-Lymphoma%2C+Adult+T-Cell%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Leukemia-Lymphoma%2C+Adult+T-Cell%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22adult+T-cell+leukemia%2Flymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22adult+T-cell+leukemia%2Flymphoma%22"
+   }
+  },
+  "hstcl": {
+   "mesh_term": null,
+   "phrase": "hepatosplenic T-cell lymphoma",
+   "counts": {
+    "mesh_open": null,
+    "mesh_open_phase3": null,
+    "mesh_all": null,
+    "phrase_open": 2,
+    "phrase_all": 76
+   },
+   "api_calls": {
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22hepatosplenic+T-cell+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22hepatosplenic+T-cell+lymphoma%22"
+   }
+  },
+  "high-grade-bcl-myc-bcl2": {
+   "mesh_term": null,
+   "phrase": "high-grade B-cell lymphoma",
+   "counts": {
+    "mesh_open": null,
+    "mesh_open_phase3": null,
+    "mesh_all": null,
+    "phrase_open": 58,
+    "phrase_all": 138
+   },
+   "api_calls": {
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22high-grade+B-cell+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22high-grade+B-cell+lymphoma%22"
+   }
+  },
+  "primary-effusion-lymphoma": {
+   "mesh_term": "Lymphoma, Primary Effusion",
+   "phrase": "primary effusion lymphoma",
+   "counts": {
+    "mesh_open": 5,
+    "mesh_open_phase3": 0,
+    "mesh_all": 15,
+    "phrase_open": 4,
+    "phrase_all": 32
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Primary+Effusion%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Primary+Effusion%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Lymphoma%2C+Primary+Effusion%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22primary+effusion+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22primary+effusion+lymphoma%22"
+   }
+  },
+  "plasmablastic-lymphoma": {
+   "mesh_term": "Plasmablastic Lymphoma",
+   "phrase": "plasmablastic lymphoma",
+   "counts": {
+    "mesh_open": 9,
+    "mesh_open_phase3": 0,
+    "mesh_all": 16,
+    "phrase_open": 10,
+    "phrase_all": 511
+   },
+   "api_calls": {
+    "mesh_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Plasmablastic+Lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_open_phase3": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Plasmablastic+Lymphoma%22+AND+AREA%5BPhase%5DPHASE3&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "mesh_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BConditionMeshTerm%5D%22Plasmablastic+Lymphoma%22",
+    "phrase_open": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22plasmablastic+lymphoma%22&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CENROLLING_BY_INVITATION%7CAVAILABLE",
+    "phrase_all": "https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL&query.cond=%22plasmablastic+lymphoma%22"
+   }
+  }
+ }
+}

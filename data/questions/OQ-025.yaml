@@ -1,0 +1,32 @@
+# Open Lymphoma open question OQ-025. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-025
+slug: civic-lymphoma-evidence-gap
+status: open
+lineage: all
+subtypes:
+  - ptcl-nos
+  - ntfhl-angioimmunoblastic
+  - enktl
+  - hstcl
+question: Why do most lymphoma subtypes have almost no curated variant evidence, and which ones are worst off?
+field_terms: Coverage of lymphoid neoplasms in open variant-interpretation knowledgebases.
+why_it_matters: A clinician or a pipeline that looks up a variant finds nothing for most lymphoma subtypes.
+  The gap is measurable, and filling it is work that volunteers can genuinely do.
+evidence_so_far:
+  summary: "On 21 Dec 2026, CIViC held 535 evidence items across 57 lymphoma diseases, and 24 of those diseases
+    held none at all. The concentration is heavy: diffuse large B-cell lymphoma and B-lymphoblastic
+    leukaemia/lymphoma hold most of it."
+  sources:
+    - who-haem5
+  repo_data: research/raw/civic-lymphoma-2026-12-21.json, made by research/scripts/refresh_civic.py
+testable_with:
+  civic: CIViC GraphQL API
+  how: Re-run the coverage script, rank subtypes by evidence per annual case, and publish the ranked gap list.
+    Then curate.
+  note: "This question doubles as a to-do list: each empty disease is a contribution someone can make upstream
+    in CIViC itself."
+difficulty: student
+needs:
+  - a browser
+  - willingness to read a paper carefully

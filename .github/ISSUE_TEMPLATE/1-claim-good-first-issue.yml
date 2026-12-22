@@ -1,0 +1,32 @@
+name: Claim a good first issue
+description: Say which task from issues/GOOD-FIRST-ISSUES.md you are taking, so nobody repeats it.
+title: "GFI-0XX: "
+labels: ["good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for picking a task. Read CONTRIBUTING.md first. Put the GFI id in the title.
+  - type: input
+    id: gfi
+    attributes:
+      label: Issue id
+      placeholder: GFI-014
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Your plan in a few lines
+      description: Which pages or files you will change, and which sources you will start from.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you start
+      options:
+        - label: I read CONTRIBUTING.md and MEDICAL-DISCLAIMER.md.
+          required: true
+        - label: I will cite every claim with a source key and run npm run validate.
+          required: true

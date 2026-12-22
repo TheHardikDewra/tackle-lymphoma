@@ -1,0 +1,2582 @@
+{
+ "pulled": "2026-12-22",
+ "call": {
+  "method": "POST",
+  "url": "https://www.cbioportal.org/api/mutated-genes/fetch",
+  "body": {
+   "studyIds": [
+    "mbn_mdacc_2013"
+   ],
+   "clinicalDataFilters": [
+    {
+     "attributeId": "ONCOTREE_CODE",
+     "values": [
+      {
+       "value": "MCL"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "study": {
+  "studyId": "mbn_mdacc_2013",
+  "name": "Mature B-cell malignancies (MD Anderson Cancer Center)",
+  "citation": null,
+  "pmid": null,
+  "importDate": "2026-01-08 04:58:30",
+  "allSampleCount": 760
+ },
+ "note": "Every gene with at least one altered case.",
+ "genes": [
+  {
+   "gene": "ATM",
+   "altered": 90,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "KMT2D",
+   "altered": 34,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "UBR5",
+   "altered": 31,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CDC27",
+   "altered": 27,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TP53",
+   "altered": 25,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NEB",
+   "altered": 22,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "LRP1B",
+   "altered": 21,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CCND1",
+   "altered": 20,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NSD2",
+   "altered": 20,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SP140",
+   "altered": 20,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "HERC2",
+   "altered": 18,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PKHD1",
+   "altered": 17,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "COL7A1",
+   "altered": 15,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CSMD1",
+   "altered": 15,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CSMD3",
+   "altered": 15,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DST",
+   "altered": 15,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "STARD9",
+   "altered": 15,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ASH1L",
+   "altered": 14,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FAT1",
+   "altered": 14,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FAT3",
+   "altered": 14,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "LYST",
+   "altered": 14,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PIEZO1",
+   "altered": 14,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "RYR3",
+   "altered": 14,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CUBN",
+   "altered": 13,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "KMT2C",
+   "altered": 13,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "RYR2",
+   "altered": 13,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SPEN",
+   "altered": 13,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ARID1A",
+   "altered": 12,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "BIRC3",
+   "altered": 12,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NOTCH1",
+   "altered": 12,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SMARCA4",
+   "altered": 12,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CARD11",
+   "altered": 11,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DCHS2",
+   "altered": 11,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DNHD1",
+   "altered": 11,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DOCK10",
+   "altered": 11,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "LRP2",
+   "altered": 11,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "LRRIQ1",
+   "altered": 11,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NOTCH2",
+   "altered": 11,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "RELN",
+   "altered": 11,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CNTNAP5",
+   "altered": 10,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DYNC2H1",
+   "altered": 10,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SPTBN5",
+   "altered": 10,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "EPPK1",
+   "altered": 9,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "HMCN1",
+   "altered": 9,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MDN1",
+   "altered": 9,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MPDZ",
+   "altered": 9,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PKD1",
+   "altered": 9,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PKHD1L1",
+   "altered": 9,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "RYR1",
+   "altered": 9,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TRRAP",
+   "altered": 9,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CHD2",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CMYA5",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CREBBP",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CSMD2",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MKI67",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NFKBIE",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PIK3C2B",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PIK3C2G",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ROBO2",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TENM2",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "XIRP2",
+   "altered": 8,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "AKAP6",
+   "altered": 7,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "BIRC6",
+   "altered": 7,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DSCAML1",
+   "altered": 7,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "HYDIN",
+   "altered": 7,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "LRP1",
+   "altered": 7,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NBEAL2",
+   "altered": 7,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NCOR1",
+   "altered": 7,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "WDFY3",
+   "altered": 7,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "APOB",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CHD7",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CRIPAK",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DOCK4",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "EEF1A1",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FMN2",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MACF1",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NRXN1",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PLIN4",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "POT1",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PRKDC",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ROBO1",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ROS1",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SETD1A",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SLIT2",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SMG7",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SPTB",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TET2",
+   "altered": 6,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ADAM29",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "APC",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "BCLAF1",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "BDP1",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CNTNAP2",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DDX11",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "EP400",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FNDC1",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "HSPG2",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "KLHL6",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MAGI1",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MTOR",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NALCN",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NUP153",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PCNX2",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "POLRMT",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PRDM1",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "RB1",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SHROOM3",
+   "altered": 5,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ABI3BP",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CDH23",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CIITA",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DIS3",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DPP6",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DTNA",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FBN1",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FLNC",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "GRIK5",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ITCH",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NAV3",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NRXN3",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PARP4",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PLCB1",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PLCG2",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PRDM15",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PTPRB",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PTPRD",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PXDN",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SYT15",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TRPM6",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "UBAP2",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "XBP1",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ZFHX3",
+   "altered": 4,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ABCA12",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ABCA7",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ALS2CL",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ARHGAP28",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ATP13A2",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CACNA2D1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CAD",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CD36",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CDC25C",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "COL11A1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CPAMD8",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DLC1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DOCK5",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DOCK6",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DSEL",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "EP300",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "EPHA7",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "IGLC1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "KIFC3",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "KIT",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "KMT2A",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MST1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MYC",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NCOR2",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NFATC1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PAX5",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PLCE1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PRC1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PRF1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PROM1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "RFTN1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "RIMS2",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SDHA",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SETBP1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "STAB1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TBL1XR1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TCF3",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TNFRSF10C",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TPTE",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TYRP1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "YY1AP1",
+   "altered": 3,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ABL1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ACE",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ADAMTS18",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ARID1B",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CAMTA1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CD58",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CD74",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CD79B",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CDC73",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CDT1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CEP72",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CUX2",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DAPK1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DNM2",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "DTX1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FAM117A",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FEZF1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FREM2",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "GIMAP8",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "GRID2",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "H1-4",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "IKZF3",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "JMJD1C",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "KARS1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "KCNU1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "LYN",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MSH4",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MTR",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NBEA",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NFKB1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ODF2",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "OR2M4",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PCDH10",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PHC2",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PLCG1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PNPLA7",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PTPRK",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SGK1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SLC25A13",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SYK",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TENT5C",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TMEM51",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TNFRSF10A",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TOP2A",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TRAF3",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TRAPPC10",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TSC22D1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TSPOAP1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "UBE4B",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "UPF1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "UROC1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "YY1",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ZNF536",
+   "altered": 2,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ABCA3",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ADAM2",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ADAM22",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ASXL1",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ATP6V1B2",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "BCL2",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "BTG2",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CBFA2T3",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CD70",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CELF4",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "COL9A3",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "CXCR4",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "EGFR",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "EGR2",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "EZH2",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FAS",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FBXW12",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "FGFR2",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "GAPVD1",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "GNAS",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "GRID1",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "GRM7",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "H1-3",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "H1-5",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "H2BC4",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "H2BC5",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "H3C4",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "HPSE2",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ID3",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "IGLJ1",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "INPP4B",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "IRF4",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "IRF8",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "KIF27",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MALT1",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "MYD88",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "NRAS",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PIK3C2A",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PIK3CD",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "POU2AF1",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PPM1A",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PRKG1",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PTEN",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "PTPN23",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "RCL1",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "RHOA",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SF3B1",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SMARCA5",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "SPHKAP",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TAS1R2",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TBC1D3",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TCF4",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TMEM30A",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TNFAIP3",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "TNFRSF10D",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "U2AF2",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "WDR24",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "XPO1",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  },
+  {
+   "gene": "ZNF91",
+   "altered": 1,
+   "profiled": 196,
+   "panels": [
+    "WES"
+   ]
+  }
+ ],
+ "genes_with_any_mutation": [
+  "ABCA12",
+  "ABCA3",
+  "ABCA7",
+  "ABI3BP",
+  "ABL1",
+  "ACE",
+  "ADAM2",
+  "ADAM22",
+  "ADAM29",
+  "ADAMTS18",
+  "AKAP6",
+  "ALS2CL",
+  "APC",
+  "APOB",
+  "ARHGAP28",
+  "ARID1A",
+  "ARID1B",
+  "ASH1L",
+  "ASXL1",
+  "ATM",
+  "ATP13A2",
+  "ATP6V1B2",
+  "BCL2",
+  "BCLAF1",
+  "BDP1",
+  "BIRC3",
+  "BIRC6",
+  "BTG2",
+  "CACNA2D1",
+  "CAD",
+  "CAMTA1",
+  "CARD11",
+  "CBFA2T3",
+  "CCND1",
+  "CD36",
+  "CD58",
+  "CD70",
+  "CD74",
+  "CD79B",
+  "CDC25C",
+  "CDC27",
+  "CDC73",
+  "CDH23",
+  "CDT1",
+  "CELF4",
+  "CEP72",
+  "CHD2",
+  "CHD7",
+  "CIITA",
+  "CMYA5",
+  "CNTNAP2",
+  "CNTNAP5",
+  "COL11A1",
+  "COL7A1",
+  "COL9A3",
+  "CPAMD8",
+  "CREBBP",
+  "CRIPAK",
+  "CSMD1",
+  "CSMD2",
+  "CSMD3",
+  "CUBN",
+  "CUX2",
+  "CXCR4",
+  "DAPK1",
+  "DCHS2",
+  "DDX11",
+  "DIS3",
+  "DLC1",
+  "DNHD1",
+  "DNM2",
+  "DOCK10",
+  "DOCK4",
+  "DOCK5",
+  "DOCK6",
+  "DPP6",
+  "DSCAML1",
+  "DSEL",
+  "DST",
+  "DTNA",
+  "DTX1",
+  "DYNC2H1",
+  "EEF1A1",
+  "EGFR",
+  "EGR2",
+  "EP300",
+  "EP400",
+  "EPHA7",
+  "EPPK1",
+  "EZH2",
+  "FAM117A",
+  "FAS",
+  "FAT1",
+  "FAT3",
+  "FBN1",
+  "FBXW12",
+  "FEZF1",
+  "FGFR2",
+  "FLNC",
+  "FMN2",
+  "FNDC1",
+  "FREM2",
+  "GAPVD1",
+  "GIMAP8",
+  "GNAS",
+  "GRID1",
+  "GRID2",
+  "GRIK5",
+  "GRM7",
+  "H1-3",
+  "H1-4",
+  "H1-5",
+  "H2BC4",
+  "H2BC5",
+  "H3C4",
+  "HERC2",
+  "HMCN1",
+  "HPSE2",
+  "HSPG2",
+  "HYDIN",
+  "ID3",
+  "IGLC1",
+  "IGLJ1",
+  "IKZF3",
+  "INPP4B",
+  "IRF4",
+  "IRF8",
+  "ITCH",
+  "JMJD1C",
+  "KARS1",
+  "KCNU1",
+  "KIF27",
+  "KIFC3",
+  "KIT",
+  "KLHL6",
+  "KMT2A",
+  "KMT2C",
+  "KMT2D",
+  "LRP1",
+  "LRP1B",
+  "LRP2",
+  "LRRIQ1",
+  "LYN",
+  "LYST",
+  "MACF1",
+  "MAGI1",
+  "MALT1",
+  "MDN1",
+  "MKI67",
+  "MPDZ",
+  "MSH4",
+  "MST1",
+  "MTOR",
+  "MTR",
+  "MYC",
+  "MYD88",
+  "NALCN",
+  "NAV3",
+  "NBEA",
+  "NBEAL2",
+  "NCOR1",
+  "NCOR2",
+  "NEB",
+  "NFATC1",
+  "NFKB1",
+  "NFKBIE",
+  "NOTCH1",
+  "NOTCH2",
+  "NRAS",
+  "NRXN1",
+  "NRXN3",
+  "NSD2",
+  "NUP153",
+  "ODF2",
+  "OR2M4",
+  "PARP4",
+  "PAX5",
+  "PCDH10",
+  "PCNX2",
+  "PHC2",
+  "PIEZO1",
+  "PIK3C2A",
+  "PIK3C2B",
+  "PIK3C2G",
+  "PIK3CD",
+  "PKD1",
+  "PKHD1",
+  "PKHD1L1",
+  "PLCB1",
+  "PLCE1",
+  "PLCG1",
+  "PLCG2",
+  "PLIN4",
+  "PNPLA7",
+  "POLRMT",
+  "POT1",
+  "POU2AF1",
+  "PPM1A",
+  "PRC1",
+  "PRDM1",
+  "PRDM15",
+  "PRF1",
+  "PRKDC",
+  "PRKG1",
+  "PROM1",
+  "PTEN",
+  "PTPN23",
+  "PTPRB",
+  "PTPRD",
+  "PTPRK",
+  "PXDN",
+  "RB1",
+  "RCL1",
+  "RELN",
+  "RFTN1",
+  "RHOA",
+  "RIMS2",
+  "ROBO1",
+  "ROBO2",
+  "ROS1",
+  "RYR1",
+  "RYR2",
+  "RYR3",
+  "SDHA",
+  "SETBP1",
+  "SETD1A",
+  "SF3B1",
+  "SGK1",
+  "SHROOM3",
+  "SLC25A13",
+  "SLIT2",
+  "SMARCA4",
+  "SMARCA5",
+  "SMG7",
+  "SP140",
+  "SPEN",
+  "SPHKAP",
+  "SPTB",
+  "SPTBN5",
+  "STAB1",
+  "STARD9",
+  "SYK",
+  "SYT15",
+  "TAS1R2",
+  "TBC1D3",
+  "TBL1XR1",
+  "TCF3",
+  "TCF4",
+  "TENM2",
+  "TENT5C",
+  "TET2",
+  "TMEM30A",
+  "TMEM51",
+  "TNFAIP3",
+  "TNFRSF10A",
+  "TNFRSF10C",
+  "TNFRSF10D",
+  "TOP2A",
+  "TP53",
+  "TPTE",
+  "TRAF3",
+  "TRAPPC10",
+  "TRPM6",
+  "TRRAP",
+  "TSC22D1",
+  "TSPOAP1",
+  "TYRP1",
+  "U2AF2",
+  "UBAP2",
+  "UBE4B",
+  "UBR5",
+  "UPF1",
+  "UROC1",
+  "WDFY3",
+  "WDR24",
+  "XBP1",
+  "XIRP2",
+  "XPO1",
+  "YY1",
+  "YY1AP1",
+  "ZFHX3",
+  "ZNF536",
+  "ZNF91"
+ ]
+}

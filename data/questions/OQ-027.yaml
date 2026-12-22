@@ -1,0 +1,36 @@
+# Open Lymphoma open question OQ-027. Schema: schema/question.schema.json.
+# Hedged on purpose: this is a question, not a claim. Not medical advice.
+id: OQ-027
+slug: microenvironment-as-target
+status: open
+lineage: all
+subtypes:
+  - classic-hodgkin-lymphoma
+  - follicular-lymphoma
+  - ntfhl-angioimmunoblastic
+question: In lymphomas where the tumour cells are rare, how much of the outcome is decided by the cells around them?
+field_terms: Prognostic and therapeutic weight of the tumour microenvironment in microenvironment-rich lymphomas.
+why_it_matters: In classic Hodgkin lymphoma the tumour cells are a tiny minority of the tissue. If the
+  surrounding immune cells decide the outcome, they are the real target.
+evidence_so_far:
+  summary: WHO-HAEM5 added a section on the role of the microenvironment in classic Hodgkin lymphoma. Spatially
+    resolved microenvironment features were reported in 2024 to predict outcomes in relapsed or refractory
+    Hodgkin lymphoma, and microenvironment effects on CAR T efficacy were reported the same year.
+  sources:
+    - who-haem5
+    - hl-tme-spatial-2024
+    - cart-tme-2024
+testable_with:
+  geo_series:
+    - GSE58445
+  cbioportal_studies:
+    - chl_sccc_2023
+  how: Apply published cell-type deconvolution to public bulk expression cohorts and test whether inferred
+    immune composition tracks with outcome where outcome is available. GSE58445 (peripheral T-cell lymphoma
+    with follow-up) is one cohort that records outcome.
+  caveat: Classic Hodgkin bulk cohorts with both expression and outcome are scarce in open form, which is part
+    of the answer.
+difficulty: researcher
+needs:
+  - R or python
+  - deconvolution methods
