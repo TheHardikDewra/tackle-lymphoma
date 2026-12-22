@@ -506,3 +506,18 @@ geo:
     what: "Normal tonsil centroblasts and centrocytes from healthy people. A reference, with no lymphoma in it"
     subtypes: []
     url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136249
+  - id: GSE63790
+    size: 24
+    unit: samples
+    what: "Hairy cells from 6 people, with and without the BRAF inhibitor vemurafenib in the lab, expression arrays"
+    paper: geo-hcl-braf-inhib-2015
+    subtypes:
+      - hairy-cell-leukaemia
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63790
+  - id: GSE161279
+    size: 24
+    unit: samples
+    what: "298-gene expression panel: 11 classic and 2 variant hairy cell leukaemia samples, 11 normal samples"
+    subtypes:
+      - hairy-cell-leukaemia
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161279

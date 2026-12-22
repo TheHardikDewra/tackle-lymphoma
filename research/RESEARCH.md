@@ -277,7 +277,7 @@ What this research could not finish, with the route for each. Most of these are 
 | **The date each lymphoma use was approved** | Drugs@FDA has no field for the use | Read the dated FDA approval letters per product. Yescarta alone has 18 of them; each is one small, real contribution |
 | **Which of the two trial counts is right per subtype** | MeSH and phrase counts disagree, sometimes by 20-fold | Sample 20 studies per subtype and classify them by hand |
 | **CIViC evidence for 24 lymphoma diseases** | Nobody has curated them | Curate upstream in CIViC, which is CC0, and link the evidence here |
-| **Full pages for the 85 stubs** | Not written yet | One subtype at a time, one cited fact per line, reviewed before merge |
+| **Full pages for the 84 stubs** | Not written yet | One subtype at a time, one cited fact per line, reviewed before merge |
 | **A review by a clinician** | No clinician has read the pages yet | Haematologists, oncologists and pathologists are welcome as reviewers. See [MAINTAINERS.md](../MAINTAINERS.md) |
 | **Translations** | English only today | One page at a time, with a second speaker as reviewer |
 

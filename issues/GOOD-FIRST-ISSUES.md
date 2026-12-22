@@ -1,6 +1,6 @@
 # Good first issues
 
-48 open tasks, each small enough for one pull request. Every one adds something this repo does not
+47 open tasks, each small enough for one pull request. Every one adds something this repo does not
 have yet. Pick one, say so in a GitHub issue with its id in the title (for example
 `GFI-034 Hand-check the trial results`), and read [CONTRIBUTING.md](../CONTRIBUTING.md) first.
 Finished tasks move to the [last section](#done) and keep their number.
@@ -163,10 +163,6 @@ Start from the WHO-HAEM5 section on the entity (`who-haem5`, open access) and th
 ### GFI-021 Full page: EBV-positive diffuse large B-cell lymphoma
 
 - **Page:** `ebv-positive-dlbcl`. Note the ICC adds NOS to the name.
-
-### GFI-022 Full page: hairy cell leukaemia
-
-- **Page:** `hairy-cell-leukaemia`. The stub already cites BRAF p.V600E and names the ESMO 2015 guideline. Add markers (CD25, annexin A1, TRAP, CD123), and datasets if any exist.
 
 ### GFI-023 Full page: mediastinal grey zone lymphoma
 
@@ -374,3 +370,8 @@ Finished tasks, kept so their numbers stay valid.
 ### GFI-016 Withdrawn US approvals listed apart
 
 - **Done:** `data/approvals/us-withdrawn.json` holds every lymphoma approval the FDA has withdrawn that we found, each with its notice: Tazverik, Aliqopa, Imbruvica's mantle cell and marginal zone uses, Ukoniq, Zydelig's two uses, Istodax's PTCL use, Copiktra's follicular lymphoma use and Bexxar. The refresh script keeps those out of the current list and reads the title of every FDA withdrawal notice since 1995, by brand and by ingredient. Each affected page shows them under "Approvals the FDA has withdrawn".
+
+### GFI-022 Full page: hairy cell leukaemia
+
+- **Page:** `hairy-cell-leukaemia`
+- **Done:** a full page with incidence, genetics, markers, three guidelines and two GEO datasets. A trial count is still missing and is listed on the page.

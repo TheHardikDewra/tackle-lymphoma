@@ -144,3 +144,16 @@ geo-enktl-methyl-2026     42457877   # GSE328647, DNA methylation of NK/T-cell t
 geo-hstcl-2014            25057852   # GSE57944, hepatosplenic T-cell lymphoma
 geo-hstcl-methyl-2019     30337361   # GSE110081, DNA methylation of hepatosplenic T-cell lymphoma
 geo-privileged-2016       26702065   # GSE61578, brain, testis and mediastinum
+
+# --- hairy cell leukaemia (added 22 Dec 2026, GFI-022) ------------------------
+hclf-consensus-2017       27903528   # Hairy Cell Leukemia Foundation consensus guidelines (Blood 2017)
+filo-hcl-2024             38927891   # French-speaking experts and FILO: hairy cell leukaemia (Cancers 2024)
+hcl-seer-2026             43189012   # US incidence, age and sex from SEER, 2000 to 2021
+hcl-braf-2011             21663470   # discovery of BRAF V600E in hairy cell leukaemia
+hcl-braf-wildtype-2012    22210875   # classic cases without BRAF V600E, and IGHV4-34
+hcl-genomics-2017         28297625   # review: BRAF, KLF2 and CDKN1B
+hcl-annexin-2004          15183626   # annexin A1 as a specific marker
+hcl-gep-2004              14707115   # expression profile close to memory B cells
+hcl-stem-cell-2014        24871132   # BRAF V600E in blood stem cells
+hcl-vem-ritux-2021        33979489   # phase 2, vemurafenib plus rituximab
+geo-hcl-braf-inhib-2015   25480661   # GSE63790, hairy cells treated with vemurafenib

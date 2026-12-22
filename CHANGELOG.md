@@ -5,6 +5,7 @@ read from this file.
 
 ## 0.1.0
 
+- 2026-12-22: Hairy cell leukaemia has a full, cited page, with two public datasets.
 - 2026-12-22: The project has a new name: Tackle Lymphoma. It was called Open Lymphoma.
 - 2026-12-22: The site is open to everyone. No sign-in, no cookies and no tracking.
 - 2026-12-22: Every number under "Who gets it" has its source beside it, and survival numbers say what they measure.

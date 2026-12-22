@@ -110,7 +110,7 @@ newer source, and say what changed in the pull request.
 
 ## Turn a stub into a page
 
-85 entities are stubs today: correct names and lineage, and a "needs a contributor" marker. To make
+84 entities are stubs today: correct names and lineage, and a "needs a contributor" marker. To make
 one a full page:
 
 1. Open the WHO-HAEM5 paper (`who-haem5`, open access) at the section on your entity. For the ICC

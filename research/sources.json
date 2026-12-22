@@ -7,7 +7,7 @@
   "a number without a date is not a fact: API-derived counts carry the date they were pulled"
  ],
  "counts": {
-  "papers": 111,
+  "papers": 122,
   "other_sources": 36
  },
  "papers": {
@@ -1453,6 +1453,149 @@
    "author_count": 31,
    "url": "https://pubmed.ncbi.nlm.nih.gov/26702065/",
    "open_access_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4760091/"
+  },
+  "hclf-consensus-2017": {
+   "type": "paper",
+   "pmid": "27903528",
+   "doi": "10.1182/blood-2016-01-689422",
+   "pmcid": "PMC5290982",
+   "title": "Consensus guidelines for the diagnosis and management of patients with classic hairy cell leukemia",
+   "journal": "Blood",
+   "year": "2017",
+   "first_author": "Grever MR",
+   "author_count": 41,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27903528/",
+   "open_access_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5290982/"
+  },
+  "filo-hcl-2024": {
+   "type": "paper",
+   "pmid": "38927891",
+   "doi": "10.3390/cancers16122185",
+   "pmcid": "PMC11201647",
+   "title": "Recommendations for the Management of Patients with Hairy-Cell Leukemia and Hairy-Cell Leukemia-like Disorders: A Work by French-Speaking Experts and French Innovative Leukemia Organization (FILO) Group",
+   "journal": "Cancers (Basel)",
+   "year": "2024",
+   "first_author": "Paillassa J",
+   "author_count": 12,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38927891/",
+   "open_access_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11201647/"
+  },
+  "hcl-seer-2026": {
+   "type": "paper",
+   "pmid": "43189012",
+   "doi": "10.1002/cam4.72579",
+   "pmcid": "PMC13870886",
+   "title": "Epidemiological Features and Prognostic Nomogram for Hairy Cell Leukemia Based on SEER Data",
+   "journal": "Cancer Med",
+   "year": "2026",
+   "first_author": "Zhang X",
+   "author_count": 9,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43189012/",
+   "open_access_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13870886/"
+  },
+  "hcl-braf-2011": {
+   "type": "paper",
+   "pmid": "21663470",
+   "doi": "10.1056/NEJMoa1014209",
+   "pmcid": "PMC3689585",
+   "title": "BRAF mutations in hairy-cell leukemia",
+   "journal": "N Engl J Med",
+   "year": "2011",
+   "first_author": "Tiacci E",
+   "author_count": 36,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21663470/",
+   "open_access_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3689585/"
+  },
+  "hcl-braf-wildtype-2012": {
+   "type": "paper",
+   "pmid": "22210875",
+   "doi": "10.1182/blood-2011-09-379339",
+   "pmcid": "PMC3321859",
+   "title": "Both variant and IGHV4-34-expressing hairy cell leukemia lack the BRAF V600E mutation",
+   "journal": "Blood",
+   "year": "2012",
+   "first_author": "Xi L",
+   "author_count": 7,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22210875/",
+   "open_access_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3321859/"
+  },
+  "hcl-genomics-2017": {
+   "type": "paper",
+   "pmid": "28297625",
+   "doi": "10.1200/JCO.2016.71.1556",
+   "pmcid": "PMC5455681",
+   "title": "Genomics of Hairy Cell Leukemia",
+   "journal": "J Clin Oncol",
+   "year": "2017",
+   "first_author": "Tiacci E",
+   "author_count": 4,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28297625/",
+   "open_access_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5455681/"
+  },
+  "hcl-annexin-2004": {
+   "type": "paper",
+   "pmid": "15183626",
+   "doi": "10.1016/S0140-6736(04)16356-3",
+   "pmcid": null,
+   "title": "Simple diagnostic assay for hairy cell leukaemia by immunocytochemical detection of annexin A1 (ANXA1)",
+   "journal": "Lancet",
+   "year": "2004",
+   "first_author": "Falini B",
+   "author_count": 10,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15183626/",
+   "open_access_full_text": null
+  },
+  "hcl-gep-2004": {
+   "type": "paper",
+   "pmid": "14707115",
+   "doi": "10.1084/jem.20031175",
+   "pmcid": "PMC1887727",
+   "title": "Gene expression profiling of hairy cell leukemia reveals a phenotype related to memory B cells with altered expression of chemokine and adhesion receptors",
+   "journal": "J Exp Med",
+   "year": "2004",
+   "first_author": "Basso K",
+   "author_count": 12,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14707115/",
+   "open_access_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1887727/"
+  },
+  "hcl-stem-cell-2014": {
+   "type": "paper",
+   "pmid": "24871132",
+   "doi": "10.1126/scitranslmed.3008004",
+   "pmcid": "PMC4501573",
+   "title": "Hematopoietic stem cell origin of BRAFV600E mutations in hairy cell leukemia",
+   "journal": "Sci Transl Med",
+   "year": "2014",
+   "first_author": "Chung SS",
+   "author_count": 22,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24871132/",
+   "open_access_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4501573/"
+  },
+  "hcl-vem-ritux-2021": {
+   "type": "paper",
+   "pmid": "33979489",
+   "doi": "10.1056/NEJMoa2031298",
+   "pmcid": null,
+   "title": "Vemurafenib plus Rituximab in Refractory or Relapsed Hairy-Cell Leukemia",
+   "journal": "N Engl J Med",
+   "year": "2021",
+   "first_author": "Tiacci E",
+   "author_count": 21,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33979489/",
+   "open_access_full_text": null
+  },
+  "geo-hcl-braf-inhib-2015": {
+   "type": "paper",
+   "pmid": "25480661",
+   "doi": "10.1182/blood-2014-10-603100",
+   "pmcid": "PMC4366655",
+   "title": "BRAF inhibitors reverse the unique molecular signature and phenotype of hairy cell leukemia and exert potent antileukemic activity",
+   "journal": "Blood",
+   "year": "2015",
+   "first_author": "Pettirossi V",
+   "author_count": 15,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25480661/",
+   "open_access_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366655/"
   }
  },
  "other_sources": {
