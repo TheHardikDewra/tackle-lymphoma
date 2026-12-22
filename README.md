@@ -19,14 +19,14 @@ Three numbers from the data, all pulled on 21 December 2026:
 
 | Path | What it holds |
 |---|---|
-| [`data/subtypes/`](data/subtypes/) | One file per lymphoid entity across the WHO-HAEM5 and ICC 2022 classifications, 111 in all (106 in WHO-HAEM5, plus 5 the ICC lists separately), with the ICC name where it differs. 26 are full, cited pages; 85 are stubs that ask for a contributor |
+| [`data/subtypes/`](data/subtypes/) | One file per lymphoid entity across the WHO-HAEM5 and ICC 2022 classifications, 111 in all (106 in WHO-HAEM5, plus 5 the ICC lists separately), with the ICC name where it differs. 27 are full, cited pages; 84 are stubs that ask for a contributor |
 | [`data/questions/`](data/questions/) | 32 open research questions, hedged, each with the public datasets that could test it and a difficulty |
-| [`data/datasets.yaml`](data/datasets.yaml) | 59 public datasets with exact ids: 21 cBioPortal studies, 6 GDC projects, 32 GEO series |
+| [`data/datasets.yaml`](data/datasets.yaml) | 61 public datasets with exact ids: 21 cBioPortal studies, 6 GDC projects, 34 GEO series |
 | [`data/epidemiology.yaml`](data/epidemiology.yaml), [`data/approvals/`](data/approvals/) | US, UK and world case numbers (estimates marked), US drug labels, EU authorisations, and the approvals the FDA has withdrawn |
 | [`schema/`](schema/), [`scripts/validate.mjs`](scripts/validate.mjs) | JSON Schemas for every data file and the validator that checks them |
 | [`analyses/`](analyses/) | Two reproducible analyses on public data, with the code that made every number and figure |
-| [`issues/GOOD-FIRST-ISSUES.md`](issues/GOOD-FIRST-ISSUES.md) | 48 small, real first tasks, each with the pages to touch, where to start and how to check the result |
-| [`research/`](research/) | The research notes, 147 verified sources (111 papers, 36 other), the entity list and raw API output |
+| [`issues/GOOD-FIRST-ISSUES.md`](issues/GOOD-FIRST-ISSUES.md) | 47 small, real first tasks, each with the pages to touch, where to start and how to check the result |
+| [`research/`](research/) | The research notes, 158 verified sources (122 papers, 36 other), the entity list and raw API output |
 | [`site/`](site/) | The static site generator: plain Node, no framework, no tracking |
 | [`tests/`](tests/) | Site QA: layout, accessibility (axe, WCAG 2.2 AA), contrast, motion and links, at 320 to 1920 px in light and dark |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed, in plain words, newest first |

@@ -1,27 +1,153 @@
 # Tackle Lymphoma atlas: Hairy cell leukaemia
 # Schema: schema/subtype.schema.json. Check with: npm run validate
 # One claim, one citation: every fact names its source keys from research/sources.json.
-# This is a stub. Turning it into a full page is a good first issue: see issues/GOOD-FIRST-ISSUES.md.
+# Draft until a second person reviews it. Not medical advice: see MEDICAL-DISCLAIMER.md.
 slug: hairy-cell-leukaemia
-depth: stub
+depth: full
 names:
   who_haem5: Hairy cell leukaemia
   icc_2022: null
+  short: HCL
 classification:
   lineage: B
   family: Splenic B-cell lymphomas and leukaemias
   new_in_haem5: false
+  who_vs_icc:
+    text: Both classifications use the same name. They differ on the former hairy cell leukaemia variant, which
+      WHO-HAEM5 moves into splenic B-cell lymphoma/leukaemia with prominent nucleoli (SBLPN) and the ICC keeps
+      as a provisional entity.
+    sources:
+      - cmp-bcell-who-icc
 summary:
-  text: Carries BRAF p.V600E in at least 95% of cases.
+  text: A rare, slow-growing B-cell cancer of the blood, bone marrow and spleen, named after the fine hair-like
+    edges of its cells. At least 95% of cases carry one mutation, BRAF p.V600E.
   sources:
     - who-haem5
+    - filo-hcl-2024
+    - hcl-gep-2004
+cell_of_origin:
+  text: Not settled. Gene expression looked closest to memory B cells in a 2004 study. A 2014 study found the BRAF
+    mutation in blood stem cells of people with the disease, which suggests it may start earlier.
+  sources:
+    - hcl-gep-2004
+    - hcl-stem-cell-2014
+epidemiology:
+  facts:
+    - text: US incidence was 0.39 per 100,000 people a year from 2000 to 2021 (SEER, age-adjusted).
+      sources:
+        - hcl-seer-2026
+    - text: The US rate was 3.9 times higher in men than in women over the same years.
+      sources:
+        - hcl-seer-2026
+  typical_age:
+    text: Median age at diagnosis was 57.8 among 3,963 people in the US SEER registry, diagnosed from 2000 to 2021.
+    sources:
+      - hcl-seer-2026
+genetics:
+  - alteration: BRAF p.V600E
+    kind: mutation
+    genes:
+      - BRAF
+    frequency: at least 95%
+    text: Present in at least 95% of cases, and usually absent from other splenic small B-cell lymphomas. It was
+      found in all 48 people with the disease in the 2011 study that discovered it.
+    sources:
+      - who-haem5
+      - hcl-braf-2011
+  - alteration: Classic cases without BRAF V600E
+    kind: other
+    genes:
+      - BRAF
+      - IGHV4-34
+    frequency: 21% (11 of 53) in one cohort
+    text: One 2012 cohort found no BRAF V600E in 11 of 53 classic cases, a larger share than in other studies. All
+      5 classic cases that used the IGHV4-34 antibody gene were among them.
+    sources:
+      - hcl-braf-wildtype-2012
+      - who-haem5
+  - alteration: KLF2 or CDKN1B mutation
+    kind: mutation
+    genes:
+      - KLF2
+      - CDKN1B
+    frequency: KLF2 13 to 16%, CDKN1B 10 to 16%
+    text: Found alongside BRAF V600E in a minority of cases. A 2017 review says they probably cooperate with it.
+    sources:
+      - filo-hcl-2024
+      - hcl-genomics-2017
+diagnosis:
+  facts:
+    - text: "A 2024 French-speaking expert guideline bases diagnosis on four things: a blood count with a look at the
+        cells, a bone marrow biopsy, flow cytometry (a test of markers on cells) and BRAF V600E."
+      sources:
+        - filo-hcl-2024
+    - text: One point is given for each of CD11c, CD25, CD103 and CD123 found on the cells. A score of 3 or 4 was
+        seen in 98% of cases, while look-alike disorders score lower.
+      sources:
+        - filo-hcl-2024
+    - text: Monocytes, a type of white blood cell, are often low. Automated counters can hide this by counting hairy
+        cells as monocytes.
+      sources:
+        - filo-hcl-2024
+    - text: The bone marrow typically shows a diffuse pattern with reticulin fibrosis (fine scarring), which can make
+        a liquid marrow sample hard to draw.
+      sources:
+        - who-haem5
+        - filo-hcl-2024
+  markers:
+    - name: Annexin A1
+      role: Positive. It was specific to hairy cell leukaemia in a 2004 study of 500 B-cell tumours
+      sources:
+        - hcl-annexin-2004
+    - name: CD25
+      role: Positive here, negative in SBLPN
+      sources:
+        - who-haem5
+        - filo-hcl-2024
+    - name: CD123
+      role: Positive and bright here, negative in SBLPN
+      sources:
+        - who-haem5
+        - filo-hcl-2024
+    - name: TRAP
+      role: A hairy cell leukaemia marker, negative in SBLPN
+      sources:
+        - who-haem5
+    - name: CD103 and CD11c
+      role: Part of the four-marker score. CD103 can be weak or missing
+      sources:
+        - filo-hcl-2024
 treatment:
+  facts:
+    - text: The 2024 French-speaking expert guideline describes the outlook as favourable since purine analogues
+        (cladribine and pentostatin) came into use. Some people relapse, and the disease can become resistant
+        to them over time.
+      sources:
+        - filo-hcl-2024
+    - text: In a phase 2 trial of 30 people with relapsed or refractory disease, 26 (87%) had a complete response to
+        vemurafenib, a BRAF inhibitor, plus rituximab. It was a small, single-centre study with no comparison group.
+      sources:
+        - hcl-vem-ritux-2021
   guidelines:
     - body: ESMO
       title: "Hairy cell leukaemia: ESMO Clinical Practice Guidelines"
       year: 2015
       sources:
         - esmo-hcl-2015
+    - body: Other
+      title: Hairy Cell Leukemia Foundation consensus guidelines for classic hairy cell leukemia
+      year: 2017
+      sources:
+        - hclf-consensus-2017
+    - body: Other
+      title: French-speaking experts and FILO group recommendations for hairy cell leukemia and similar disorders
+      year: 2024
+      sources:
+        - filo-hcl-2024
+datasets:
+  geo:
+    - GSE63790
+    - GSE161279
 patient_resources:
   - name: "Lymphoma Action (UK charity): hairy cell leukaemia"
     url: https://lymphoma-action.org.uk/information-and-support/types-lymphoma/hairy-cell-leukaemia
@@ -30,11 +156,12 @@ patient_resources:
   - name: Blood Cancer United (US)
     url: https://bloodcancerunited.org/blood-cancer/lymphoma
 needs_contributor:
-  - what: "A full page: cell of origin, genetics, diagnosis markers, guideline names, trial counts and datasets,
-      each with a citation"
-    how: Follow CONTRIBUTING.md, section Turn a stub into a page. Start from the WHO-HAEM5 section on this entity
-      (who-haem5, open access) and add one cited fact per line.
-    issue: GFI-022
+  - what: A trial count
+    how: The trials file has no hairy cell leukaemia entry yet. Add the MeSH term and phrase to
+      research/scripts/refresh_trials.py, rerun it, then set trials.registry_key here.
+  - what: A public DNA sequencing cohort
+    how: No cBioPortal study was named for this disease on 22 Dec 2026, and both GEO series here are small
+      expression sets. Search GEO and GDC for a cohort with mutations and outcome.
 review:
-  status: stub
-  last_checked: 2026-12-21
+  status: draft
+  last_checked: 2026-12-22
